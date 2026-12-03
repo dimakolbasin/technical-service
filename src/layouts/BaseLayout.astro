@@ -12,6 +12,7 @@ import { buildSchemas, pageType } from "../lib/page";
 import { site } from "../lib/site";
 import { SITE_THEME_COLOR } from "../lib/site/constants";
 import { LocaleCode } from "../lib/analytics/enums";
+import { WA_SOURCE_TEXT } from "../lib/whatsapp-source";
 
 interface Props {
   language: Language;
@@ -205,6 +206,7 @@ window.gtag('config', ${JSON.stringify(site.gaMeasurementId)});
     data-page-type={pageType(pageKey)}
     data-page-language={language.code}
     data-ga-tracking={pageKey ? "enabled" : "disabled"}
+    data-wa-source={JSON.stringify(WA_SOURCE_TEXT[language.code])}
   >
     <Header
       language={language}
@@ -233,6 +235,7 @@ window.gtag('config', ${JSON.stringify(site.gaMeasurementId)});
     </div>
     <CtaDock language={language} site={site} />
     <script src="../scripts/analytics/index.ts"></script>
+    <script src="../scripts/whatsapp-source.ts"></script>
     <script src="../scripts/ui.ts"></script>
   </body>
 </html>
