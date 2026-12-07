@@ -1,7 +1,7 @@
 {
-  "title": "Dryer repair in Batumi | on-site service and warranty",
-  "lead": "Dryer repair in Batumi: heating, drive, sensors, condensation drain and full cleaning.",
-  "heading": "Dryer repair in Batumi",
+  "title": "On-Site Dryer Repair in Batumi | Tech Fix",
+  "lead": "We repair dryers at your home in Batumi. We check why clothes stay damp, the drum is noisy, or condensate fails to drain. Repairs start at 50 GEL. We agree on the final price before work begins.",
+  "heading": "On-site dryer repair in Batumi",
   "sections": [
     {
       "title": "Common issues",
@@ -204,6 +204,10 @@
       {
         "question": "Is lint inside a dryer risky?",
         "answer": "Yes. Excess lint restricts airflow and can increase overheating risk."
+      },
+      {
+        "question": "What should I tell the technician when booking?",
+        "answer": "Share the dryer brand and model. Let us know if the clothes get warm, if the drum turns, and if an error code appears. This helps the technician prepare for the visit."
       }
     ]
   },
@@ -241,7 +245,7 @@
       }
     ]
   },
-  "description": "Dryer repair in Batumi: slow drying, no heat, noise, condensate drainage, sensor faults and full cleaning.",
+  "description": "Dryer not heating, taking too long, or failing to drain? Get on-site service in Batumi. Repairs from 50 GEL, with a quote after diagnosis.",
   "diagnosisSteps": {
     "title": "How diagnostics works",
     "lead": "A service-specific check sequence for this appliance.",

@@ -155,8 +155,9 @@
     "items": [
       {
         "key": "dryers",
-        "title": "Dryer repair in Batumi",
-        "text": "Contact a technician"
+        "title": "On-site dryer repair in Batumi",
+        "text": "On-site diagnostics and a quote before work begins.",
+        "linkLabel": "On-site repair"
       },
       {
         "key": "prices",
@@ -172,5 +173,5 @@
     "linkLabel": "Open"
   },
   "datePublished": "2026-05-12",
-  "dateModified": "2026-05-13"
+  "dateModified": "2026-12-08"
 }

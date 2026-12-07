@@ -155,8 +155,9 @@
     "items": [
       {
         "key": "dishwashers",
-        "title": "Dishwasher repair",
-        "text": "Diagnostics and repair in Batumi."
+        "title": "On-site dishwasher repair in Batumi",
+        "text": "On-site diagnostics and a quote before work begins.",
+        "linkLabel": "On-site repair"
       },
       {
         "key": "prices",
@@ -184,5 +185,5 @@
     ]
   },
   "datePublished": "2026-05-12",
-  "dateModified": "2026-05-13"
+  "dateModified": "2026-12-08"
 }
