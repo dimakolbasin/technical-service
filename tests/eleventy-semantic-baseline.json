@@ -103,12 +103,12 @@
       "structuredData": "8c9bdbe49896bad04f9822e0a7c1e369fd77e376ecf993c0f6e99a81ce38fa88"
     },
     "articles/dishwasher-not-draining/index.html": {
-      "metadata": "c4beb6e81953633aac9a7a232662d0f358387b8036aa87cc38157295360e694c",
-      "text": "348def65d363c2f7ae42231609aa22704c1c283ab37bbf8504e98055396bd55a",
-      "dom": "12206f3f83b258c26f3f6a512593ca68cbc5c0b57c5eb4cfd4472b8729b67b7e",
+      "metadata": "22a30c5c6bfcfc41d923ad96ed7f5f4c879025ebf304d03192f999f48995c6ed",
+      "text": "0ddbf182e3d6e10357aa98f66993b3b515cfbaf7e49cffd523fa8cb5535c4fee",
+      "dom": "fe6f9b7315b718a8b5287ba5bc6e6fa5ca5d372dffa7f3f165480d9176417b99",
       "links": "075a3f9f2246a12004b7e5e3b8c29ed81770097bc8650635a8f837b110b62614",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "eb642a0bef14d7cd699ffff6c6060c736fa6faebe96a6b904201b6ceb453ad95"
+      "structuredData": "7192d5ca5925a8685d59b397dd149f51115077c32d29dd9d4cd2dfd611539e4a"
     },
     "articles/dryer-not-drying/index.html": {
       "metadata": "606ddc2010bf74cfc4e2f1f61465c18de6f6005a9618b9aec15a816266729bf9",
@@ -191,12 +191,12 @@
       "structuredData": "7cc95a1f291b5386476b198ddc4e15fcdbd474ec355d6d3d1f8efe80b6c89339"
     },
     "en/articles/dishwasher-not-draining/index.html": {
-      "metadata": "cf85bd58e279e5ecf4c38b30439684b70c7f3a0ecc4bece462fd059e08680eaa",
-      "text": "186dd0e8c0f699710db5cc30821628ae767dcf548f56a072a9fe6e10968367dd",
-      "dom": "092a11e670a59f9c29d01e5a54c771488e668d3b938c88d637f8cc69f2a2cdf1",
+      "metadata": "db7ca13d88b71c2c0db23795de2184866445a12219a8faf13707a9304ac684fd",
+      "text": "ccac637b476bec27e75a66eae51c6dcde06c3ce7e970f5617460d89c74ce3be2",
+      "dom": "b0cf3b22db479c73c5283236f5d19cbcc500ad732e837b92b5ffecb98b649162",
       "links": "58efa2024eb6eec84139e7531e221fe91311de8093c7075a7acf82fcb407cb66",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "dda1df0d3eef01d1059b69f1ef88c2363be245771a75e630085e6f930d1b5ea2"
+      "structuredData": "ce4cb2bce74270bde24b23aeed29992fdb06b9b4e13eb5c462e7460adf7e96a6"
     },
     "en/articles/dryer-not-drying/index.html": {
       "metadata": "5d492e095a6fd8a5e58361622a257985a97b4f6e44e934790116f31c9a1b3b51",
@@ -399,12 +399,12 @@
       "structuredData": "ba935e6a1a4b04ff91dc41fccdbc09c91ef9da84b44ad683940bd38db7722791"
     },
     "ka/articles/dishwasher-not-draining/index.html": {
-      "metadata": "03165172a552b6c0bb77afb09d55863c25a64bcbc0c06db579810e4b8e4d319f",
-      "text": "c5d553a8ad5b85f02ee32ba49743e064ba5fd623e1384b950153e85834413612",
-      "dom": "1396666db4ade942b741ed8bc426acbc977560cecb6a6a68dc497e694a8bb422",
+      "metadata": "62319ce17c5d1cd2dbcc26c265e20314c5d4ebd7e33bab58a7d900af2b6adc0d",
+      "text": "25a6428d3fb5da8ba7413479215bf3a90a598b6a4b00f0284db3263c4318c97d",
+      "dom": "ab37989458463d41859a67bd81f382bde36cc79a16cddb34b69563f0dde5cf70",
       "links": "f8bfb949b347bc14e54db962b0d3963dfe7261486113a083ddf9ae73f5bc720d",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "77a29eae36a20f645d7751ab5ea5510fe8636df3f0f36fc7c1a21eaaad500e9a"
+      "structuredData": "68525a355273e85ef734e364a3f336d464376da0150495228cf2bb861f5fa6d4"
     },
     "ka/articles/dryer-not-drying/index.html": {
       "metadata": "66a60cab9e10716aee5eb9cc22ad38cfad5e2a1ce8850a4d96f64c46fbdfbb39",

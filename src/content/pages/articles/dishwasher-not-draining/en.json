@@ -1,6 +1,6 @@
 {
   "title": "Dishwasher not draining | causes and repair in Batumi",
-  "lead": "Common reasons, quick checks, and when to call a technician. On-site service in Batumi. Diagnostics at your location.",
+  "lead": "Dishwasher not draining? Check the filter and drain hose. See below for how to cancel the programme and let a Beko DFN28430W or DIN28430 drain.",
   "heading": "Dishwasher not draining in Batumi",
   "sections": [
     {
@@ -15,9 +15,19 @@
     {
       "title": "What you can check",
       "items": [
-        "Clean filters and mesh screens.",
-        "Check the drain hose for kinks.",
-        "Run a short drain cycle."
+        "Unplug the dishwasher and turn off its water supply before cleaning the filter.",
+        "Check for kinks in the visible drain hose and see whether the kitchen sink drains.",
+        "Follow your model’s manual to start draining."
+      ]
+    },
+    {
+      "title": "Beko dishwasher not draining",
+      "lead": "Check the model on the appliance label. The freestanding DFN28430W and built-in DIN28430 use different buttons to cancel a programme. For another model, follow its manual.",
+      "items": [
+        "DFN28430W. Hold Start / Pause / Cancel for 3 seconds and wait for draining to finish.",
+        "DIN28430. Open the door carefully and keep clear of hot steam. Hold the Programme Selection / Programme Cancel button for 3 seconds. When the countdown finishes, close the door and wait for draining to finish.",
+        "If water remains, unplug the machine and turn off the water supply. Remove and rinse the filters as shown in your model’s manual, then fit them securely back in place.",
+        "If water still collects after you check the filters and visible drain hose, note the model and any error code. Stop using the dishwasher if it leaks or smells of burning."
       ]
     },
     {
@@ -147,7 +157,7 @@
   },
   "cta": {
     "title": "Need help with a dishwasher?",
-    "text": "Describe the issue — we’ll estimate timing and cost.",
+    "text": "Water still inside after checking the filter? Tell us the model and any error code. A technician can check the drain on site in Batumi.",
     "button": "Call now"
   },
   "related": {
@@ -173,7 +183,7 @@
     "linkLabel": "Open",
     "lead": "Useful guides, prices and contact options for this service."
   },
-  "description": "Common reasons, quick checks, and when to call a technician. On-site service in Batumi. Diagnostics at your location.",
+  "description": "Dishwasher not draining? Safe checks, how to cancel a programme on Beko DFN28430W and DIN28430, and when to call a technician in Batumi.",
   "diagnosisSteps": {
     "title": "Diagnostic workflow",
     "lead": "How to separate a safe check from a technician-level fault.",
