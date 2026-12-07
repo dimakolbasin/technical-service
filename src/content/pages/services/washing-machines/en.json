@@ -271,7 +271,8 @@
       {
         "key": "dishwashers",
         "title": "Dishwasher repair",
-        "text": "Separate service: not draining, not heating, leaks — from 70 GEL."
+        "text": "A technician can diagnose drainage, heating, and leaks in your dishwasher.",
+        "linkLabel": "Dishwasher repair"
       },
       {
         "key": "prices",

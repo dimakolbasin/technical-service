@@ -159,6 +159,12 @@
         "text": "Service and disinfection."
       },
       {
+        "key": "ac-repair",
+        "title": "Air conditioner repair in Batumi",
+        "text": "If the AC still cools poorly after cleaning or water leaks from the indoor unit, a technician can check the cause on site.",
+        "linkLabel": "Book an AC repair visit"
+      },
+      {
         "key": "prices",
         "title": "Prices",
         "text": "Transparent pricing and terms."
@@ -184,5 +190,5 @@
     ]
   },
   "datePublished": "2026-05-12",
-  "dateModified": "2026-05-13"
+  "dateModified": "2026-12-08"
 }

@@ -88,11 +88,11 @@
     },
     "articles/ac-cleaning-importance/index.html": {
       "metadata": "06d782510b29c0a870ecfff99336ea7d13c85291272d30c3749f3701069a7168",
-      "text": "262dd9341bf974de31d4949027cccb5bd1dc60903d9662347cb1e85308e17ec7",
-      "dom": "f3c2194de1f36ff549ac48eacc8af60eebb27be0ae3d9072afcfaaf816ee6f0e",
-      "links": "2ed24a305888417d7f87f151f76310c5ff4bdb93e50fa9de03176868d47f2b5b",
+      "text": "1425b6f31cdd713fb6c7e2374a9c2d7803ddd82ac627be790d707bd856417c88",
+      "dom": "d532d601a0995620be541f72936303b7ce3f7726c02515f6f515a0b9689a770a",
+      "links": "507e8d018cb36ed53055294e604262788d4247081f28ca1c5d302b3c76a67f93",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "543c0f8e5c5fb3ede94767fcb4ea69bfe9a735dd137ea3aec168d06569266221"
+      "structuredData": "3523c06e5eb7441a400035585711ab1f6f1cdda85e03127bb4e6cc3dda06b6e7"
     },
     "articles/ac-not-cooling/index.html": {
       "metadata": "c5391f7a1b8f2fa5801d1d2c035614fa030353933fcbde93741e64d9bef62704",
@@ -176,11 +176,11 @@
     },
     "en/articles/ac-cleaning-importance/index.html": {
       "metadata": "d587bc610598ec7fb78b612122e8db195c51344667d28bb1a88f714939cf994b",
-      "text": "5b330ed87eccfe1fe44d2757fc212e15686e52d032ccc37e2bb198805b154046",
-      "dom": "2f478d573fb50a7027a7fe67f876fb2b46d8b753d5bf2c6286ef46c241acda4b",
-      "links": "fada6afd92971a2a57498dbaee75261cd022d9beafda189e675e821021ce6a00",
+      "text": "dc8d3d6278c6d5699bfe30f093ca96151ae55bc1c54062240d6e4147e4de6543",
+      "dom": "deaa307fe6b2eb506c8bded61955d554704725454aa50002cf32fc32d4698715",
+      "links": "ef557e0e545bf19c817118aa1ea5bf4d0c3b428c6f6707441e7ceabbecf044f8",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "78de9e8e69edef9db0e9916d4fe90ad97beb8e8392f802567ebc903f56e2e48a"
+      "structuredData": "62dd73119f35af8a05c71096e25a08eaefb489a60e5d6872b34d0ae98c8d1431"
     },
     "en/articles/ac-not-cooling/index.html": {
       "metadata": "08651569f53633b07e787354547e45d8c0f26894fdfa51f3e94a0d08f8074e2f",
@@ -295,12 +295,12 @@
       "structuredData": "b8f1ef83795c13617614792a63d04deb7d5aec0e674126e8873185e46690b420"
     },
     "en/services/ac-repair/index.html": {
-      "metadata": "8ac7da245da9ca9d7a60edc5c9ad48e8194ae5464be7174c4fbd3e367a3126a7",
-      "text": "f9505a9042cb760b54da43efcb2e2df7cfad0fb959a81c46095bd27dbc4e900b",
+      "metadata": "1e78aae567ad84bc3eb48fbf023aa52c82b622148e986f1b1b0b62a322e09ea0",
+      "text": "ce74c8dce278f2b1c75d8f169fe9954f7fcc2f6151e15dced35a1aea5d2a7b7d",
       "dom": "bb79aec2dee45a0e5ace09cc9cc8aab258aeff3d2faad86d5d57ba75edc29cf0",
       "links": "7a9c3ef3eefaf04604e3937a4616efe65a9610887a8a14781c916b393bde9379",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "e316797c75836d979364fc52f8fc15c9ce1036e11d05c95d8b9422e7e226fc63"
+      "structuredData": "7fd6fdf53158eb78a6dbbdd070b03ba3310f52784480fd55723571703486d1ef"
     },
     "en/services/dishwashers/index.html": {
       "metadata": "bb04d04bde7b11d83983d56d912ed4052ed894c5ceb3818140dcf6ad39df1cec",
@@ -368,9 +368,9 @@
     },
     "en/services/washing-machines/index.html": {
       "metadata": "34347271e9e474bd5360da9fb65098564baf7a2bcdb2a874bd0167bbb7ad7b9f",
-      "text": "588b3a73abc78d6b6f40230caa2a147353b8dd1431906965178fad6bc0e5acf6",
+      "text": "042480b019a18b9024d0a293a66bc2ef1af76428794af3e093641adc50951ce2",
       "dom": "3479e9ad8c267963d95f4e7714cb1ee4473650375fbfabba26779c53795733a8",
-      "links": "86a63347d62e9105e805b9afc4894fe5f592d2a51ee425bb052cfb34b66a7b84",
+      "links": "54cbd363f110b4b401033d115a2384337dc37ac8a5b4b12c0088006975c505f8",
       "images": "3d41617daba506c19082eb1d6e25bdfc7b6303c533133589e409c1d391a61b79",
       "structuredData": "d7817323514f6664f23dd298542543997663c938f697c837c62bce406684b31f"
     },
@@ -384,11 +384,11 @@
     },
     "ka/articles/ac-cleaning-importance/index.html": {
       "metadata": "2d8a841fa4e557be808d3165da2404d98f1f668bac1a5d607cb423cfa0c98c0c",
-      "text": "2fb7bfc13ee83eec21baa9a2faa82644b78644306a5e997122df7ea4e9476be0",
-      "dom": "99f8cd4658f864d58b8989987f25ad791388931842fcf197ddce266cb74f158a",
-      "links": "daeb9350fb7f5c2f433dbe040b6be4d6ca75eea3f1976d24c813816be85c4518",
+      "text": "cf187dd0ee87b3a510c6db406db0f7ba977b52e65db03683f3fe3f0d94155542",
+      "dom": "cb0b1ab806d2e1e7a0c47b1dd91eb3076252653c75d6933a1c419b14bdf7c4b1",
+      "links": "14af9744bb0ac165e7ed8d3563b596827316c8b97bfe2840c4106d3bcc76ad71",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "d9578023774a55006ee9259103a575da6ba1122becf9d46fb76fff06d359de2a"
+      "structuredData": "6bb9dbc19607580d7ecbe848184550f5f80da903c47bc282a5c0dab8638df19a"
     },
     "ka/articles/ac-not-cooling/index.html": {
       "metadata": "8956856adaf8e82dfff1b1f86e626201d629ea59ac153df007b9032ec0edac3b",
@@ -503,12 +503,12 @@
       "structuredData": "69a78b5f1e38557f7369c60ddeefc92ee13f9dbc84cdb640c7a6be0fc073ac51"
     },
     "ka/services/ac-repair/index.html": {
-      "metadata": "c838fc4ca06393f6d5439c10fbb46a4b2bad1cd73c3298dd528d3ae5f2a4938e",
-      "text": "f1caf3953982dca0bae3633d99401acfe8a043a91a207c181fc09fa54a7c2324",
+      "metadata": "9f089bf64ebdd0b4b109fc963961b435aff395bb0dc0c10fb02ec7fca02093e2",
+      "text": "747af52f771f22b685602b0c5ddf4c1cd6a6fa4e19e29bbd30cf4348af131e22",
       "dom": "9ae517a631931faffd15a50685981651d7b74a3d3ce6aca4bdb0538ce0c42c63",
       "links": "2961100cb5c82c1d7c7b69284e071a7612ed9a9da7615d364d7da272d78c4c34",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "2ce2f5c996849ddd0d60991dca88fa1f3e4b8dd037182253007eb72c2129a243"
+      "structuredData": "29da85c4def6681c01c22a05d19ce1d264f3c97787dfa5e49b4f845b7a7ec8bd"
     },
     "ka/services/dishwashers/index.html": {
       "metadata": "86a7f28a257c0cfbfb1138198f98afb77e6143e5822f90e4539fc7d8d1095596",
@@ -575,12 +575,12 @@
       "structuredData": "448123b4f34f7d902b6cb57e76f1b7a9002c6560f071f7109d051c719cf88e8b"
     },
     "ka/services/washing-machines/index.html": {
-      "metadata": "3a37ce70a39f049c2eb05aeb97f1cc9c915824e73703514aeb418197dc8b7717",
-      "text": "4c9d0b92e15afd187fa67e40d1b5a7e4f078dfe7c8d40efe9ad50a355ed9519b",
+      "metadata": "c71453a2cbaa1b71c2dd30009d0dc31a1c42ce222d7d054465098a2fba9bafcf",
+      "text": "4941267a8babe2617d78f1a1b4086f58b172cd727c55f10ef5d9bf52ae3226f5",
       "dom": "b18e7539e51137f7ab05829fd528279b28a272327fcfb08fef0d598c203b5ff4",
-      "links": "632f620edbde13cd30b7f8ff51a6edbd4fdd52a05646602042b179bbe222b2bb",
+      "links": "08e9b0f0af24b3ac642d315a4fba069b00894cdeb96e41337fa4af8dab4d43cc",
       "images": "34d3c865e0e30bf681b934a1ae6268d38197deb47bb7c5f438c0d047b8b5c104",
-      "structuredData": "d265f74097cd0f887fac363208be650f80479252d4dff31cb2c5d6ddd6d54d25"
+      "structuredData": "b1fc0a7d07b928b5a5a26645ddf20672ed7950d14f65283d7a0e67ed582339f5"
     },
     "prices/index.html": {
       "metadata": "c70897e833ef2bc95bd8588c1549e5ec86a18525d619a38c18b884b9e70c7ffc",
@@ -607,12 +607,12 @@
       "structuredData": "c6c291bbf77d55baf95cad10edf57ef1538b79c2aa33084bdfb8312f6af6689c"
     },
     "services/ac-repair/index.html": {
-      "metadata": "ff453c991e5cf3497ac46cd455392c4f0692b37f2ed00fcbee97895b5ca832e5",
-      "text": "5cf4c3919f866f583cb84edba54d16e6d17ce1475677a5fcacff27770605d0a5",
+      "metadata": "befc7dc5fe03318814081e9e86d3066773fdcd68aabb5226c837a7a6e8f4a062",
+      "text": "8e54b09d25830f0e65acbae532078d3291710470d8e36d4b5b1711242021ef5c",
       "dom": "0826516093b5d314cf16f31818c890c94d0fe7531e87ffe7998cacdbb264c9cf",
       "links": "00da4437062488555a810b1cc4721528f5937dc80107e809e3bc1183766af1e1",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "438516d40a685fb4bf048e9780ffa4101db9c5b21666a868f86b4fb4316bcc6d"
+      "structuredData": "01d2203577b2e463ee5a760df6ffb730912f6f4f365d8c2832a4606a1d9b4aa9"
     },
     "services/dishwashers/index.html": {
       "metadata": "44a08a31b4bfc36e2023516d774649f907c9821295c416e0db18056a40c0d051",
@@ -680,9 +680,9 @@
     },
     "services/washing-machines/index.html": {
       "metadata": "076f1572a77a5c98f5a142c979ed803d566bf54d9fcfaafe3cc78500d149672c",
-      "text": "63737140ae8a8d2b2e7ebe40a89c16fea1ed4ea019de0c2e7522891e66e55d39",
+      "text": "757eab005beeb42bb5babdf0013eff5bde8a404388f848652ca2a939b209df09",
       "dom": "f4b956ad2f1cc230f90ce35475f342be74005e5a7d8590b9d964ccf1751465f3",
-      "links": "b2ca759976e530bc587dbd354b2b58bb90aa165401c6537c121628f65843697e",
+      "links": "d54d97a8ef72e99b923bda7d4cdca50306ae2b74f82b47ed280a681d1d0d8792",
       "images": "5eacf84759ab3434891ee8cef55761800e2fb2522f87a7d4235e55ac75acbae6",
       "structuredData": "ace8f13dd8ea277bf4c7d7c0652015065c1fe67df13f138dc3f0724fed165b02"
     }
