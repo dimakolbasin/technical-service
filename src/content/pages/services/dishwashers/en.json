@@ -318,69 +318,25 @@
     ]
   },
   "caseStudies": {
-    "title": "Diagnostic scenarios in Batumi",
-    "lead": "These are service-specific repair scenarios, not invented statistics or dated jobs.",
+    "title": "What a technician checks for common dishwasher faults",
     "applianceLabel": "Appliance",
     "symptomLabel": "Symptom",
     "diagnosisLabel": "Diagnostics",
     "workDoneLabel": "What we do",
-    "resultLabel": "Check result",
+    "resultLabel": "How we check",
     "areaLabel": "Area",
     "items": [
       {
-        "title": "Scenario 1",
-        "appliance": "dishwasher",
-        "symptom": "Repeated dishwasher fault that needs targeted diagnostics.",
-        "diagnosis": "Filters, spray arms, drain pump, circulation pump, Aquastop, heater and seals are checked separately.",
-        "workDone": "Clean, adjust or replace the confirmed failed part after approval.",
-        "result": "A short wash cycle confirms drain, heating and leak-free operation.",
-        "area": "Center / Old Batumi",
-        "time": "1-2 hours",
-        "priceHint": "After diagnostics, usually from 80 GEL for labor"
+        "title": "Water stays at the bottom",
+        "diagnosis": "We check the filter, drain hose and pump.",
+        "workDone": "If we find a blockage, we clear the drain.",
+        "result": "We run a test cycle to check that the water drains."
       },
       {
-        "title": "Scenario 2",
-        "appliance": "dishwasher",
-        "symptom": "Unstable dishwasher operation after active use.",
-        "diagnosis": "Filters, spray arms, drain pump, circulation pump, Aquastop, heater and seals are checked separately.",
-        "workDone": "Remove blockage/wear cause or agree part replacement after testing.",
-        "result": "A short wash cycle confirms drain, heating and leak-free operation.",
-        "area": "Khimshiashvili / New Boulevard",
-        "time": "1.5-2 hours",
-        "priceHint": "After diagnostics, usually from 80 GEL for labor"
-      },
-      {
-        "title": "Scenario 3",
-        "appliance": "Bosch dishwasher",
-        "symptom": "Water remains at the bottom",
-        "diagnosis": "We check the filter, drain pump and non-return valve.",
-        "workDone": "Clean the drain path or approve pump replacement.",
-        "result": "Water leaves the chamber on the test cycle.",
-        "time": "1-2 hours",
-        "priceHint": "from 80 GEL",
-        "area": "Batumi city center"
-      },
-      {
-        "title": "Scenario 4",
-        "appliance": "Beko dishwasher",
-        "symptom": "Leak appears under the door",
-        "diagnosis": "We inspect the seal, spray arm and machine level.",
-        "workDone": "Clean the door edge, adjust fit or replace the seal.",
-        "result": "The leak does not repeat on a short program.",
-        "time": "1.5 hours",
-        "priceHint": "after inspection",
-        "area": "Khimshiashvili"
-      },
-      {
-        "title": "Scenario 5",
-        "appliance": "Samsung dishwasher",
-        "symptom": "Dishes come out dirty",
-        "diagnosis": "We check spray nozzles, circulation pump and heating.",
-        "workDone": "Clean spray arms and test water temperature and pressure.",
-        "result": "Washing becomes even without white residue.",
-        "time": "1-2 hours",
-        "priceHint": "from 80 GEL",
-        "area": "Airport area"
+        "title": "Water leaks from under the door",
+        "diagnosis": "We check the door seal, spray arm and how the dishwasher is positioned.",
+        "workDone": "Once we find the cause, we fix it.",
+        "result": "We run a short cycle and check whether the leak returns."
       }
     ],
     "timeLabel": "Time",
