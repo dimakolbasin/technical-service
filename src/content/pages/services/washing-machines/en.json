@@ -10,7 +10,7 @@
         "No heating / heater error.",
         "Noise, vibration, or leaks.",
         "Won't start / control board errors.",
-        "On-site visits are available in Batumi city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio; exact timing depends on address and technician load."
+        "On-site visits are available in Batumi city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio, plus the surrounding area within roughly 40 km, including Chakvi and Kobuleti; exact timing depends on address and technician load."
       ]
     },
     {
@@ -26,7 +26,7 @@
       "title": "Timing & warranty",
       "items": [
         "Most jobs take 1–2 hours.",
-        "Warranty on work and parts.",
+        "Warranty on work and parts — 1 year. Terms are on the prices page.",
         "On-site visit across Batumi."
       ]
     },
@@ -69,7 +69,7 @@
       "title": "Local Batumi conditions",
       "items": [
         "We confirm model, access and symptom before the visit.",
-        "Service covers central Batumi, Khimshiashvili, New Boulevard, Boni, Airport area and Angisa.",
+        "Service covers central Batumi, Khimshiashvili, New Boulevard, Boni, Airport area and Angisa, plus the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti.",
         "A test cycle must confirm drain, spin and leak-free operation."
       ]
     }
@@ -237,7 +237,7 @@
     "items": [
       {
         "question": "Why does the washer stop before spin?",
-        "answer": "Usually because water has not drained, the load is unbalanced, or a pump/sensor fault stops the program. Common service areas include the city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio."
+        "answer": "Usually because water has not drained, the load is unbalanced, or a pump/sensor fault stops the program. Common service areas include the city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio, plus the surrounding area within roughly 40 km, including Chakvi and Kobuleti."
       },
       {
         "question": "Can I clean the filter myself?",
@@ -249,7 +249,7 @@
       },
       {
         "question": "How do I book an appliance technician in Batumi?",
-        "answer": "Call or message us on WhatsApp — the technician comes the same day, daily 9:00–22:00. On-site diagnostics cost 20 GEL, and the repair price is agreed before any work starts. We cover all Batumi districts and Gonio."
+        "answer": "Call or message us on WhatsApp — the technician comes the same day, daily 9:00–22:00. On-site diagnostics are 20 GEL (free if you go ahead with the repair), and the repair price is agreed before any work starts. We cover all Batumi districts and the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti."
       }
     ]
   },
@@ -354,8 +354,8 @@
     "items": ["LG", "Samsung", "Bosch", "Beko", "Indesit", "Whirlpool", "Ariston", "Candy"]
   },
   "trustSignals": {
-    "title": "Verifiable service terms",
-    "lead": "Only details the customer can see before or during the repair.",
+    "title": "Service terms",
+    "lead": "What to know before the repair starts.",
     "items": [
       "The drain, spin and leak test is visible before the visit is closed.",
       "Bearing, pump, heater and module work are priced as separate repair paths.",
@@ -364,7 +364,7 @@
   },
   "caseStudies": {
     "title": "Diagnostic scenarios in Batumi",
-    "lead": "These are service-specific repair scenarios, not invented statistics or dated jobs.",
+    "lead": "Typical scenarios: how the technician checks the appliance and what happens next.",
     "applianceLabel": "Appliance",
     "symptomLabel": "Symptom",
     "diagnosisLabel": "Diagnostics",
@@ -379,9 +379,8 @@
         "diagnosis": "Drain filter, pump, bearings, shock absorbers, heater and water-level sensor are checked separately.",
         "workDone": "Clean, adjust or replace the confirmed failed part after approval.",
         "result": "A test cycle must confirm drain, spin and leak-free operation.",
-        "area": "Khimshiashvili / New Boulevard",
         "time": "1-2 hours",
-        "priceHint": "After diagnostics, usually from 70 GEL for labor"
+        "priceHint": "After diagnostics, usually from 80 GEL for labor"
       },
       {
         "title": "Scenario 2",
@@ -390,9 +389,8 @@
         "diagnosis": "Drain filter, pump, bearings, shock absorbers, heater and water-level sensor are checked separately.",
         "workDone": "Remove blockage/wear cause or agree part replacement after testing.",
         "result": "A test cycle must confirm drain, spin and leak-free operation.",
-        "area": "Center / Boni",
         "time": "1.5-2 hours",
-        "priceHint": "After diagnostics, usually from 70 GEL for labor"
+        "priceHint": "After diagnostics, usually from 80 GEL for labor"
       },
       {
         "title": "Scenario 3",
@@ -402,8 +400,7 @@
         "workDone": "Clean the drain path or replace the pump after approval.",
         "result": "The washer drains and unlocks normally on a short test.",
         "time": "1-1.5 hours",
-        "priceHint": "from 70 GEL",
-        "area": "New Boulevard"
+        "priceHint": "from 80 GEL"
       },
       {
         "title": "Scenario 4",
@@ -413,8 +410,7 @@
         "workDone": "Level the washer or replace worn dampers after approval.",
         "result": "Spin cycle runs with less vibration.",
         "time": "1.5-2 hours",
-        "priceHint": "after component check",
-        "area": "Boni"
+        "priceHint": "after component check"
       },
       {
         "title": "Scenario 5",
@@ -424,32 +420,31 @@
         "workDone": "Replace the heater or repair the contact after approval.",
         "result": "The program reaches heat and completes normally.",
         "time": "1.5 hours",
-        "priceHint": "from 90 GEL",
-        "area": "Gonio"
+        "priceHint": "from 90 GEL"
       }
     ],
     "timeLabel": "Time",
     "priceHintLabel": "Price guide"
   },
   "photos": {
-    "title": "Job photos",
-    "lead": "Typical on-site work scenes: diagnostics, access to components, and careful testing after repair.",
+    "title": "How the work looks: illustrations",
+    "lead": "Illustrations of typical steps, not photos from specific jobs.",
     "items": [
       {
         "src": "/assets/images/jobs/washing-machine-repair-batumi-1.jpg",
-        "alt": "Bosch washing machine repair in Batumi, Khimshiashvili district",
+        "alt": "Illustration: washing machine repair",
         "width": 640,
         "height": 480
       },
       {
         "src": "/assets/images/jobs/washing-machine-repair-batumi-2.jpg",
-        "alt": "Washing machine drain filter check in Batumi, New Boulevard",
+        "alt": "Illustration: washing machine drain filter check",
         "width": 640,
         "height": 480
       },
       {
         "src": "/assets/images/jobs/washing-machine-repair-batumi-3.jpg",
-        "alt": "Washer drum and lower panel diagnostics in Batumi",
+        "alt": "Illustration: washer drum and lower panel diagnostics",
         "width": 640,
         "height": 480
       }

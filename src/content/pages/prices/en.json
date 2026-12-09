@@ -912,9 +912,13 @@
   ],
   "importantNotes": [
     "Final cost is set after diagnostics.",
+    "Diagnostics is 20 GEL only if you decline the repair; it is free when you go ahead with it.",
     "Parts are paid separately.",
-    "Warranty covers labor and parts.",
-    "Repair time — from 30 minutes."
+    "Repair time — from 30 minutes.",
+    "Warranty: 1 year on the work we do and on the parts we supply.",
+    "If the same fault comes back within that period, we fix it free of charge, including the visit and labor.",
+    "The warranty does not cover mechanical damage after the repair, DIY disassembly or repairs by another shop, or power and water supply faults.",
+    "Parts supplied by the customer are not covered: we stand behind our work and the parts we supply ourselves."
   ],
   "contactCard": {
     "title": "My contacts",

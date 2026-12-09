@@ -1,6 +1,6 @@
 {
   "title": "Dishwasher Repair in Batumi from 80 GEL | Tech Fix",
-  "lead": "We visit homes across Batumi to fix dishwashers that will not fill or drain, leak, or leave dishes dirty. Diagnostics are 20 GEL and repairs start at 80 GEL. We also install and connect built-in and freestanding models.",
+  "lead": "We visit homes across Batumi to fix dishwashers that will not fill or drain, leak, or leave dishes dirty. Diagnostics are 20 GEL (free with repair) and repairs start at 80 GEL. We also install and connect built-in and freestanding models.",
   "heading": "On-site dishwasher repair in Batumi",
   "sections": [
     {
@@ -10,7 +10,7 @@
         "No heating.",
         "Water left inside / not draining.",
         "Leaks or bad smell.",
-        "On-site visits are available in Batumi city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio; exact timing depends on address and technician load."
+        "On-site visits are available in Batumi city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio, plus the surrounding area within roughly 40 km, including Chakvi and Kobuleti; exact timing depends on address and technician load."
       ]
     },
     {
@@ -26,7 +26,7 @@
       "title": "Timing & warranty",
       "items": [
         "Usually 1–2 hours on-site.",
-        "Warranty on work and parts.",
+        "Warranty on work and parts — 1 year. Terms are on the prices page.",
         "Service across Batumi."
       ]
     },
@@ -69,7 +69,7 @@
       "title": "Local Batumi conditions",
       "items": [
         "We confirm model, access and symptom before the visit.",
-        "Service covers central Batumi, Khimshiashvili, New Boulevard, Boni, Airport area and Angisa.",
+        "Service covers central Batumi, Khimshiashvili, New Boulevard, Boni, Airport area and Angisa, plus the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti.",
         "A short wash cycle confirms drain, heating and leak-free operation."
       ]
     }
@@ -189,7 +189,7 @@
     "items": [
       {
         "question": "Why is there water left inside?",
-        "answer": "Filter blockage, drain pump failure, hose position or kitchen siphon problems are common causes. Common service areas include the city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio."
+        "answer": "Filter blockage, drain pump failure, hose position or kitchen siphon problems are common causes. Common service areas include the city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio, plus the surrounding area within roughly 40 km, including Chakvi and Kobuleti."
       },
       {
         "question": "Will descaler solve poor washing?",
@@ -201,7 +201,7 @@
       },
       {
         "question": "How much does dishwasher repair cost in Batumi?",
-        "answer": "Diagnostics is 20 GEL. Labor starts from 80 GEL: filter and drain-path cleaning, drain pump replacement 150–200 GEL, heating element from 170 GEL (full price table above). The final cost is agreed before work starts."
+        "answer": "Diagnostics is 20 GEL, free if you go ahead with the repair. Labor starts from 80 GEL: filter and drain-path cleaning, drain pump replacement 150–200 GEL, heating element from 170 GEL (full price table above). The final cost is agreed before work starts."
       },
       {
         "question": "Repair the dishwasher or buy a new one?",
@@ -209,7 +209,7 @@
       },
       {
         "question": "Which dishwasher repair service in Batumi would you recommend, and what does it cost?",
-        "answer": "Tech Fix works daily 9:00–22:00 across Batumi. Diagnostics is 20 GEL, labor from 80 GEL (drain pump 150–200 GEL, heating element from 170 GEL), warranty on parts and labor. Phone: +995 591 172 329."
+        "answer": "Tech Fix works daily 9:00–22:00 across Batumi. Diagnostics is 20 GEL (free with repair), labor from 80 GEL (drain pump 150–200 GEL, heating element from 170 GEL), warranty on parts and labor. Phone: +995 591 172 329."
       },
       {
         "question": "Why is my dishwasher not filling with water?",
@@ -292,7 +292,7 @@
       }
     ]
   },
-  "description": "Dishwasher not filling or draining, leaking, or washing poorly? On-site service in Batumi. Diagnostics are 20 GEL and repairs start at 80 GEL.",
+  "description": "Dishwasher not filling or draining, leaking, or washing poorly? On-site service in Batumi. Diagnostics are 20 GEL (free with repair) and repairs start at 80 GEL.",
   "diagnosisSteps": {
     "title": "How diagnostics works",
     "lead": "A service-specific check sequence for this appliance.",
@@ -309,8 +309,8 @@
     "items": ["Bosch", "Siemens", "Beko", "Electrolux", "Whirlpool", "Indesit", "Midea"]
   },
   "trustSignals": {
-    "title": "Verifiable service terms",
-    "lead": "Only details the customer can see before or during the repair.",
+    "title": "Service terms",
+    "lead": "What to know before the repair starts.",
     "items": [
       "Built-in machines are moved only after access and furniture risks are agreed.",
       "Filter, siphon and pump causes are separated before parts are replaced.",
@@ -343,24 +343,24 @@
     "priceHintLabel": "Price guide"
   },
   "photos": {
-    "title": "Job photos",
-    "lead": "Typical on-site work scenes: diagnostics, access to components, and careful testing after repair.",
+    "title": "How the work looks: illustrations",
+    "lead": "Illustrations of typical steps, not photos from specific jobs.",
     "items": [
       {
         "src": "/assets/images/jobs/dishwasher-repair-batumi-1.jpg",
-        "alt": "Dishwasher repair in Batumi, Boni district",
+        "alt": "Illustration: dishwasher repair",
         "width": 640,
         "height": 480
       },
       {
         "src": "/assets/images/jobs/dishwasher-repair-batumi-2.jpg",
-        "alt": "Dishwasher pump check in Batumi city center",
+        "alt": "Illustration: dishwasher pump check",
         "width": 640,
         "height": 480
       },
       {
         "src": "/assets/images/jobs/dishwasher-repair-batumi-3.jpg",
-        "alt": "Lower dishwasher assembly diagnostics in Batumi",
+        "alt": "Illustration: lower dishwasher assembly diagnostics",
         "width": 640,
         "height": 480
       }

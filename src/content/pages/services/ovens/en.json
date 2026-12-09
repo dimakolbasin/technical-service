@@ -10,7 +10,7 @@
         "Unstable temperature.",
         "Convection not working.",
         "Thermostat or sensor errors.",
-        "On-site visits are available in Batumi city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio; exact timing depends on address and technician load."
+        "On-site visits are available in Batumi city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio, plus the surrounding area within roughly 40 km, including Chakvi and Kobuleti; exact timing depends on address and technician load."
       ]
     },
     {
@@ -26,7 +26,7 @@
       "title": "Timing & warranty",
       "items": [
         "Most jobs take 1–2 hours.",
-        "Warranty on work and parts.",
+        "Warranty on work and parts — 1 year. Terms are on the prices page.",
         "Service across Batumi."
       ]
     },
@@ -60,7 +60,7 @@
       "title": "Local Batumi conditions",
       "items": [
         "We confirm model, access and symptom before the visit.",
-        "Service covers central Batumi, Khimshiashvili, New Boulevard, Boni, Airport area and Angisa.",
+        "Service covers central Batumi, Khimshiashvili, New Boulevard, Boni, Airport area and Angisa, plus the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti.",
         "The failed heating mode is tested after repair."
       ]
     }
@@ -121,7 +121,7 @@
     "items": [
       {
         "question": "Why is the light on but there is no heat?",
-        "answer": "Power may reach the oven while the heating element, selector, sensor or wiring has failed. Common service areas include the city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio."
+        "answer": "Power may reach the oven while the heating element, selector, sensor or wiring has failed. Common service areas include the city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio, plus the surrounding area within roughly 40 km, including Chakvi and Kobuleti."
       },
       {
         "question": "Is it dangerous if the breaker trips?",
@@ -207,8 +207,8 @@
     "items": ["Bosch", "Electrolux", "Gorenje", "Beko", "Ariston", "Zanussi", "Samsung"]
   },
   "trustSignals": {
-    "title": "Verifiable service terms",
-    "lead": "Only details the customer can see before or during the repair.",
+    "title": "Service terms",
+    "lead": "What to know before the repair starts.",
     "items": [
       "The failed mode is identified before replacing a heating element.",
       "Wiring and overheated terminals are checked when the breaker trips.",
@@ -217,7 +217,7 @@
   },
   "caseStudies": {
     "title": "Diagnostic scenarios in Batumi",
-    "lead": "These are service-specific repair scenarios, not invented statistics or dated jobs.",
+    "lead": "Typical scenarios: how the technician checks the appliance and what happens next.",
     "applianceLabel": "Appliance",
     "symptomLabel": "Symptom",
     "diagnosisLabel": "Diagnostics",
@@ -232,9 +232,8 @@
         "diagnosis": "Heating elements, thermostat, temperature sensor, mode switch, wiring and fan are checked separately.",
         "workDone": "Clean, adjust or replace the confirmed failed part after approval.",
         "result": "The failed heating mode is tested after repair.",
-        "area": "Khimshiashvili / New Boulevard",
         "time": "1-2 hours",
-        "priceHint": "After diagnostics, usually from 70 GEL for labor"
+        "priceHint": "named after diagnostics, before work starts"
       },
       {
         "title": "Scenario 2",
@@ -243,9 +242,8 @@
         "diagnosis": "Heating elements, thermostat, temperature sensor, mode switch, wiring and fan are checked separately.",
         "workDone": "Remove blockage/wear cause or agree part replacement after testing.",
         "result": "The failed heating mode is tested after repair.",
-        "area": "Center / Angisa",
         "time": "1.5-2 hours",
-        "priceHint": "After diagnostics, usually from 70 GEL for labor"
+        "priceHint": "named after diagnostics, before work starts"
       },
       {
         "title": "Scenario 3",
@@ -255,8 +253,7 @@
         "workDone": "Replace the element or restore the contact after approval.",
         "result": "The oven reaches temperature evenly.",
         "time": "1.5-2 hours",
-        "priceHint": "from 90 GEL",
-        "area": "Batumi city center"
+        "priceHint": "named after diagnostics, before work starts"
       },
       {
         "title": "Scenario 4",
@@ -266,8 +263,7 @@
         "workDone": "Adjust or replace the faulty element after approval.",
         "result": "Temperature stays closer to the selected mode.",
         "time": "1-1.5 hours",
-        "priceHint": "after diagnostics",
-        "area": "Khimshiashvili"
+        "priceHint": "after diagnostics"
       },
       {
         "title": "Scenario 5",
@@ -277,32 +273,31 @@
         "workDone": "Clean the contact area and test flame holding.",
         "result": "The oven runs without repeated shutdown.",
         "time": "1.5 hours",
-        "priceHint": "from 80 GEL",
-        "area": "Gonio"
+        "priceHint": "named after diagnostics, before work starts"
       }
     ],
     "timeLabel": "Time",
     "priceHintLabel": "Price guide"
   },
   "photos": {
-    "title": "Job photos",
-    "lead": "Typical on-site work scenes: diagnostics, access to components, and careful testing after repair.",
+    "title": "How the work looks: illustrations",
+    "lead": "Illustrations of typical steps, not photos from specific jobs.",
     "items": [
       {
         "src": "/assets/images/jobs/oven-repair-batumi-1.jpg",
-        "alt": "Built-in oven repair in Batumi, Boni district",
+        "alt": "Illustration: built-in oven repair",
         "width": 640,
         "height": 480
       },
       {
         "src": "/assets/images/jobs/oven-repair-batumi-2.jpg",
-        "alt": "Oven heating element check in Batumi city center",
+        "alt": "Illustration: oven heating element check",
         "width": 640,
         "height": 480
       },
       {
         "src": "/assets/images/jobs/oven-repair-batumi-3.jpg",
-        "alt": "Built-in oven wiring diagnostics in Batumi",
+        "alt": "Illustration: built-in oven wiring diagnostics",
         "width": 640,
         "height": 480
       }

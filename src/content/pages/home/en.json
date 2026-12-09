@@ -3,11 +3,11 @@
   "metaDescription": "Home appliance repair in Batumi: washers, dishwashers, fridges, AC units, ovens, cooktops, dryers and gas boilers. On-site diagnostics and warranty.",
   "badge": "Batumi",
   "title": "Home appliance repair in Batumi",
-  "lead": "Home appliance repair in Batumi with on-site diagnostics, clear pricing, and warranty on repairs and parts.",
+  "lead": "Home appliance repair in Batumi with on-site diagnostics, clear pricing, and a 1-year warranty on repairs and parts.",
   "ctaPrimary": "Call now",
   "ctaSecondary": "Message on WhatsApp",
   "heroCardIcon": "icon-tools.png",
-  "heroCardText": "City-wide visits, flexible scheduling, and up to 6 months warranty.",
+  "heroCardText": "City-wide visits, flexible scheduling, and a 1-year warranty.",
   "services": {
     "title": "What we repair",
     "lead": "Most common appliances we handle every day.",
@@ -74,7 +74,7 @@
         "text": "We agree on a convenient time and come to your location."
       },
       {
-        "title": "Warranty included",
+        "title": "1-year warranty",
         "text": "We document warranty terms in the work order."
       },
       {
@@ -131,7 +131,7 @@
       },
       {
         "label": "Service area",
-        "value": "Batumi and Gonio"
+        "value": "Batumi and the surrounding area within roughly 40 km"
       }
     ]
   },
@@ -157,7 +157,7 @@
       },
       {
         "question": "Do you provide a warranty?",
-        "answer": "Yes, the term depends on the type of repair"
+        "answer": "Yes. The warranty is 1 year on the work we do and on the parts we supply. If the same fault comes back within that period, we fix it free of charge. Full terms are on the prices page."
       }
     ]
   },
@@ -181,7 +181,7 @@
       },
       {
         "label": "Areas",
-        "value": "Old Batumi, Rustaveli, Khimshiashvili, Bagrationi, Aghmashenebeli, Javakhishvili, Tamar, Boni-Gorodok",
+        "value": "All Batumi districts and the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti",
         "type": "area"
       }
     ],
@@ -199,8 +199,8 @@
       "linkKey": "contacts"
     }
   },
-  "chips": ["Batumi", "RU / GE / EN", "Cash / cashless", "Repair warranty"],
-  "heroNote": "Call-out and diagnostics 20 GEL",
+  "chips": ["Batumi", "RU / GE / EN", "Cash / cashless", "1-year warranty"],
+  "heroNote": "Call-out and diagnostics 20 GEL, free with repair",
   "brands": {
     "title": "Brands we repair",
     "lead": "Popular home appliance brands we work with.",
@@ -309,44 +309,14 @@
     }
   },
   "reviews": {
-    "title": "Customer Reviews",
-    "lead": "What customers usually mention after a service visit.",
+    "title": "Reviews of Tech Fix",
+    "lead": "Every customer review is on Tech Fix's Google profile. You can leave yours there too.",
     "avatarAlt": "Photo of client {name}",
     "ratingLabel": "Rating 5 out of 5",
-    "items": [
-      {
-        "name": "Julia F.",
-        "text": "The washing machine on Khimshiashvili would not drain. The technician came quickly, cleaned the filter and pump, no unnecessary upsell.",
-        "rating": 5,
-        "sourceName": "Google Maps"
-      },
-      {
-        "name": "Andrew K.",
-        "text": "Our fridge near New Boulevard stopped cooling properly. The cause and price were explained before repair, now it works normally.",
-        "rating": 5,
-        "sourceName": "WhatsApp"
-      },
-      {
-        "name": "Marina S.",
-        "text": "Oven repair in Boni was done in one visit. They were a little late because of traffic, warned us in advance, and worked neatly.",
-        "rating": 5,
-        "sourceName": "Google Maps"
-      },
-      {
-        "name": "George N.",
-        "text": "The dishwasher near the airport area was not draining. They arrived with tools, opened the lower assembly, and water drained on the test.",
-        "rating": 5,
-        "sourceName": "Direct client"
-      },
-      {
-        "name": "Catherine L.",
-        "text": "AC cleaning in Gonio helped with the smell and airflow. I liked that they showed the dirty filter before cleaning.",
-        "rating": 5,
-        "sourceName": "Google Maps"
-      }
-    ],
+    "items": [],
     "sourceFallbackLabel": "Google reviews",
-    "leaveReviewLabel": "Leave a review"
+    "leaveReviewLabel": "Leave a review",
+    "readLabel": "Read on Google"
   },
   "searchPhrases": {
     "title": "Common searches",

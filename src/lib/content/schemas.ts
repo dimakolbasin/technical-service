@@ -332,6 +332,7 @@ export const homeSchema = z.looseObject({
       lead: z.string().min(1),
       avatarAlt: z.string().min(1),
       ratingLabel: z.string().min(1),
+      readLabel: optionalText,
       leaveReviewLabel: z.string().min(1),
       items: z.array(
         z.looseObject({

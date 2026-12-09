@@ -10,7 +10,7 @@
         "Sensor and board errors.",
         "Weak hot water or heating.",
         "Leaks and pressure drops.",
-        "On-site visits are available in Batumi city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio; exact timing depends on address and technician load."
+        "On-site visits are available in Batumi city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio, plus the surrounding area within roughly 40 km, including Chakvi and Kobuleti; exact timing depends on address and technician load."
       ]
     },
     {
@@ -69,7 +69,7 @@
       "title": "Local Batumi conditions",
       "items": [
         "We confirm model, access and symptom before the visit.",
-        "Service covers central Batumi, Khimshiashvili, New Boulevard, Boni, Airport area and Angisa.",
+        "Service covers central Batumi, Khimshiashvili, New Boulevard, Boni, Airport area and Angisa, plus the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti.",
         "Start-up, hot water and pressure stability are tested after service."
       ]
     },
@@ -79,7 +79,7 @@
         "Gas geyser repair: no ignition, weak hot water flow, flame going out.",
         "Geyser heat exchanger descaling and maintenance.",
         "Electric water heater repair: heating element, magnesium anode, thermostat, gaskets.",
-        "Same on-site terms and warranty as for boilers; Batumi and Gonio coverage."
+        "Same on-site terms and warranty as for boilers; Coverage: Batumi and the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti."
       ]
     }
   ],
@@ -222,7 +222,7 @@
     "items": [
       {
         "question": "What if I smell gas?",
-        "answer": "Shut off gas, ventilate, and call emergency gas service. Common service areas include the city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio."
+        "answer": "Shut off gas, ventilate, and call emergency gas service. Common service areas include the city center, Khimshiashvili, New Boulevard, Boni, Airport area and Gonio, plus the surrounding area within roughly 40 km, including Chakvi and Kobuleti."
       },
       {
         "question": "Why does boiler pressure drop?",
@@ -238,11 +238,11 @@
       },
       {
         "question": "Who repairs and services gas boilers and water heaters in Batumi?",
-        "answer": "Tech Fix repairs and services gas boilers and geysers, including heat exchanger descaling. Daily 9:00–22:00, diagnostics 20 GEL, maintenance from 80 GEL. Batumi and Gonio coverage. Phone: +995 591 172 329."
+        "answer": "Tech Fix repairs and services gas boilers and geysers, including heat exchanger descaling. Daily 9:00–22:00, diagnostics 20 GEL (free with repair), maintenance from 80 GEL. Coverage: Batumi and the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti. Phone: +995 591 172 329."
       },
       {
         "question": "How do I book an appliance technician in Batumi?",
-        "answer": "Call or message us on WhatsApp — the technician comes the same day, daily 9:00–22:00. On-site diagnostics cost 20 GEL, and the repair price is agreed before any work starts. We cover all Batumi districts and Gonio."
+        "answer": "Call or message us on WhatsApp — the technician comes the same day, daily 9:00–22:00. On-site diagnostics are 20 GEL (free if you go ahead with the repair), and the repair price is agreed before any work starts. We cover all Batumi districts and the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti."
       }
     ]
   },
@@ -327,8 +327,8 @@
     "items": ["Ariston", "Baxi", "Bosch", "Vaillant", "Immergas", "Beretta", "Ferroli"]
   },
   "trustSignals": {
-    "title": "Verifiable service terms",
-    "lead": "Only details the customer can see before or during the repair.",
+    "title": "Service terms",
+    "lead": "What to know before the repair starts.",
     "items": [
       "Gas odor is treated as an emergency safety issue, not as a normal repair lead.",
       "If a licensed gas utility is required, the customer is told directly.",
@@ -337,7 +337,7 @@
   },
   "caseStudies": {
     "title": "Diagnostic scenarios in Batumi",
-    "lead": "These are service-specific repair scenarios, not invented statistics or dated jobs.",
+    "lead": "Typical scenarios: how the technician checks the appliance and what happens next.",
     "applianceLabel": "Appliance",
     "symptomLabel": "Symptom",
     "diagnosisLabel": "Diagnostics",
@@ -352,9 +352,8 @@
         "diagnosis": "Error code, pressure, ignition electrode, burner, draft sensor, pump and heat exchanger are checked with safety first.",
         "workDone": "Clean, adjust or replace the confirmed failed part after approval.",
         "result": "Start-up, hot water and pressure stability are tested after service.",
-        "area": "Center / Khimshiashvili",
         "time": "1-2 hours",
-        "priceHint": "After diagnostics, usually from 70 GEL for labor"
+        "priceHint": "named after diagnostics, before work starts"
       },
       {
         "title": "Scenario 2",
@@ -363,9 +362,8 @@
         "diagnosis": "Error code, pressure, ignition electrode, burner, draft sensor, pump and heat exchanger are checked with safety first.",
         "workDone": "Remove blockage/wear cause or agree part replacement after testing.",
         "result": "Start-up, hot water and pressure stability are tested after service.",
-        "area": "Boni / Airport area",
         "time": "1.5-2 hours",
-        "priceHint": "After diagnostics, usually from 70 GEL for labor"
+        "priceHint": "named after diagnostics, before work starts"
       },
       {
         "title": "Scenario 3",
@@ -375,8 +373,7 @@
         "workDone": "Clean the electrode, test sensors and start safely.",
         "result": "The boiler starts without repeated error.",
         "time": "1-2 hours",
-        "priceHint": "after diagnostics",
-        "area": "Khimshiashvili"
+        "priceHint": "after diagnostics"
       },
       {
         "title": "Scenario 4",
@@ -386,8 +383,7 @@
         "workDone": "Recharge the vessel or identify the leak point for repair approval.",
         "result": "Pressure holds during the test run.",
         "time": "1.5-2 hours",
-        "priceHint": "from 80 GEL",
-        "area": "New Boulevard"
+        "priceHint": "named after diagnostics, before work starts"
       },
       {
         "title": "Scenario 5",
@@ -397,8 +393,7 @@
         "workDone": "Clean accessible parts or approve heat exchanger service.",
         "result": "Water temperature becomes steadier.",
         "time": "1.5 hours",
-        "priceHint": "after inspection",
-        "area": "Boni"
+        "priceHint": "after inspection"
       }
     ],
     "timeLabel": "Time",
@@ -434,24 +429,24 @@
     "linkLabel": "Open"
   },
   "photos": {
-    "title": "Job photos",
-    "lead": "Typical on-site work scenes: diagnostics, access to components, and careful testing after repair.",
+    "title": "How the work looks: illustrations",
+    "lead": "Illustrations of typical steps, not photos from specific jobs.",
     "items": [
       {
         "src": "/assets/images/jobs/gas-boiler-repair-batumi-1.jpg",
-        "alt": "Gas boiler repair in Batumi, New Boulevard",
+        "alt": "Illustration: gas boiler repair",
         "width": 640,
         "height": 480
       },
       {
         "src": "/assets/images/jobs/gas-boiler-repair-batumi-2.jpg",
-        "alt": "Gas boiler sensor check in Batumi, Khimshiashvili",
+        "alt": "Illustration: gas boiler sensor check",
         "width": 640,
         "height": 480
       },
       {
         "src": "/assets/images/jobs/gas-boiler-repair-batumi-3.jpg",
-        "alt": "Wall-mounted gas boiler diagnostics in Batumi",
+        "alt": "Illustration: wall-mounted gas boiler diagnostics",
         "width": 640,
         "height": 480
       }

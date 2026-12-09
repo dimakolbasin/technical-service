@@ -351,7 +351,15 @@ const contactsLabel = language.nav.find(
   )
 }
 
-{reviews && <HomeReviews reviews={reviews} leaveReviewUrl={leaveReviewUrl} />}
+{
+  reviews && (
+    <HomeReviews
+      reviews={reviews}
+      leaveReviewUrl={leaveReviewUrl}
+      readReviewsUrl={site.googleMaps}
+    />
+  )
+}
 
 {
   home.faq?.items?.length && (

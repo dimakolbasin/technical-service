@@ -48,7 +48,7 @@
           "type": "area"
         }
       ],
-      "note": "Call-out and diagnostics 20 GEL"
+      "note": "Call-out and diagnostics 20 GEL, free with repair"
     }
   ],
   "cta": {
@@ -65,7 +65,7 @@
     "hoursLabel": "Hours",
     "addressLabel": "Address",
     "areaLabel": "Service area",
-    "area": "Batumi: city center, Khimshiashvili, New Boulevard, Boni, Airport area, Angisa, Gonio, Chakvi",
+    "area": "All Batumi districts and the surrounding area within roughly 40 km, including Gonio, Chakvi and Kobuleti",
     "hours": "9:00–22:00 daily",
     "note": "On-site repairs in Batumi. We do not receive customers at this address."
   },
@@ -80,7 +80,7 @@
   "trustSignals": [
     {
       "label": "Call-out",
-      "value": "Across Batumi districts and nearby areas"
+      "value": "Batumi and the surrounding area within roughly 40 km"
     },
     {
       "label": "Pricing",
@@ -88,7 +88,7 @@
     },
     {
       "label": "Warranty",
-      "value": "Warranty terms are explained after diagnostics and repair"
+      "value": "1 year on work and the parts we supply; terms are on the prices page"
     }
   ],
   "trustLabels": {
