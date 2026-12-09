@@ -2,7 +2,7 @@
   "title": "Refrigerator not cooling | causes and repair in Batumi",
   "heading": "Refrigerator not cooling in Batumi",
   "lead": "Common causes of weak refrigerator cooling in Batumi: door seal, drain, No Frost, compressor, refrigerant and sensors.",
-  "description": "Common causes of weak refrigerator cooling in Batumi: door seal, drain, No Frost, compressor, refrigerant and sensors.",
+  "description": "Fridge not cooling in Batumi? Common causes: door seal, drain, No Frost, compressor, refrigerant and sensors — plus what to check safely first.",
   "sections": [
     {
       "title": "Common causes",
@@ -117,16 +117,16 @@
     "title": "Price guide",
     "items": [
       {
-        "label": "Diagnostics",
-        "value": "20 GEL",
+        "label": "Diagnostics (if repair is declined)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "Typical minor repair",
-        "value": "from 40 GEL",
+        "label": "Refrigerator repair",
+        "value": "from 40 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 40

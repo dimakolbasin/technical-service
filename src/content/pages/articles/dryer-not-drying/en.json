@@ -117,19 +117,19 @@
     "title": "Price guide",
     "items": [
       {
-        "label": "Diagnostics",
-        "value": "20 GEL",
+        "label": "Diagnostics (if repair is declined)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "Typical minor repair",
-        "value": "from 40 GEL",
+        "label": "Dryer repair",
+        "value": "from 50 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 40
+          "minPrice": 50
         }
       }
     ],

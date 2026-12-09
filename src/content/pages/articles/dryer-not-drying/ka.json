@@ -118,19 +118,19 @@
     "title": "ფასის ორიენტირი",
     "items": [
       {
-        "label": "დიაგნოსტიკა",
-        "value": "20 GEL",
+        "label": "დიაგნოსტიკა (რემონტზე უარის შემთხვევაში)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "მცირე რემონტი",
-        "value": "40 GEL-დან",
+        "label": "საშრობი მანქანის რემონტი",
+        "value": "50 ₾-დან",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 40
+          "minPrice": 50
         }
       }
     ],

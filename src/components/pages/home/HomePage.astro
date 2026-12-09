@@ -119,7 +119,7 @@ const contactsLabel = language.nav.find(
       </div>
       {home.heroNote && <p class="hero__note">{home.heroNote}</p>}
     </div>
-    <figure class="hero__media" aria-hidden="true">
+    <figure class="hero__media">
       <picture
         ><source
           srcset="/assets/images/hero-appliances-desktop.webp"
@@ -127,7 +127,7 @@ const contactsLabel = language.nav.find(
           type="image/webp"
         /><img
           src="/assets/images/hero-appliances-mobile.webp"
-          alt=""
+          alt={home.heroImageAlt ?? ""}
           width="1767"
           height="890"
           fetchpriority="high"

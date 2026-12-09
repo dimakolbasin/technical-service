@@ -5,6 +5,7 @@
   "menu": "Menu",
   "navLabel": "Main navigation",
   "langLabel": "Change language",
+  "cityName": "Batumi",
   "hours": "Daily 9:00–22:00",
   "cta": "Call now",
   "cookieNotice": {
@@ -145,6 +146,9 @@
     "Aghmashenebeli",
     "Javakhishvili",
     "Tamar",
-    "Boni-Gorodok"
+    "Boni-Gorodok",
+    "Gonio",
+    "Chakvi",
+    "Kobuleti"
   ]
 }

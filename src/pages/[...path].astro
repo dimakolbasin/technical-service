@@ -78,7 +78,12 @@ const robots =
   {pageKey === "privacy" && <PrivacyPage page={getPage(language, "privacy")} />}
   {
     detailPage && (
-      <ServiceDetail language={language} page={detailPage} site={site} />
+      <ServiceDetail
+        language={language}
+        page={detailPage}
+        site={site}
+        pageKey={pageKey}
+      />
     )
   }
 </BaseLayout>

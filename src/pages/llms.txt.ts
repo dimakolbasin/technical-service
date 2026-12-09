@@ -5,8 +5,10 @@ import { routeKeys, routes } from "../lib/routes";
 import { formatGeorgianPhone, site } from "../lib/site";
 
 const EXCLUDED_KEYS = new Set<string>(["privacy"]);
+// Зона выезда подтверждена владельцем 10 декабря 2026: примерно 40 км вокруг
+// Батуми, до Кобулети включительно.
 const AREA_LINE =
-  "Центр / Старый Батуми, Химшиашвили, Новый бульвар, Бони, район Аэропорта, Гонио";
+  "Батуми и окрестности примерно в радиусе 40 км, включая Гонио, Чакви и Кобулети";
 
 type AnyPage = {
   title?: string;
@@ -25,6 +27,87 @@ const PRICE_ROW_MAP: [RegExp, string[]][] = [
   [/котла/i, ["gas-boilers"]],
   [/обслуживание кондиционера/i, ["ac-repair"]],
 ];
+
+const KA_PRICE_ROW_MAP: [RegExp, string[]][] = [
+  [/სარეცხი და ჭურჭლის/, ["washing-machines", "dishwashers"]],
+  [/ქურის რემონტი/, ["hobs"]],
+  [/ღუმელის/, ["ovens"]],
+  [/მაცივრის/, ["refrigerators"]],
+  [/საშრობი/, ["dryers"]],
+  [/გაზის ქვაბის/, ["gas-boilers"]],
+  [/კონდიციონერის მომსახურება/, ["ac-repair"]],
+];
+
+// Цены берутся из страницы /prices/ той же локали — тот же источник, что видит
+// человек. Никаких отдельных цифр в llms.txt.
+type PriceRules = {
+  example: RegExp;
+  diagnostics: RegExp;
+  ac: RegExp;
+  partialCleaning: RegExp;
+  from: RegExp;
+  afterDiagnostics: string;
+  cleaning: (partial: string, service: string) => string;
+};
+
+const PRICE_RULES: Record<string, PriceRules> = {
+  ru: {
+    example: /примерн/i,
+    diagnostics: /диагност/i, // диагностика идёт в шапку
+    ac: /кондиционер/i,
+    partialCleaning: /частичная чистка/i,
+    from: /^от /,
+    afterDiagnostics: "цена после диагностики",
+    cleaning: (partial, service) =>
+      `частичная чистка от ${partial}; обслуживание ${service}`,
+  },
+  ka: {
+    example: /მაგალით/i,
+    diagnostics: /დიაგნოსტიკა/,
+    ac: /კონდიციონერ/,
+    partialCleaning: /ნაწილობრივი წმენდა/,
+    from: /-დან$/,
+    afterDiagnostics: "ფასი დიაგნოსტიკის შემდეგ",
+    cleaning: (partial, service) =>
+      `მარტივი ნაწილობრივი წმენდა ${partial}; მომსახურება ${service}`,
+  },
+};
+
+function priceRowsFrom(
+  pricesPage: AnyPage | undefined,
+  rows: [RegExp, string[]][],
+  rules: PriceRules,
+): Record<string, string> {
+  const sections = pricesPage?.sections ?? [];
+  const example = sections.find((s) => rules.example.test(s.title ?? ""));
+  const priceRows: Record<string, string> = {};
+  for (const item of example?.items ?? []) {
+    const it = item as { label?: string; value?: string };
+    if (!it.label || !it.value || rules.diagnostics.test(it.label)) continue;
+    for (const [re, keys] of rows) {
+      if (re.test(it.label)) {
+        for (const key of keys) priceRows[key] = it.value;
+        break;
+      }
+    }
+  }
+  // У ремонта кондиционера цена после диагностики; у чистки — из секции
+  // «Кондиционеры»: частичная чистка 60 ₾ дешевле обслуживания от 70 ₾.
+  const acSection = sections.find((s) => rules.ac.test(s.title ?? ""));
+  const partial = (acSection?.items ?? [])
+    .map((item) => item as { label?: string; value?: string })
+    .find((it) => it.label && it.value && rules.partialCleaning.test(it.label));
+  if (priceRows["ac-repair"]) {
+    priceRows["ac-cleaning"] = partial?.value
+      ? rules.cleaning(
+          partial.value.replace(rules.from, ""),
+          priceRows["ac-repair"],
+        )
+      : priceRows["ac-repair"];
+    priceRows["ac-repair"] = rules.afterDiagnostics;
+  }
+  return priceRows;
+}
 
 const SERVICE_DESC: Record<string, string> = {
   "washing-machines": "слив, отжим, протечки, подшипники, модуль управления",
@@ -65,41 +148,18 @@ export const GET: APIRoute = async () => {
   const pagesOf = (lang: typeof ru | undefined) =>
     (lang?.pages ?? {}) as Record<string, AnyPage>;
   const ruPages = pagesOf(ru);
+  const kaPages = pagesOf(ka);
 
-  // Цены: берём строки из «Примерных цен» страницы /prices/ — тот же
-  // источник, что видит человек. Никаких отдельных цифр в llms.txt.
-  const priceRows: Record<string, string> = {};
-  const pricesPage = ruPages["prices"];
-  const sections = pricesPage?.sections ?? [];
-  const example = sections.find((s) => /примерн/i.test(s.title ?? ""));
-  for (const item of example?.items ?? []) {
-    const it = item as { label?: string; value?: string };
-    if (!it.label || !it.value) continue;
-    if (/диагност/i.test(it.label)) continue; // диагностика идёт в шапку
-    for (const [re, keys] of PRICE_ROW_MAP) {
-      if (re.test(it.label)) {
-        for (const key of keys) priceRows[key] = it.value;
-        break;
-      }
-    }
-  }
-  // У ремонта кондиционера цена после диагностики; у чистки — из секции
-  // «Кондиционеры»: частичная чистка 60 ₾ дешевле обслуживания от 70 ₾.
-  const acSection = sections.find((s) => /кондиционер/i.test(s.title ?? ""));
-  let partial = "";
-  for (const item of acSection?.items ?? []) {
-    const it = item as { label?: string; value?: string };
-    if (it.label && /частичная чистка/i.test(it.label) && it.value) {
-      partial = it.value;
-      break;
-    }
-  }
-  if (priceRows["ac-repair"]) {
-    priceRows["ac-cleaning"] = partial
-      ? `частичная чистка от ${partial.replace(/^от /, "")}; обслуживание ${priceRows["ac-repair"]}`
-      : priceRows["ac-repair"];
-    priceRows["ac-repair"] = "цена после диагностики";
-  }
+  const priceRows = priceRowsFrom(
+    ruPages["prices"],
+    PRICE_ROW_MAP,
+    PRICE_RULES.ru,
+  );
+  const kaPriceRows = priceRowsFrom(
+    kaPages["prices"],
+    KA_PRICE_ROW_MAP,
+    PRICE_RULES.ka,
+  );
 
   const phone = `+995 ${formatGeorgianPhone(site.phone)}`;
   const phoneDigits = site.phone.replace(/\D/g, "");
@@ -130,8 +190,8 @@ export const GET: APIRoute = async () => {
     });
 
   // Грузинский блок: зеркальная структура русской (услуги с ценами,
-  // типовые проблемы, статьи) — объём ka не меньше ru.
-  const kaPages = pagesOf(ka);
+  // типовые проблемы, статьи) — объём ka не меньше ru. Цены — из грузинской
+  // страницы /ka/prices/.
   const kaServiceLines = routeKeys
     .filter(
       (key) =>
@@ -143,7 +203,7 @@ export const GET: APIRoute = async () => {
         .replace(/\s*[—|–-]\s*ფასები[^|]*$/i, "")
         .replace(/\s*\|\s*$/, "");
       const desc = KA_SERVICE_DESC[key] ?? "";
-      const price = priceRows[key] ? `; ფასები: ${priceRows[key]}` : "";
+      const price = kaPriceRows[key] ? `; ფასები: ${kaPriceRows[key]}` : "";
       return `- [${title}](${u(ka!.paths[key])}): ${desc}${price}`;
     });
 
@@ -156,12 +216,13 @@ export const GET: APIRoute = async () => {
 
   const body = `# ${site.name} — вызов мастера по ремонту бытовой техники в Батуми (Грузия)
 
-> Выездной ремонт бытовой техники в Батуми и Гонио: стиральные и посудомоечные
-> машины, холодильники, сушильные машины, духовки, варочные панели, кондиционеры,
-> газовые котлы, колонки и водонагреватели. Ежедневно 9:00–22:00.
-> Диагностика 20 ₾ (при отказе от ремонта). Цены зависят от типа техники:
-> отдельные виды работ — от 40 ₾; окончательная стоимость — после диагностики,
-> запчасти оплачиваются отдельно, гарантия на работу и запчасти.
+> Выездной ремонт бытовой техники в Батуми и окрестностях: стиральные и
+> посудомоечные машины, холодильники, сушильные машины, духовки, варочные панели,
+> кондиционеры, газовые котлы, колонки и водонагреватели. Ежедневно 9:00–22:00.
+> Диагностика 20 ₾ (при отказе от ремонта; при согласии — бесплатно). Цены зависят
+> от типа техники: отдельные виды работ — от 40 ₾; окончательная стоимость — после
+> диагностики, запчасти оплачиваются отдельно, гарантия 1 год на работу и
+> установленные нами запчасти.
 > Также установка и подключение техники: стиральные и посудомоечные машины,
 > варочные панели, холодильники; замена газовой панели на электрическую или
 > индукционную (газ→электро) за один визит.
@@ -193,16 +254,17 @@ ${articleLines.join("\n")}
 
 ## ქართული
 
-> Tech Fix — საყოფაცხოვრებო ტექნიკის რემონტი ბათუმში და გონიოში. ხელოსანი ბათუმში
+> Tech Fix — საყოფაცხოვრებო ტექნიკის რემონტი ბათუმში და შემოგარენში. ხელოსანი
 > გამოძახებით: სარეცხი და ჭურჭლის მანქანები, მაცივრები, საშრობი მანქანები, ღუმელები,
 > ქურის ზედაპირები, კონდიციონერები, გაზის ქვაბები, კოლონკები და წყლის გამათბობლები.
 > ასევე ტექნიკის დაყენება და მიერთება: სარეცხი და ჭურჭლის მანქანები, ქურის ზედაპირები,
 > მაცივრები; გაზის პანელიდან ელექტროზე ან ინდუქციაზე გადასვლა ერთი ვიზიტით.
-> ყოველდღე 9:00–22:00. დიაგნოსტიკა 20 ₾ (რემონტზე უარის შემთხვევაში). ფასები
-> ტექნიკის ტიპის მიხედვით: ცალკეული სამუშაოები — 40 ₾-დან; საბოლოო ფასი —
-> დიაგნოსტიკის შემდეგ, სათადარიგო ნაწილები ცალკე, გარანტია სამუშაოსა და
-> ნაწილებზე. გამოსვლის ზონა: ცენტრი / ძველი ბათუმი, ხიმშიაშვილი, ახალი ბულვარი,
-> ბონი, აეროპორტის უბანი, გონიო.
+> ყოველდღე 9:00–22:00. დიაგნოსტიკა 20 ₾ (რემონტზე უარის შემთხვევაში; შეკეთების
+> შემთხვევაში — უფასო). ფასები ტექნიკის ტიპის მიხედვით: ცალკეული სამუშაოები —
+> 40 ₾-დან; საბოლოო ფასი — დიაგნოსტიკის შემდეგ, სათადარიგო ნაწილები ცალკე,
+> გარანტია 1 წელი სამუშაოსა და ჩვენს მიერ დაყენებულ ნაწილებზე. გამოსვლის ზონა:
+> ბათუმი და შემოგარენი დაახლოებით 40 კმ-ის რადიუსში, გონიო, ჩაქვი და ქობულეთის
+> ჩათვლით.
 > ტელეფონი: ${phone} (ზარები, WhatsApp, Viber, Telegram).
 > ემსახურებით ქართულ, რუსულ და ინგლისურ ენებზე.
 
@@ -225,7 +287,7 @@ ${kaServiceLines.join("\n")}
 
 - დიაგნოსტიკა ადგილზე — 20 ₾, ფასი ვათანხმებთ სამუშაომდე.
 - გადასვლა გაზიდან ელექტროზე: გაზის მოწყობილობის მოთხოვნები გადაამოწმეთ გაზმომარაგების ორგანიზაციასთან.
-- გამოძახება ყოველდღე 9:00–22:00, ბათუმის ყველა უბანი + გონიო.
+- გამოძახება ყოველდღე 9:00–22:00, ბათუმის ყველა უბანი და შემოგარენი დაახლოებით 40 კმ-ის რადიუსში (ქობულეთის ჩათვლით).
 
 ### ბმულები (ქართულად)
 
@@ -246,7 +308,9 @@ ${kaArticleLines.join("\n")}
 
 > Tech Fix — on-site home appliance repair in Batumi, Georgia. Certified
 > technician, same-day visits. Daily 9:00–22:00.
-> Diagnostics 20 GEL (charged only if the repair is declined). Warranty. Prices vary by appliance (from 40 GEL). Batumi + Gonio.
+> Diagnostics 20 GEL (charged only if the repair is declined; free with repair).
+> 1-year warranty. Prices vary by appliance (from 40 GEL). Batumi and the
+> surrounding area within roughly 40 km, including Kobuleti.
 
 - [Services & prices](${u(en!.paths["services"])})
 - [Dishwasher repair](${u(en!.paths["dishwashers"])})
@@ -255,10 +319,10 @@ ${kaArticleLines.join("\n")}
 
 ## Контакты / Contacts
 
-- Телефон / Phone: ${phone}
-- WhatsApp: https://wa.me/${phoneDigits}
-- Telegram: ${site.telegram}
-- Сайт / Website: ${site.baseUrl}
+- [Телефон / Phone ${phone}](tel:${site.phone})
+- [WhatsApp](https://wa.me/${phoneDigits})
+- [Telegram](${site.telegram})
+- [Сайт / Website ${site.baseUrl.replace(/^https?:\/\//, "")}](${site.baseUrl})
 
 ## Языковые версии / Languages
 

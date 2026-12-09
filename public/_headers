@@ -1,0 +1,8 @@
+# Cloudflare Pages headers. HSTS is scoped to the main domain only, so
+# preview addresses keep the settings Cloudflare sends for pages.dev.
+https://batumi.tech-fix.ge/*
+  Strict-Transport-Security: max-age=31536000
+
+/*
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

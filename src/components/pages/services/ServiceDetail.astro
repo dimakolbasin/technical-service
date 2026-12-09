@@ -6,18 +6,21 @@ import {
   ContactMethod,
   FaqScope,
   ga,
+  PageType,
   TrackingLocation,
 } from "../../../lib/analytics";
+import { LocaleCode } from "../../../lib/analytics/enums";
 import type { Language } from "../../../lib/content";
 import type { ServiceDetailContent } from "../../../lib/content/types";
+import { routes, type RouteKey } from "../../../lib/routes";
 import type { SiteConfig } from "../../../lib/site";
 import { whatsappNumber } from "../../../lib/site";
-import { LocaleCode } from "../../../lib/analytics/enums";
 
 interface Props {
   page: ServiceDetailContent;
   language: Language;
   site: SiteConfig;
+  pageKey: RouteKey;
 }
 
 const DEFAULT_PHOTO_WIDTH = 640;
@@ -29,11 +32,12 @@ const DATE_LABELS = {
   [LocaleCode.Ka]: { published: "გამოქვეყნდა", modified: "განახლდა" },
 } as const;
 
-const { page, language, site } = Astro.props;
+const { page, language, site, pageKey } = Astro.props;
 const currentDateLabels =
   DATE_LABELS[language.code as keyof typeof DATE_LABELS];
 const caseStudies = page.caseStudies;
 const related = page.related;
+const isService = routes[pageKey].pageType === PageType.Service;
 ---
 
 <section class="section section--surface">
@@ -41,6 +45,35 @@ const related = page.related;
     <div class="section__header">
       <h1 class="section__title">{page.heading}</h1>
       <p class="section__lead">{page.lead}</p>
+      {
+        isService && (
+          <div class="section__actions">
+            <a
+              class="button button--primary"
+              href={`tel:${site.phone}`}
+              {...ga.contact(ContactMethod.Call, TrackingLocation.PageHero)}
+            >
+              {language.cta}
+            </a>
+            <a
+              class="button button--ghost"
+              href={`https://wa.me/${whatsappNumber}`}
+              target="_blank"
+              rel="noopener"
+              {...ga.contact(ContactMethod.WhatsApp, TrackingLocation.PageHero)}
+            >
+              <img
+                class="button__icon"
+                src="/assets/icons/social/wh-1.png"
+                alt="WhatsApp icon"
+                width="24"
+                height="24"
+              />
+              {language.ctaMessage}
+            </a>
+          </div>
+        )
+      }
       {
         (page.datePublished || page.dateModified) && (
           <p class="section__meta">

@@ -106,27 +106,29 @@
     "title": "Ориентиры по цене",
     "items": [
       {
-        "label": "Диагностика",
-        "value": "20 GEL",
+        "label": "Диагностика (при отказе от ремонта)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "Замена ТЭНа",
-        "value": "от 90 GEL",
+        "label": "Замена ТЭНа (верх/низ/гриль)",
+        "value": "от 130–150 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 90
+          "minPrice": 130,
+          "maxPrice": 150
         }
       },
       {
-        "label": "Ремонт управления",
-        "value": "от 150 GEL",
+        "label": "Ремонт платы управления",
+        "value": "от 150–170 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 150
+          "minPrice": 150,
+          "maxPrice": 170
         }
       }
     ],

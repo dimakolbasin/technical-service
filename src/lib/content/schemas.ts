@@ -128,6 +128,8 @@ const basePageFields = {
 
 export const serviceDetailSchema = z.looseObject({
   ...basePageFields,
+  // Short service name without the city, for Service markup and breadcrumbs.
+  serviceType: optionalText,
   sections: z.array(textSectionSchema).optional(),
   diagnosisSteps: listBlockSchema.optional(),
   brandsHandled: listBlockSchema.optional(),
@@ -269,6 +271,7 @@ export const homeSchema = z.looseObject({
   ctaPrimary: z.string().min(1),
   ctaSecondary: z.string().min(1),
   heroNote: optionalText,
+  heroImageAlt: optionalText,
   chips: textList.optional(),
   services: z.looseObject({
     title: z.string().min(1),
@@ -310,6 +313,8 @@ export const homeSchema = z.looseObject({
     .looseObject({
       title: z.string().min(1),
       lead: z.string().min(1),
+      photoAltMain: optionalText,
+      photoAltDetail: optionalText,
       content: z
         .looseObject({
           subtitle: z.string().min(1),

@@ -107,27 +107,29 @@
     "title": "ფასების ორიენტირები",
     "items": [
       {
-        "label": "დიაგნოსტიკა",
-        "value": "20 GEL",
+        "label": "დიაგნოსტიკა (რემონტზე უარის შემთხვევაში)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "ტენის შეცვლა",
-        "value": "90 GEL-დან",
+        "label": "ტენის შეცვლა (ზედა/ქვედა/გრილი)",
+        "value": "130–150 ₾-დან",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 90
+          "minPrice": 130,
+          "maxPrice": 150
         }
       },
       {
-        "label": "მართვის რემონტი",
-        "value": "150 GEL-დან",
+        "label": "მართვის დაფის შეკეთება",
+        "value": "150–170 ₾-დან",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 150
+          "minPrice": 150,
+          "maxPrice": 170
         }
       }
     ],

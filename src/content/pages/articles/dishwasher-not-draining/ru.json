@@ -116,16 +116,16 @@
     "title": "Ориентиры по цене",
     "items": [
       {
-        "label": "Диагностика",
-        "value": "20 GEL",
+        "label": "Диагностика (при отказе от ремонта)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "Чистка системы и фильтров",
-        "value": "от 100 GEL",
+        "label": "Чистка фильтров и системы",
+        "value": "от 100 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 100
@@ -133,7 +133,7 @@
       },
       {
         "label": "Замена сливного насоса",
-        "value": "150–200 GEL",
+        "value": "150–200 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 150,

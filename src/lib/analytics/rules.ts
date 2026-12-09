@@ -25,6 +25,7 @@ export const contactRules = {
     ContactMethod.WhatsApp,
   ],
   [TrackingLocation.HomeServiceStandard]: [ContactMethod.Call],
+  [TrackingLocation.PageHero]: [ContactMethod.Call, ContactMethod.WhatsApp],
   [TrackingLocation.PageCta]: [
     ContactMethod.Call,
     ContactMethod.Telegram,

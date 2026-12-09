@@ -37,7 +37,7 @@ const visibleFacts = facts.slice(0, MAX_VISIBLE_FACTS);
     <section class="section section--surface section--service-standard">
       <div class="container">
         <div class="service-standard">
-          <div class="service-standard__media" aria-hidden="true">
+          <div class="service-standard__media">
             <picture>
               <>
                 <source
@@ -48,7 +48,7 @@ const visibleFacts = facts.slice(0, MAX_VISIBLE_FACTS);
                 <img
                   class="service-standard__photo service-standard__photo--main"
                   src="/assets/images/service-work-1.webp"
-                  alt=""
+                  alt={standard.photoAltMain ?? ""}
                   width="1024"
                   height="682"
                   loading="lazy"
@@ -65,7 +65,7 @@ const visibleFacts = facts.slice(0, MAX_VISIBLE_FACTS);
                 <img
                   class="service-standard__photo service-standard__photo--detail"
                   src="/assets/images/service-work-2.webp"
-                  alt=""
+                  alt={standard.photoAltDetail ?? ""}
                   width="1024"
                   height="682"
                   loading="lazy"

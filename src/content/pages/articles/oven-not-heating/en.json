@@ -106,27 +106,29 @@
     "title": "Price guide",
     "items": [
       {
-        "label": "Diagnostics",
-        "value": "20 GEL",
+        "label": "Diagnostics (if repair is declined)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "Heating element replacement",
-        "value": "from 90 GEL",
+        "label": "Heating element replacement (top/bottom/grill)",
+        "value": "from 130–150 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 90
+          "minPrice": 130,
+          "maxPrice": 150
         }
       },
       {
-        "label": "Control repair",
-        "value": "from 150 GEL",
+        "label": "Control board repair",
+        "value": "from 150–170 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 150
+          "minPrice": 150,
+          "maxPrice": 170
         }
       }
     ],

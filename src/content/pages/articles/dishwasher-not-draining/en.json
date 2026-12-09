@@ -116,16 +116,16 @@
     "title": "Price guide",
     "items": [
       {
-        "label": "Diagnostics",
-        "value": "20 GEL",
+        "label": "Diagnostics (if repair is declined)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "System & filter cleaning",
-        "value": "from 100 GEL",
+        "label": "Filter and system cleaning",
+        "value": "from 100 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 100
@@ -133,7 +133,7 @@
       },
       {
         "label": "Drain pump replacement",
-        "value": "150–200 GEL",
+        "value": "150–200 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 150,

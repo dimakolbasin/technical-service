@@ -2,6 +2,7 @@
   "title": "Gas boiler & water heater repair and maintenance in Batumi",
   "lead": "Gas boiler repair and maintenance in Batumi: ignition, sensors, burner, heat exchanger, pump and diagnostics. We also do boiler hookup and preparation: electrics, pumps, getting the system ready for commissioning.",
   "heading": "Gas boiler and water heater repair in Batumi",
+  "serviceType": "Gas boiler and water heater repair",
   "sections": [
     {
       "title": "Common issues",
@@ -310,7 +311,7 @@
       }
     ]
   },
-  "description": "Gas boiler and water heater repair in Batumi: no ignition, won't start, flame failure, weak hot water, pressure drops. Sensors, burner, heat exchanger, gas water heaters.",
+  "description": "Gas boiler and water heater repair in Batumi: no ignition, flame failure, weak hot water, pressure drops. Sensors, burner, heat exchanger flushing.",
   "diagnosisSteps": {
     "title": "How diagnostics works",
     "lead": "A service-specific check sequence for this appliance.",

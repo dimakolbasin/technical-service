@@ -1,6 +1,6 @@
 {
   "metaTitle": "Home Appliance Repair in Batumi | On-site Service",
-  "metaDescription": "Home appliance repair in Batumi: washers, dishwashers, fridges, AC units, ovens, cooktops, dryers and gas boilers. On-site diagnostics and warranty.",
+  "metaDescription": "Washers, dishwashers, fridges, AC, ovens, dryers and gas boilers repaired on-site in Batumi. Daily 9:00–22:00, diagnostics free with repair, 1-year warranty.",
   "badge": "Batumi",
   "title": "Home appliance repair in Batumi",
   "lead": "Home appliance repair in Batumi with on-site diagnostics, clear pricing, and a 1-year warranty on repairs and parts.",
@@ -201,6 +201,7 @@
   },
   "chips": ["Batumi", "RU / GE / EN", "Cash / cashless", "1-year warranty"],
   "heroNote": "Call-out and diagnostics 20 GEL, free with repair",
+  "heroImageAlt": "Illustration: a washing machine and an open dishwasher in a kitchen beside a tool bag",
   "brands": {
     "title": "Brands we repair",
     "lead": "Popular home appliance brands we work with.",
@@ -284,6 +285,8 @@
   "serviceStandard": {
     "title": "Service Standard",
     "lead": "Diagnostics, clear pricing, and warranty on completed work",
+    "photoAltMain": "Illustration: a technician in blue overalls repairing a washing machine",
+    "photoAltDetail": "Illustration: a technician in blue overalls checking a kitchen oven",
     "content": {
       "subtitle": "How the appliance repair call-out service works",
       "intro": "We organize appliance repair as a clear service: we receive the request, arrive for diagnostics, explain the cause of the fault, agree on the price, and only then carry out the work. The customer knows in advance what will be done and what the cost covers.",

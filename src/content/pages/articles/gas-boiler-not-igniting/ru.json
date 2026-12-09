@@ -108,16 +108,16 @@
     "title": "Ориентиры по цене",
     "items": [
       {
-        "label": "Диагностика",
-        "value": "20 GEL",
+        "label": "Диагностика (при отказе от ремонта)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "Типовой небольшой ремонт",
-        "value": "from 40 GEL",
+        "label": "Ремонт и обслуживание газового котла",
+        "value": "от 40 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 40

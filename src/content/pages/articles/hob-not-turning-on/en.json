@@ -116,8 +116,8 @@
     "title": "Price guide",
     "items": [
       {
-        "label": "Diagnostics",
-        "value": "20 GEL",
+        "label": "Diagnostics (if repair is declined)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
@@ -125,7 +125,7 @@
       },
       {
         "label": "Cooktop repair",
-        "value": "from 90 GEL",
+        "value": "from 90 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 90
@@ -133,7 +133,7 @@
       },
       {
         "label": "Control repair",
-        "value": "from 150 GEL",
+        "value": "from 150 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 150

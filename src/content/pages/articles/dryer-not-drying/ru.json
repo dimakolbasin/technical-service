@@ -117,19 +117,19 @@
     "title": "Ориентиры по цене",
     "items": [
       {
-        "label": "Диагностика",
-        "value": "20 GEL",
+        "label": "Диагностика (при отказе от ремонта)",
+        "value": "20 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 20
         }
       },
       {
-        "label": "Типовой небольшой ремонт",
-        "value": "from 40 GEL",
+        "label": "Ремонт сушильной машины",
+        "value": "от 50 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 40
+          "minPrice": 50
         }
       }
     ],

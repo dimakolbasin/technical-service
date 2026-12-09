@@ -2,6 +2,7 @@
   "title": "Dishwasher Repair in Batumi from 80 GEL | Tech Fix",
   "lead": "We visit homes across Batumi to fix dishwashers that will not fill or drain, leak, or leave dishes dirty. Diagnostics are 20 GEL (free with repair) and repairs start at 80 GEL. We also install and connect built-in and freestanding models.",
   "heading": "On-site dishwasher repair in Batumi",
+  "serviceType": "Dishwasher repair",
   "sections": [
     {
       "title": "Common issues",
@@ -292,7 +293,7 @@
       }
     ]
   },
-  "description": "Dishwasher not filling or draining, leaking, or washing poorly? On-site service in Batumi. Diagnostics are 20 GEL (free with repair) and repairs start at 80 GEL.",
+  "description": "Dishwasher not filling or draining, leaking, or washing poorly? On-site service in Batumi. Diagnostics 20 GEL (free with repair), repairs from 80 GEL.",
   "diagnosisSteps": {
     "title": "How diagnostics works",
     "lead": "A service-specific check sequence for this appliance.",

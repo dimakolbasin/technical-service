@@ -87,12 +87,12 @@
       "structuredData": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "articles/ac-cleaning-importance/index.html": {
-      "metadata": "06d782510b29c0a870ecfff99336ea7d13c85291272d30c3749f3701069a7168",
+      "metadata": "ac85286f8a963c58d90f77b43130df81ef4a4306a002030d9158f55d16440fa9",
       "text": "620c968772f9509a072d7252841d80628ecbc953800c4e1cd96ab9fecbd5cdb5",
       "dom": "960a33f7edb6e07ba811c4056ebd4a3a1274b17d693433bced3f8cc7dc7234be",
       "links": "507e8d018cb36ed53055294e604262788d4247081f28ca1c5d302b3c76a67f93",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "6861c7f6829435fd6fbde5579385a1b58f50f5e0a2a3fb9add688f39ff5c8c8a"
+      "structuredData": "0d0ee2f98e3ac033187dfcd36c0ac22f5de4326e774a9e108aa94a1f46aaf888"
     },
     "articles/ac-not-cooling/index.html": {
       "metadata": "c5391f7a1b8f2fa5801d1d2c035614fa030353933fcbde93741e64d9bef62704",
@@ -100,87 +100,87 @@
       "dom": "521ca0bd7dad299b2c5df2cae59cc6ecc02ad11dcb35995aefab88e2b517c3b3",
       "links": "b179d9a977716c1e0b3b0af00b52be080c0ca661b633a1014e21354cf9fd16b7",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "009a3a4a314d8b7ff350225d7af9b6209ccb5fd769ca0116b054bb4d1ac59567"
+      "structuredData": "3c270163e5aa8bf37d926ff39ef9bd1f186f5235fa5eeeeb48fe534654e22bd8"
     },
     "articles/dishwasher-not-draining/index.html": {
       "metadata": "22a30c5c6bfcfc41d923ad96ed7f5f4c879025ebf304d03192f999f48995c6ed",
-      "text": "de812ffe93816cb1812b3b8a7cec0260c5e594dae529abcf6441827fe4526d9e",
+      "text": "288ad8e4a8e1a3c2aef9fd8daa43907d6f00e8b835550d4fb2ef404cf224bc49",
       "dom": "9b050ab70aca6c0fd0df056940b4cccb25ddd506597b7f9f5f23f72c87b86b0d",
       "links": "075a3f9f2246a12004b7e5e3b8c29ed81770097bc8650635a8f837b110b62614",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "4eee58e1ac868a1d2754551f58050b5009ab3b6d42c8d74e9f32dcae1bfbe386"
+      "structuredData": "04564550a8804a0d0372b802f3ea53289b2bda7e5cd305f72aa00c7427d8cb74"
     },
     "articles/dryer-not-drying/index.html": {
       "metadata": "606ddc2010bf74cfc4e2f1f61465c18de6f6005a9618b9aec15a816266729bf9",
-      "text": "fe06b82387aa2376f60b95f38cdb2a259c9df1929e83b75243277bfb32591175",
+      "text": "a5e3d525c29a99ae5f275e9caaff4cb4b601e4415e48cf5502e4c5891972dea3",
       "dom": "2db1b97cd135c72da3d6d458391472bbc1d8d7e5810a564db1e303d0775b7d21",
       "links": "a912df046bbc3af96caab071efc132e6c8476669d8a6fdf94374265ddd76bf10",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "fdb7c11b80fc9d2ab40027d5ac6d56b69048d469f334840f3c8f0881ee67e688"
+      "structuredData": "b1f0d4eb1e467ba723d0ea85e8d5f638ba5b286c82ff28eb22f59bee90a8a98f"
     },
     "articles/gas-boiler-not-igniting/index.html": {
       "metadata": "abb31ccf8c9cc5ea46e870cbe87bb2b38f5e9cd5b36d191d3b3fdb508ad88c5e",
-      "text": "d31645c62d4579ea39331f65d85b4f229b0a7796155ec3bb6491dd4a65be925b",
+      "text": "4435256d3a62e4f193c730306cc156c60296074e370118a0e5eaf42862d20f50",
       "dom": "1406ab60307ff82a139369ff74bf3924f900960e16d4c3ef86fef0e74efa5fdd",
       "links": "72a8c7a9092779ec1bea0584935ffdf090f185136d1ab16f50709ee88e8a5013",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "ef2206a6a1fb94507de30d06b7b8c1a66f5e4fb31beec660e25ff8b295e81a1f"
+      "structuredData": "31e590de4ba21272b805a6b0bdb4f593eadcd0f095a8050ac90c16dfc417c680"
     },
     "articles/gas-to-electric-conversion/index.html": {
-      "metadata": "ed1f78a1ed2d59aea775d5c501a0d6405e785fa76604c5ed8ee700327e737090",
-      "text": "51df83da41d4cf8618b22d560623483ed1cb65dd343e40ee1b71ba454eb01a2f",
+      "metadata": "4190305efe54825fffff7c7ef9e7fa187e8583397f2d5ab033474afb50cf0889",
+      "text": "cdc2807d256b998670d75e1d4a01d63c411ad9266f6223eafa3dc21da94ad01d",
       "dom": "0cb71932938d26cb709928ff3f010d07c58204505cf9d9239714a151e7327f56",
       "links": "a81d9cca9af2748032401e6204c8b91a74720e77ec814cdb327d370e664b536b",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "f6bfcc661cd4c5ca3a95d5c93ccea88f2a3e2596e4f8604f8e71aa0eb4bdd462"
+      "structuredData": "5720241cc9f6032d0672e425674e75abaff11043c25d4f11dc30b45b92be2d97"
     },
     "articles/hob-not-turning-on/index.html": {
-      "metadata": "c1b5e7cc6eb38ac4c7aaaf6bf6f902eb35a45db0ec131ca914c9aef29f0f10f6",
-      "text": "3da9db7bed79934a119fe294271e77beeea14ecad7e21502a0b974b9ed24e32a",
+      "metadata": "7ad8765f6b4eb967c533d940896c7105065b394ec56c239ba3f3367f573ae9a1",
+      "text": "fb764df6ecc58e74a2fabd3db53f647942017e78f9f21e2b88f68ddd20b3c473",
       "dom": "8ec85eddc5c8f2e4b0d64a943b49deb12f747d21d89b5e993de5f37a39cf82dd",
       "links": "25aad1d3ff742566613965fa57719f55839b42d09d9fef9af483627ea83d7795",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "d075d621565b02cc5d2e5c4bb52988665c5c8043563e58d7281bd7a8284d593b"
+      "structuredData": "4148594bbe89e881310e4acd65ae6d5069b352beb586bb3e5e0e68823dd30eeb"
     },
     "articles/oven-not-heating/index.html": {
       "metadata": "472658a3fc4a7ee906ff82014cf7258bbfbb31b107bfae239a24eb2a5b2ba60a",
-      "text": "6eca081d8dcae58a4a066b8a35e4b506901ece08261a29d5d4da1719a5bbd00c",
+      "text": "f9ff11ee4a0c142871aa732c538e74000b159e494641181bce06d436e8a649ce",
       "dom": "4c51ad52f3b4e82dcf217a72fef38fdc2e75d73037126c05764510f4bb897a7c",
       "links": "53dea788c3395e667aca985b293b4e69c60138d05dbf13bd811ab51eeec7e36e",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "ce9fdd2af432dbd2ae6ccaf6cfb8b16e5c894aee4c60733bd1170be86a881497"
+      "structuredData": "ab6e79b0d80b680026f5ce75c17b4c494201098fce0fc4f74952f1d8fb89fddd"
     },
     "articles/refrigerator-not-cooling/index.html": {
-      "metadata": "adc83f21231115030101bea2054c7a2c912a05a47c7a4d6a055c3867111f64e1",
-      "text": "0079984227c14b8008d9fcce550f3cc6595261f56b1ec8a3d7ff4be27be8f66a",
+      "metadata": "f37a33cad2e59e6be84057f75b2b3d6aaa9957f0b34242ecbc5eb2023456f228",
+      "text": "d0b4d9a2ea268b035491c8a886f3e16bae1b5cae49ff4c96f3ab64b3e9760717",
       "dom": "2db1b97cd135c72da3d6d458391472bbc1d8d7e5810a564db1e303d0775b7d21",
       "links": "bc669dec2c2b4fa7aef61d0e0acd947dad812bde67176e5188122e53fc913a6c",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "9e1353b857eadae1e0334cda1b0f634129415e60b973e32eed3bb57ffbd89cc9"
+      "structuredData": "514be1bc6f7d021a08adbd7c87372027b0e341487084f375030d79909240f335"
     },
     "articles/washing-machine-not-draining/index.html": {
-      "metadata": "7bab4a99a1d734c6cdb18c327627a6d36b7bef7b0632b9591a025e5d44241f30",
-      "text": "d43347cf80a560653d0008159972c31d3c9a830fc18761cc55d18ec010cf9f1a",
+      "metadata": "a7d4063506a68bcb7d16855313bf8484cec22c99133dfa581a6d451325dd744b",
+      "text": "d84e765040cb43220d2323e2285dad350076a62abeb381dc63cd9996c3373110",
       "dom": "4c51ad52f3b4e82dcf217a72fef38fdc2e75d73037126c05764510f4bb897a7c",
       "links": "23ff9d1dc92ddf5a4d1fa789eef0324cce8d2c4d602edac94845d76b4a6ce437",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "a8a7b0c3ba5f91340ea66deb7ce14a9f51296df44bd72a26bb6752a16dff400c"
+      "structuredData": "d680a88746e9411d9af34eae4f1357a14e9211d4501d86ade955c08a7efd59b5"
     },
     "contacts/index.html": {
-      "metadata": "3e4225e4870bae5b5d36ed50b8a1d186165d80cf919caee527119c5b6ad5a1c6",
+      "metadata": "e2d8d35a453851b59e2fcde94997d8f73547ae7b3e440e8064f8eb921f95e812",
       "text": "fb412adbc8e478656285130eedb34e3c9aa30389af1f30c0fdf116c3d8b09347",
       "dom": "5a7559e593cd4ecec26213b46ee6b16350c9427b3ed3d3aceb2250883de2a26d",
       "links": "df6f061ff1145d104ad9724ef3ed7d57aeaaf4823c236781ed133e16f531e943",
       "images": "d3657e8c2a3c572f427843352526ee398076e389df1087c1e5b730bf31b3d9ee",
-      "structuredData": "3001898e18327a34000f8b4b698ec86742e445a070de9ba7e7d3e7f91af02061"
+      "structuredData": "5865a6cedc3758b5dcb73ecd3de8fd4a6314340c7c6a500266ba289e312d5c9e"
     },
     "en/articles/ac-cleaning-importance/index.html": {
-      "metadata": "d587bc610598ec7fb78b612122e8db195c51344667d28bb1a88f714939cf994b",
+      "metadata": "faf881bdcd09e668a18e3eecdba72620f7518d23d594b441ac0e2cbf902f0895",
       "text": "692a4fcdff2b9805431cfd8c315f485c65edb5a7944c3662a072f9bb99bcae6d",
       "dom": "0b8fcbd25203557067fe59a7b6270ba4caab106923cb28b881b74222a9e83a32",
       "links": "ef557e0e545bf19c817118aa1ea5bf4d0c3b428c6f6707441e7ceabbecf044f8",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "28b19ea3ea07ae5e0176bf27230f761534dea44bf835749e10f41f305542ed3d"
+      "structuredData": "4ab17433c77fca21e578e87dac4cdacd8170da42c11bfae50983ac89c287d588"
     },
     "en/articles/ac-not-cooling/index.html": {
       "metadata": "08651569f53633b07e787354547e45d8c0f26894fdfa51f3e94a0d08f8074e2f",
@@ -188,31 +188,31 @@
       "dom": "b2b2696285d33d7f92f2bd5109ec286626cc1e8792933bd760d53d3ac60bb57c",
       "links": "08ef7a67e48afdd8af54e3c0733357dc3f885645283fade9b7a54bd023997504",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "0bc1113aaaafeceab9c0572e9d0a4cce91d824299ce1dd90f90357a06d2e47a4"
+      "structuredData": "d998b3aeb15f030fb83331a433e7e9538c8bae413d16b97da96a6dd32a5e7fa1"
     },
     "en/articles/dishwasher-not-draining/index.html": {
       "metadata": "db7ca13d88b71c2c0db23795de2184866445a12219a8faf13707a9304ac684fd",
-      "text": "63e1fce58622194570bc5346089ba65519c61701599a08bb8df54d7e40a04db8",
+      "text": "f27cf4846da2d384ba6e0efdc082739c3410e611183ea629f472526b9167e7e0",
       "dom": "2da14c291fde28710228e7fd1034b03d9431a1c566e8eb4854a0e2b4e72c9a7c",
       "links": "58efa2024eb6eec84139e7531e221fe91311de8093c7075a7acf82fcb407cb66",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "e9c3e0e03e1b37a34b30d4854ba57dcb5e9a0b197bfe8a02f0edbc655ccaad24"
+      "structuredData": "15e8990ad348b2c3e92aa8f4c80c58665f7c59d5bb745f709c6c7b212ba32bfd"
     },
     "en/articles/dryer-not-drying/index.html": {
       "metadata": "5d492e095a6fd8a5e58361622a257985a97b4f6e44e934790116f31c9a1b3b51",
-      "text": "e6e70f36fce9ce8205e2b056a91ac6fb6101503282e78c36431edd5ff32d26e4",
+      "text": "e030f1f9386769a4cf6d43d78e9f52bd4cfc0c0e3b2b1d48bfc737421005755d",
       "dom": "5e74e8cdd2da79478ca9db05569e0a6a18d879c587ae9d8cca21547b44374da3",
       "links": "34a42fa745d8243afb0d19ea7c077bfd7d0480777f8432566bef3b82f1184e35",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "b3489c66812ab8ecafa4bf130f08bdbc257caf6ed8bd1440576179dcd1dea3b6"
+      "structuredData": "e03e38c286d5ef1b7e23cba4f4bf51380a783a9bb4247d94093d5c014d4414d0"
     },
     "en/articles/gas-boiler-not-igniting/index.html": {
       "metadata": "1ba617679c77f7aa507919c37da888c2326b56e0abc270acad398bf136849c50",
-      "text": "4f6f16b75f44387b9e5d9ebc6ae51c9e86388404e04f8a3d99489d5ce8bb59eb",
+      "text": "91a3804011333dbbfddce21c8ad5add68da749a901f836afd972b40136a94011",
       "dom": "f604a0df5b0cf8a58a9b022a84d33d5187eccd7f231092b0b5cd680662027c58",
       "links": "9bbf1bc5b3d867a6346abf64874ed9532ceca9c76a9442d173737212f48c8736",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "42986cfb7901379504bc67b1167250752c6ae6c3d387218b6e0006e3940e5f7f"
+      "structuredData": "20e8fb4436e45a4d9381cb470e022108409df31fea53e02664f190021ba41715"
     },
     "en/articles/gas-to-electric-conversion/index.html": {
       "metadata": "d817e1692f5d50e87987ee009465cf3b86c10ff62a4c0fbbac425e53f323ce56",
@@ -220,63 +220,63 @@
       "dom": "a53864a2feb7a8882cfe61debab9445ce455ee1fbdac1c570abca67dfcc51698",
       "links": "e9d42c0501bab5341331555a69757593457b694177ea568159be9387b46656ba",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "88206d8a2ca640b036a2888c0b21cc7685c69292c6f7d1ca72fe3e44e0aead93"
+      "structuredData": "95af187b56f0d293d63a69d5e8366e7f6fbeb4828ab4599bf3311071c8f7812f"
     },
     "en/articles/hob-not-turning-on/index.html": {
       "metadata": "fe68a7c6a416e8064ba0148a956c231224662b96084e495a277df97ab4235f20",
-      "text": "32fef41c459b617bfd6860b34dfd0924dc5ebe443db8cf18614a59636fa6a858",
+      "text": "2c7d857c985131703ab34f7659fb311850eda6fc6436e68157e6046d276904fe",
       "dom": "5d191b92c8e7634d08dc9d3a1f5e75f482e700ae14ddde9e2674d31db6552764",
       "links": "439ecff02f88af0b5ba4fc7bb36215d66bf1dcc453dd9ad814c78f22121ddb4e",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "fc8d46a9babb1e127de53e1a4775a2ef95e98195be0ff62cd097614b7d910b3e"
+      "structuredData": "8fd9141c10bccf9542231787242e801ede70f8747bd4c6639ef28bca0a015c84"
     },
     "en/articles/oven-not-heating/index.html": {
       "metadata": "0e37f3bc03318e91582a676900fdda0e4ab3308ee8aa9a7e16d874b000760aef",
-      "text": "579146345d10d47b32864cef70b8ddd6139afb33004a70bb79e54da4baff3e70",
+      "text": "c155f39fa0e335658dd08a2788913323b2fff9499f1aae521bf77520ab027af6",
       "dom": "07e866bfb6e6d7bc21f99ac56e1ce33baa84e28c8fb7f8fad30deb63cebbbace",
       "links": "34baa7f9dbe690079731ac9c0efd0f3f7684ee69b1fc413778931fdf672f7c2c",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "506461bd461f312e88e6f6217700c20aebf94c8ae61dc57fb2e8e12ec5abdb6d"
+      "structuredData": "1b6ec015f7a1efecef488a0487f059cede98a52aafe610778c5a671b19dd6fc1"
     },
     "en/articles/refrigerator-not-cooling/index.html": {
-      "metadata": "7d8afaab47281ea2acf57b427c9d2f9f414e242f05851be3e535c1f27c93d956",
-      "text": "a504e1ecbe6d4edf88c47ffc1a5a2c6002e2fffc2073ac595761361089b951ea",
+      "metadata": "43466a7a869355ab552a3bbc909b6a1aaa61b8819e93fbd10ffc093c4d8733cc",
+      "text": "acbc073d296ca60bebd30a38ceb0951e6dab33536c76611d964bd87417d94f83",
       "dom": "5e74e8cdd2da79478ca9db05569e0a6a18d879c587ae9d8cca21547b44374da3",
       "links": "57f0f2adc4a63050d66282cc17288681c57937d1de44745064c5b39822e3b32d",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "bb642e965c98d59f2afc960aa357b51ee28a30c028c7bc7b3c60f7d6e6621942"
+      "structuredData": "de94b0c6126232f5fe287751eca43339b1ca661f40c0e9cd7fcd35206b625195"
     },
     "en/articles/washing-machine-not-draining/index.html": {
       "metadata": "0546b4c1cc8a9b48fdcaf87151203ee22ef85eb973b48465f68deb44160f28a7",
-      "text": "f9771289eb9b6c03ca7f5e544d93c9a527d43d1b938862a711ab2bc8afd6ff10",
+      "text": "fdbddda67a7fb03424f59a36a494460ac4144c77b0ba3982054671b374fdbea8",
       "dom": "07e866bfb6e6d7bc21f99ac56e1ce33baa84e28c8fb7f8fad30deb63cebbbace",
       "links": "4c654f0fe2f20ec97b31457ea8ac35420bab3ce12da0348503da49416cf4be2f",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "74a6c704cdd539aac997d805a30b9c7562301593f723360d7c843f970aa8f11e"
+      "structuredData": "592869fa283aec253cb6f984d2d695ac72d6046adb0d10e24d224605cc3cc9d9"
     },
     "en/contacts/index.html": {
-      "metadata": "ecb70fada4a041d13132553d099e4be554cc9df2e8f6a8fc0a8127c6e41f1afa",
+      "metadata": "0d36c11054285fe090a99882f2216eef2a313e623826902d02b578102a022650",
       "text": "70f6dd0586f96d1c234309e4655acca97bf1c9e220fee1af6c65e9cff436a46f",
       "dom": "2f98fafc2f7d86a7c356c834a11e6e236af4dac7ad5523da9f591070cf7c9da0",
       "links": "74ccc770a5b756350ae885b18294515c330297d10ed76d602b9b6b134474487e",
       "images": "d3657e8c2a3c572f427843352526ee398076e389df1087c1e5b730bf31b3d9ee",
-      "structuredData": "652af8d92cab38c359c2504e4f4acc22d85f87edc3ad297f5800f144bfc09aff"
+      "structuredData": "04ad08e3d04241c8688c2d43def4eedfe5327b9979349bd3068077f3d166ab4d"
     },
     "en/index.html": {
-      "metadata": "3bf3626dd27f39cdd468cee76fa913fa91c4ae94c61f4c78a5f69b2f50022975",
+      "metadata": "e54f9156786a2dfc06fd8e6e88361a78e252438dbea6d8e39a031f372e5a894c",
       "text": "43043366ccf583c2dc02e32e2acacc9bd4c74f117e36162fae752da264f0505b",
       "dom": "556f163b25ada76e51077fb072d01262fd3865a62ec45f7a5e3bcc34a41731a0",
       "links": "715ba8379bed6c2e0f76c38e221288b4bb18918b786124b30d2e3d26fe7f50a8",
-      "images": "3438cd854c5b4c978e1efc26a7e1fec772f606f70735c770ec3ccc29bf2c7dbf",
-      "structuredData": "3baf31d4fec7afbf807d19e198441258a885ae96b6b4d30a2fe53b835447845c"
+      "images": "4a63761a245e063990a26097f3fbac27bbb539900d09c13c382888637f7b17b3",
+      "structuredData": "e2b1aeb54dc3ff9e491bd04b710828090bd842f630dabb795f0783b260d2a00e"
     },
     "en/prices/index.html": {
-      "metadata": "14ed0f07e856fbfd74c62260d98cebeb7f38ff436a01947905d8c871f102b5c0",
+      "metadata": "fa869e53eb32750f06e4711bd4dd1dd4925d9b327513cce21c3a99340789d6d3",
       "text": "47931765963fd3e7aec78769695d24278746cea2622878faddd852e5d24ed486",
       "dom": "667678a0df08f8469171d22fbe311018e5b7c6ae733eefedd0a5ca2ca9f0ac1e",
       "links": "e9e531b3e9867982eb03c7fc0e58935b880365ebd1fa9900d79775a5ccb0c6e5",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "fe380ec73cd34be68bb26b852a7f42bf14269b6d9d20ee36ee8b15ae47d04357"
+      "structuredData": "6212d710efd9de0c673b1edae8b193a92dc350cce917a308cf78a4640b51f98e"
     },
     "en/privacy/index.html": {
       "metadata": "eea99cfc9b83c7912404d8220c00c3b6cf5a210dcc0cdc6d95c0d6050b1ce646",
@@ -284,63 +284,63 @@
       "dom": "7f2ad9aeea83a782e2c95ee0173bd1322c21130c03ec190ea8fa6b4a14f8d574",
       "links": "7560758c6bb035dcf17d120e5107d7bd7557c872e2aa05ca82a4f00f04eb2e61",
       "images": "0b93c3bb5043971d71b025b96e6ca654cc27e2118539ee9d93a38fe2d9286cc0",
-      "structuredData": "4cc75c23be1a155636814f770adf0d6e59450187316b026fe43ae58b281977fd"
+      "structuredData": "8c0d847981e1d193e561f6cd05a5d503183f3daf9af200ee6239aa866efba895"
     },
     "en/services/ac-cleaning/index.html": {
       "metadata": "348a9d875b58b2175eec13f22eaebc1bc39e3a6445d8a31bce6cef288d8981c4",
-      "text": "31c0961844185cb1c391bb4f45492eb94384f0a8c3baed3569571447381e3175",
-      "dom": "50c3258c4311de4c1b885aef22fa349cba94de4bbdaa0069ccb86ba44b43f5d9",
-      "links": "491c6568e796ae99a9b74c72ea1ed0afd8a6b8c3b91c1b1d516611218afe4bd0",
-      "images": "d81bd9c1d47d5159b6947d01be0e247221351711cc77406b65eb2e1ae42f9e94",
-      "structuredData": "76db674ad1c7d0546628133c71f774ef40f8986204ee8bf1d1d34a25701046d6"
+      "text": "c68a5a3db38aebbd9052cb073d218a4bf94338e7a2e1c85a9feb4b6841944ecb",
+      "dom": "ed171652afe8cde609082466c406c554db81b59faf78f2b052f6142048055ddb",
+      "links": "3e9f8ef3a0709c728bf4a0dd1e88d26c1f4e3923e1f6dccf43c9159f76fc9529",
+      "images": "df3f1772974dd3a16391b1ed2243ed017b1177e36ce2ff65f7a467147b9a9c03",
+      "structuredData": "8b0f3212385621ebc1da00779473fe591c9720afba06f1ac630bb0bfb4c26020"
     },
     "en/services/ac-repair/index.html": {
       "metadata": "1e78aae567ad84bc3eb48fbf023aa52c82b622148e986f1b1b0b62a322e09ea0",
-      "text": "d1bc5f8d8920d994eb719c5a8a8828790a9c992dc67b97d1f507a1eedf68e300",
-      "dom": "6e0e726094f0046a30a76f1f5cba812ded260b193f8226e169ebf6290a3307a8",
-      "links": "7a9c3ef3eefaf04604e3937a4616efe65a9610887a8a14781c916b393bde9379",
-      "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "876ee01e798ea6a912e3f666083ce546987fcc9ddc0bb7376abd4790e8646e83"
+      "text": "49ed299a9ec6b879f829e91623e2cfc464aaeb9987a2eb60d895af2370db4e5b",
+      "dom": "d037b620708b4db3a73868fd857ed1109faf1bae432d987316071b2cc9d5e928",
+      "links": "3bea0a2e0b2f52dde8859d48257f2527ec74973ba95e74495b1cc3b3862276b8",
+      "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
+      "structuredData": "e3106ac58f07c996a6402f030c181c17ea5a224d9bcfc6833c485adb3b43acea"
     },
     "en/services/dishwashers/index.html": {
-      "metadata": "88aab0822e5950f7a253e43ec3c6e94732a6351490df1759de79ed3b22653fa1",
-      "text": "9018543c2a594b95574a8683d4798615877a7b0965535b851217cc2343306f86",
-      "dom": "08f709fca8da4766e3730269db35c6d9b19b0bbe4c98ccac3ad6e4856a639db4",
-      "links": "3823a86a25f94543ad39eb943254f85a72f96ac8bed42f03e67078b689c7cc80",
-      "images": "077d99fd63b8d89c6b4564d344894fe2336c1c1839f0401da708ffe626b800cb",
-      "structuredData": "17c39224a48603ef063b12a9e408b360548d6e0685bb252f1547c59b4b35854e"
+      "metadata": "abf54e26306c0f131115326a24a8e04a4ecb11117f8a6ac0d66702b5f9c353e5",
+      "text": "c6db557fcd0c276ad4e443e990aa83fe354080d4ffd5c3d229bf979699642d1b",
+      "dom": "c60aa14bbf14a07cc63d802f70b74e528c703bba6be425eae774c913ce3e459a",
+      "links": "3e2ce5ea995046be0c69fdeb5056b39bb9a29258145fc0fc5ae24227b75129f1",
+      "images": "b16f847ce535b7be2cad7be114130bbe40e352f44a70f2535e1e10625e67da79",
+      "structuredData": "7209fec1e74cf9925c4075fa41380f026eff693a4f21b96fd7ad1664232aa322"
     },
     "en/services/dryers/index.html": {
       "metadata": "11046760fa680a92f85d0877fa55709379393a971099cd5dfcf593c85ce89e2d",
-      "text": "59f9a0d47e7cafc43e58a0eef3a6372e4014c37f0c2544b8ec685f3b5f311cd5",
-      "dom": "e6223f07a1351c2d7ad9ff186fa4b3349503feb5f0fac40a92a6c53be3432f63",
-      "links": "6426553005d06b36c0835dc7cffb625c280bdd4aa931097ebd787ead77476f31",
-      "images": "691be985da745753742454aace37678fa19724f733c13004f7e50e6a1d0d12f9",
-      "structuredData": "5f5048e8d4af0efd5ae43efc819579a8c36b0ab8384b01dcf5aefd969caaa2b4"
+      "text": "82194d8b9e447c79cfda973ea1709cefeeefb6660caa97511d9df528646f2d04",
+      "dom": "d646383de865bef6baed06f205cc774d202b17fb30000c807decc7649a1a39ca",
+      "links": "11a4ee8fb211e817016cbce519a74f3aa613d5ad2754a5339c6b4fb9cc4f718a",
+      "images": "ae51fd611ca8db76273889facdffde96604cff637e3aabbf1ec13733d6e3c575",
+      "structuredData": "abf0aa8f025ede5bd1a53bd18621fa7573ba71e62e6df138752bec83218020c4"
     },
     "en/services/gas-boilers/index.html": {
-      "metadata": "ca687380b7254d12c547b05c74e54040725b9219296e809b576de17cc656bb32",
-      "text": "adfbef969a0caede5fa3ba3ea78ae9e79859ef54822e5b105deaab796e025dd3",
-      "dom": "dbe85c0df3a9d1944b7cae5286943cb90561a33ca76baae299a9e00aa6f7b50b",
-      "links": "3c09e30a6774f65da0bd876eae360140c23e970fb3b35b9d13b3f9596aebeef2",
-      "images": "c9de96719bfe5e22d5a4c8d930f89f7c2a91455a8e4a5c066d41c9710da398f1",
-      "structuredData": "0d800ebf97b5ef44b2ad0e6cb99e979f309cd9a5a787f1df543cdc71b22b136b"
+      "metadata": "414f37613ff5ea155cd8da43ec61fb0d9d59f299a6926dba932f4f1e4a3cb05c",
+      "text": "2ed9fe3ec8033c86dfa88f5b1b3e8203a305a16a426fe5decdfd57fc62c37fec",
+      "dom": "ad7b8989555e82c3fc6ac236c789a0eebe0ae46c212d6a41b74115b57d1cce23",
+      "links": "86c579d7bf1c4ab6ec88a35a59f9b3c8ca2ae525d7a37a31b173b4754324baf3",
+      "images": "0dd86a7e4fa4ee4a5ad862f19d5c291d4727ab14ac247cfd37c6d6ff9b402bda",
+      "structuredData": "1f6c611a186184b085ea41a705c5c553bca958218cf83d8acedfd9b9cda7d440"
     },
     "en/services/gas-to-electric/index.html": {
-      "metadata": "486760d663a4e457882fd6ec8e0d48dbfa603988fc6d51abb0e8b4bb4303a6fc",
-      "text": "6b34ed96b4878b9b320a31632eb4cae480162e143c43f1f2f92ff583abd66027",
-      "dom": "fbfa19d2b73d1204c5e62d579eb5fab5b3596326d3a4ea34248fa286f3773a34",
-      "links": "8e1cc8152d0c280450d77ce20f5a49ccf81c2a7092249698440ee0d943c524ba",
-      "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "33eef05682e6f0f14b8a4d650a5820328d81be6086dbc7147b410c7e22923d5d"
+      "metadata": "0b5ffa53c4a9b94cbed353c92ab3d1db077bd72c862b424a33571da09042690a",
+      "text": "6759dd30b857377b6b69bb5813a40bcd8f147e49957726ee6d87b920b4757f7d",
+      "dom": "975e6518d245446e828a59489f3537b9301d53f5db3d6d3e8baf65f00e269442",
+      "links": "bed95dcd73094cc4b954af83e6a3c8c8149bb0c267b9dd34e0df5390e95bbf7c",
+      "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
+      "structuredData": "e30262f1127dc38f85f1ed26497f3ad8c43a1b2d64dce2043b2101a18568705c"
     },
     "en/services/hobs/index.html": {
-      "metadata": "849abf059c3ae1080c689b9aa04cf2c53fdd187709fd95928680d4269d7a23fc",
-      "text": "3cbc2796302c33b1358abd1c8025aaf535d26c70a534622fbbdc599f90b44189",
-      "dom": "ef46aef6c8caa0c8881cde1f708c52d19ea32976896915a6f6f7f5a2d803f390",
-      "links": "23d64a5601a66f637cad45dbc20f7a08bb5409a1c1bf8f03e19321aec3eb69f3",
-      "images": "e3914954ebab2413524100a4762b346e5c1dd12d1b3ffa72af0355cb3b06e041",
-      "structuredData": "cf5724164c6a7f7aa0edd927fc1998b5010e64d699f55be4006a8f21099661f7"
+      "metadata": "7cc6c7abf2548268b9abeed4a1eb1e6608125c2c8cd51d9a6911642ea4e89f1c",
+      "text": "e41c8da23e7b01605e773d445d0b49d88060fbe5a83cc15f2adcfaea8ce60718",
+      "dom": "6f946c29e3d783a77a1191ec93e7562f948dbca3c689e3eae424bf9f234dc311",
+      "links": "447f3af527c6bf874c503ccf7b4713eb9d8689adc5ea80dfb092685d5615e883",
+      "images": "664b3724ade2e20028af8a7d9e475a2c544cbe1de500ce3c7c7a2738b69f17ce",
+      "structuredData": "6a049c8924e11d0735e766d30122aea6964d89e1ab8bf55cb33ea403a3b5c2cb"
     },
     "en/services/index.html": {
       "metadata": "a29c43596849d8c297bff97b71f3e012b9070c5516a8441563e74c178a4c5799",
@@ -348,135 +348,135 @@
       "dom": "b5497a934913585a78f14bed0ed7104b95ee51284e3722cea6381bc4af0b9e1e",
       "links": "3cf62ab4637078d15b1d79adecb8303a3923c7505eeea98e629f1efceebc9875",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "bf56e2babb0e73cc3cefa2ad0482c0cfda8f7e6441135cffe1a4f3ff95364233"
+      "structuredData": "1e0d65aaf1bf74a13ea236b31b9fa8b5943252e0186a54814d30bf31de48df64"
     },
     "en/services/ovens/index.html": {
       "metadata": "ac1789f34b0da9543ca76fc03be3b1f890a078e0198e11859d1c7111111cfd94",
-      "text": "cfa8beaf7b18a8cd85a0a8e2d3ef2941d61a46cf5c722e69e47edb37a26591bc",
-      "dom": "fe57dae43969fc49ef5342f463350e94b11807cbe3a84bc3307d64a2cecf70e5",
-      "links": "298cdff9dffd8529149d7fe646762eec5bf1540ac23ee1efc2fa346ebbcfca3c",
-      "images": "91b19c9c4c6e38b7511ed19d8c85d3a655d4d2604fdd91261f1e1b0af956aca6",
-      "structuredData": "5df231a04dbe12678a24871157d3718416d5058466c518fab8fdb0fd868e1c66"
+      "text": "6d836971c04d7427da020441b44bd3c392635db4668d3780b3408405ea7da328",
+      "dom": "06d83e30d79e997470147e9de0dac45d7db46bcfd1318cff1b6a142fa6d1e2aa",
+      "links": "ea52f4a2aee8d5226861f1f0199e1c7d2d3a4ff7fd3a5e7a506067e39367356b",
+      "images": "324d16d65c7869ee72529b60d124ba428434c0388430e06c567d052a29fb6361",
+      "structuredData": "b091c6c46a11dc6a5f6cfa23c1541535ff77413c28b45622e619469e6b237d51"
     },
     "en/services/refrigerators/index.html": {
-      "metadata": "7eea58a0ac26ea7e81ed65d00f3967b7adb70dd73e49141971b7dc0f451f41aa",
-      "text": "6f20cc207b348ee880be71419527f3bc520c7c8ea725cf81a128aa32bf6647cf",
-      "dom": "6f4511b7d646213c5e32e96ce8f8bc041b1865318395d7b7da4f69e00d8549a3",
-      "links": "b0df1bf9fc64a7bddfaf06762ef02a69ab66cde03b4849798d46da1411ee8696",
-      "images": "20909bf9a2230c8dedeb8d5324774c525e691ef01f61d8f1b4c22e9d4c127b2e",
-      "structuredData": "c88bdc903cd0ec6bc5f6eed0e1562fb0b4db7682a01f61ce906f51cad3b198e3"
+      "metadata": "78bfe284a2d287902f8407991b7ab18e24b43fac97bda711e0d981e6a98d3699",
+      "text": "28c8407c4bf228ca9a9de78dd4fc00c23dab02244bf43836033b7158818b9198",
+      "dom": "0a188b291bd7a6d7403795d9b8865e18a5a5720ece451e5c14f8ceef45f2eddd",
+      "links": "7971f4b8bad7d00ab562a4c365d8eab89d75172082e4793e03c98f014b29cf0a",
+      "images": "208495007ade6d7f1a126b4cb769b786e52968ff90016374efc52db29f8cba95",
+      "structuredData": "574c5c74365262a82832651cc4558b1291bdb73d798ada5381b0ce79959467d7"
     },
     "en/services/washing-machines/index.html": {
-      "metadata": "34347271e9e474bd5360da9fb65098564baf7a2bcdb2a874bd0167bbb7ad7b9f",
-      "text": "4ce6da3e8fbcef9570915ca6797214c7f4a741c5f180ecf471382e3afaaec342",
-      "dom": "72eafd3b28bdfd2649c30944d5a74228cec116d517cbd4893b19a699ab0637fc",
-      "links": "54cbd363f110b4b401033d115a2384337dc37ac8a5b4b12c0088006975c505f8",
-      "images": "2c9df6890331e6b1ebc94d441e5a44ad0e9efaea92e1e98ab5c7f441ed8d1829",
-      "structuredData": "3beea44f29c59e917027ce14aadeb96ea8dfcaf8472aee623dbe11c04fbeeb1d"
+      "metadata": "852b0b79085e37804caabec3cbc3ab3f5a5543ead33bd430e8b2bb756e7fb17e",
+      "text": "532f14cdb5daeacb6ef5bda49f1307d9b8d61a7574248aa1b75b8fd1af74b94e",
+      "dom": "2a4b3bd47ca76cccbc65a9f6a2cdb3184968aec070e8da92de54cb4cf94db613",
+      "links": "5c11d407c1b2a462382cf3bea6f66cf3bad307b46382da1d2dbe19779f3760cc",
+      "images": "c2b4c812f249acc35fab8333bf2447e16a8be0c19ce10fa0a34529f6a1ae54f9",
+      "structuredData": "34c396555f31355ebce3e3268c7fe84a932a400f87dedf4a3fc29cabb84423ae"
     },
     "index.html": {
-      "metadata": "85a4128b9ccd723231b95c46818a68c312cbc278010dd0a48b86b49630b2e3df",
-      "text": "99261b8d46ea8fee8bda18e133b4f1846d8caed353649efd35c2d39c592067c2",
+      "metadata": "801f496dd3fff7ce31ead32175449b02ff6dbfb345fc789d349ce972c55abd0d",
+      "text": "06555efd78571636876de33e7299d41a01a3a93f26d03849687c7ad18e19d87e",
       "dom": "7267fe6f9e957d28e315da2285af1ba7cf2cd79842383c4ebdb8204f774a5da1",
       "links": "112c2465a7c9784d1ee94acb6bb8666507b9bad22c687dfd208f4c69a8405ce9",
-      "images": "2714d8604ebdb9ae76ff690ebcc9f490bd4d0c5ae8beef0c6f8bb21f1efd0f14",
-      "structuredData": "38f695c23f615c79c13f2bba8252ee3fe6ff452fc62c2f8cdac80909ef3e9db2"
+      "images": "b6733d9fa03d888ee2096c57169afaaef6ad0ac605d55663eb3c5b032e5a5b93",
+      "structuredData": "1a8b82c7126722b928e6caf133783568d06f3c2af81314ce56b05bfdbf1617f5"
     },
     "ka/articles/ac-cleaning-importance/index.html": {
-      "metadata": "2d8a841fa4e557be808d3165da2404d98f1f668bac1a5d607cb423cfa0c98c0c",
-      "text": "811f8e240ff6fb800d6832114056f8118dd68cdfd62c4eb9125b532d3ac17513",
+      "metadata": "0abc3ff1a3485ce75bcfb269f52cc309cdd01c82bace26d7e6325a3971eada8e",
+      "text": "d4f7c94f6cd3e6f6fffe5e0d7e87beb0f856c4fd8ec77032de2451ab167a432c",
       "dom": "ae5cd6f006f9438fa038c2ca14a3faef149aa4630934d53fe4da7b0e3651ca5c",
       "links": "14af9744bb0ac165e7ed8d3563b596827316c8b97bfe2840c4106d3bcc76ad71",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "9be6652cedc3510745e6a9640cfcc5762953f219624d871c38ab07996cdee95b"
+      "structuredData": "27737219cfd38e1e77e5b7a9c4cb3daf6ac9a69242def5375ec1a19b2ac51439"
     },
     "ka/articles/ac-not-cooling/index.html": {
-      "metadata": "8956856adaf8e82dfff1b1f86e626201d629ea59ac153df007b9032ec0edac3b",
+      "metadata": "8f39d775e03a323f77854712e271870026008822d1663fa0921e60dca79eecea",
       "text": "65f81f04105e21e0f5a7e9be72a43a3e345a5ac46ce1d2ffab7049aee9f60029",
       "dom": "f9d37fd3ad53b70a57ca902332af935a21702ef08960632ab926a56a13e700c1",
       "links": "4ea9fff1154186091507d1109cf72cbe34bb0a34e9d58c99debfcd22e9c4bdbe",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "409236323cb52b064ea56ed17cc0af525b9cd7bfe979d55adad3bd2dc6202b04"
+      "structuredData": "af2a04c5188f0e225c00b04e8f339c35c16d9daf15c9e7ecd21ccdfc218c65dc"
     },
     "ka/articles/dishwasher-not-draining/index.html": {
-      "metadata": "62319ce17c5d1cd2dbcc26c265e20314c5d4ebd7e33bab58a7d900af2b6adc0d",
-      "text": "3a1e0923d4bd554c012684d27a0990b51844c653db8298808d88ed6954f54f59",
+      "metadata": "f2a04dc654997fa9d99a890ea5821d9c51cc191fdf02b4d604bd60e5d86672f9",
+      "text": "102a8b7e985cdeb21d446fc3d1973b2244bed42f06f2f32d9f49ea38cc76d65e",
       "dom": "f4db9243db34db5333daa27f70b90ee67c112773dd98bd2236200a38bba0fad5",
       "links": "f8bfb949b347bc14e54db962b0d3963dfe7261486113a083ddf9ae73f5bc720d",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "7744db03dc9929d4c62d713cce0d689c6ed2778252a25c5ff4a7fde0aef0467b"
+      "structuredData": "95240ce46123c4bc050534ac98365ebbe9753d246a85339172e11978d8ec2d9b"
     },
     "ka/articles/dryer-not-drying/index.html": {
       "metadata": "66a60cab9e10716aee5eb9cc22ad38cfad5e2a1ce8850a4d96f64c46fbdfbb39",
-      "text": "a8bed2e38b89fe1fc5305add80615f6cf618a39b69a0077585c29cd0d1da0422",
+      "text": "2c6467fb655980d49890451c13e2f8cfc5d2296423f638cb093fc9885f880523",
       "dom": "0bbbd4aa30ad3f25653fac66586e98428704535b2d7ec08ee157886ed1933ff2",
       "links": "cad807bc6df2e9af89502301efbb56c83c525cdf070d46e6c83058d7b5c0309b",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "71d1bb82b04206536edb1fdfde2ae1b864041c4e25bdbf2c851a9d8bdc57fada"
+      "structuredData": "17bf34fc507bd70de29190c700e41d33bdb6df8d7ac810ffd79727c026f0585d"
     },
     "ka/articles/gas-boiler-not-igniting/index.html": {
       "metadata": "cb839926b1afbce42ea6c347026f118aaaac2f8d416915013aee81826e8a6aca",
-      "text": "22aa83b77633ef1049b872b2fc0fca713851c8f18c7d98c3c03ea21686e2f7b2",
+      "text": "8e3e3e6446102e61191bc80dc3936c1a7ee79bfb8506016dad0760e7b9446d51",
       "dom": "9b51fef9fe27b1de2c9c013656493ec03eb6f5c5f26567a2aa2238a45e8ce8e6",
       "links": "8b4d7930107e1b1e9bea91830c5500a0fec61db4e75792d537a174af8eca253e",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "3e4926badab0b819f9d66607428695235ff7bf5eef4825852c8432d0089e5ddc"
+      "structuredData": "ab8fae8032082e543c85cbd7ebb66f06c101357c826895de853140a2699a76d7"
     },
     "ka/articles/gas-to-electric-conversion/index.html": {
-      "metadata": "f2325e6caafc5177c8b1a27f76aa67d347ff0e2b1e71c38adac0f7b17857098a",
-      "text": "10d80ba6b7688da30ec92f1a5b6b0d5af152119845cb1fe64b8b54de60ed0737",
+      "metadata": "5c2e857fedbf23cbb6b0cbea30dd8bffe43ebe45a51abb6c352e3f35e386a076",
+      "text": "1cca3313c6513194590941862a0720468a6e7bd0038e90981aebca306035394c",
       "dom": "6930ab844c537dc812b74a4a3d42fd84cf67e85c6311adbd2cdc97260b20a222",
       "links": "b56204e63bfc46515aad5f031f994879032c081bd718a1c73c3db5f046e774d9",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "1a0c29e96b1da3b8b5caa88f90f61c9e5e365ffca1d44b9f2a0883f62bc49f97"
+      "structuredData": "f0eb6ceecee06fdebbe766ad805e00445f913355228e5dbbeaeec7eea5e16777"
     },
     "ka/articles/hob-not-turning-on/index.html": {
-      "metadata": "359717c1ed45121bd1b2307398adac07ccf3e299dfd8f6ed67dda7c8e04b887a",
-      "text": "b9cb6642b7329641025267b2aa1c52e8ebeb0e93b52a190f83c2f7266ecea51e",
+      "metadata": "9282c51bc0970fe573e859b567127554312da5b6579b2376b3ff41c103dd7e6f",
+      "text": "4f43b3eebfdfdabf18eaf2aa766f90a15fdf969243e5dbaaf26190d678f58f38",
       "dom": "5076e907120597d286d2a2a321a4d89fed77a23eeb3c99c7ce329a398247ed36",
       "links": "4c4ec4ded8809e52455c77e5f80fb18fcdbb895891b9f03a60a985a2ab28b19f",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "8c2c5b1b39914466a0ea371da63b68e5fd78330f30f4d6074f79e24cfc302e2e"
+      "structuredData": "33441875a6af99031d477ef68f068c86964f88bcccc9d80e758582d563abc5de"
     },
     "ka/articles/oven-not-heating/index.html": {
       "metadata": "80255f7cad757996440c3aca5a8af8374129cf4d68fec67cd95027c5f75f7804",
-      "text": "151b1fdd5b1bf7f31fe95fa875442985b2502a5226e3fafa203f9e280fef9cc1",
+      "text": "f187faa9722fccb655167dda3e307750e472c17eee738fdc60005695aea8fd83",
       "dom": "27aa8ab411a0f005a8e617324c424f8e7c5742f2b2bd454347c6a2f2ce48d560",
       "links": "0b320d5c5b6b7509a8232f1e5dd156e3a1e46ccf651054457c6e7212575ec944",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "45290ff9b7a37dc8780238bdffafb4b8b7043c1b65bbd02212b2a36e8d65a3ff"
+      "structuredData": "8e8a5a45075de35fd09d35322122ce31e82b93394e80387a217bf4a635a5288f"
     },
     "ka/articles/refrigerator-not-cooling/index.html": {
       "metadata": "e50a48bb016513a1b60be533872e58125f19dcf3ab4758f8bf490d6a3ec06736",
-      "text": "84ea1732ca779da0350f09bb1fc79de63b1cd603d868579dd77938eaa5aae757",
+      "text": "39a9cdd33c82cb384a78c45f0317a6b95c4f66b8454e976710c23268fd44c897",
       "dom": "9885473d2e31bbac8ddf4b7777bbd00f307fc6fd0b74a8e82c656ea04afb1d53",
       "links": "ca37a93504be392b1912fe58035e9330455aedac59104a66fabd00932e4f5cc2",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "2e42a8749975515d6215d2ed11702348f0aa2f323ae013f45ad7d8d9acfe8cb0"
+      "structuredData": "cf5f3911e4024246d9f7be80e5c7b323c432ec73fd0f722ead3bc3b55b4543d2"
     },
     "ka/articles/washing-machine-not-draining/index.html": {
-      "metadata": "4f165f5d3ba31389292257b0d2e43054be8db47efe9cf2dbb5e7b4b1d5415887",
-      "text": "7313ed8ce278e633edeafa4007c954ba81f2b3a8d0b0d5a6c010f587e7ccb97f",
+      "metadata": "d485ea9ef15c3be0f414ec3aa21762697e79a27921b667df5de59d3b69ebc611",
+      "text": "08b3dd8bf88d95e11182ef8028ea4fda408c2770a9960614261fa832be5f9f23",
       "dom": "27aa8ab411a0f005a8e617324c424f8e7c5742f2b2bd454347c6a2f2ce48d560",
       "links": "be4355f9b1cb5beff25f4cc9a98ca9cf795fffff677c2bad1e912e82b31e496b",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "98731c4fa4cb4fa6cbe1d6af6d4bad14c2a67f663bd04c3545fd215edcc3430c"
+      "structuredData": "b760e70db203bfc81a5fd2913e53f7031851453383881403973ec67d998b6fd5"
     },
     "ka/contacts/index.html": {
-      "metadata": "f075c0c8153231486500bbc6cc3c8faa3a01eac23a58904bc01a9d48bf9bf44e",
+      "metadata": "66abc41d888b70ba0f330e1235055380f3bba6ee9a60d220908f81eed0b59395",
       "text": "b8f868b179e8ec989165cd288b11710881a1f0d5b26cd5e4c44b5bb88fab3bb8",
       "dom": "31e05413f26b24ed7e6455e560195ec5a5946e07f94334dffc7368d83bf05e42",
       "links": "67aff4deefdadc47253d09c85dac9239b0079001466c1906d5c66f059c105884",
       "images": "d3657e8c2a3c572f427843352526ee398076e389df1087c1e5b730bf31b3d9ee",
-      "structuredData": "05c8a1bd7c013358794edea9b0a2c4a6c8eb333cf542f2064cbc3527650ee89b"
+      "structuredData": "b3d3950ff3fc716173c7ddac1bf208b000426a495a5a6ad6f118586894a1e1d7"
     },
     "ka/index.html": {
       "metadata": "968bdf73faf59de91420d3641ededc141562c2c067f0c8b6738b1dd08a03d387",
       "text": "b0398211ee386e41383d1fbff6a2a2acc282fd0bfe8131cd8326f3bbe4d29eef",
       "dom": "b71c740eb9c348200895683d05c7e46859a8baa137cba99097ddacb4c8098651",
       "links": "65ea939bf507b8ef8ee946ec2d088a19d7d201a70edb5c636ea6f9211606f784",
-      "images": "0e503f1c8abedc190fab458ef001fe48a6aa62938d23909cd6adc37d5c16d071",
-      "structuredData": "6dbe11b2838c6c442aa342269cfafae4014dc6052fc9c9498900f2b07ad6dd80"
+      "images": "32bc48b24fbf13a3caadc602a073ed4174f06691ab9f49ea1844e285dbd7442a",
+      "structuredData": "d4dcb585d3d49b83b2116ea59e7094166bb00ae72b65ebe324fca8c2a8343159"
     },
     "ka/prices/index.html": {
       "metadata": "dd19f8df25577dfd1242adc99eb7fbf6bb81a5af4494f92985878f20d13c892a",
@@ -484,7 +484,7 @@
       "dom": "bf3eb1c31725b426aa52b8c9b8d66dee2a7f83a1af9b5a8e5a085f68f6c6f67c",
       "links": "1c9d9da84f56dddeca343ab383cf3a0a206b0dca229503928fd753648e624721",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "297ff0e149855f76cd1b3369c839bc50cfc6319a3799f340a84e12887ad3128d"
+      "structuredData": "e22e973529c9537bfbc96d2780a88558a68183cbb9210bf4715c154e2b14323d"
     },
     "ka/privacy/index.html": {
       "metadata": "f3728eadb81957976bf34896158319378417227b7b3689d75a87440479bd80a8",
@@ -492,63 +492,63 @@
       "dom": "e17d21f01fbb0b2ab0b25ed436993cbf7cbaa0cb9a64b497bcb615693bc65e3f",
       "links": "a68cc9aca9687325263276175747526ba9379db9715d4b21a6b9d9ff0bc2b860",
       "images": "0b93c3bb5043971d71b025b96e6ca654cc27e2118539ee9d93a38fe2d9286cc0",
-      "structuredData": "6d29d87ce3a77219eee42f7fcafbd91f2226bc823495fe58fff7821e7108f94c"
+      "structuredData": "23037855bcb9fab6fb75e2dab8111a92dc98c784f478be8eddb829b999a6b1e8"
     },
     "ka/services/ac-cleaning/index.html": {
-      "metadata": "77cedc475ce1b7f56c42428e5d103f6fa3047f2b6f5d42d6451f7be2e8b722ca",
-      "text": "cdbb40dc60172955103a55e621a9fa7b63d040bc7e5049895a1e1734c8bade5a",
-      "dom": "4ef583a8b03330c2a8ed3f7fc4e912013f8745ab91883643f25a03dfe62037bf",
-      "links": "7d9cf16bdc18d298278ced839d271fd248cf90c67687c475a10ea9273f0c806c",
-      "images": "7458fedfaf378eea9a70336400b60a6b1f89adef2d2da3b5f61c90fb60699445",
-      "structuredData": "b79a1f8423ac818ef794f7c4153c37279206676d01e58fec0a9791894426097a"
+      "metadata": "b77f78cbeb266a014c1c2dda0ceff098b2bbfee2993b68064da15dc8af6f0166",
+      "text": "4f4000d69295f33b72fd6806dc0188904cbde479246bc19f78c1c4a234495dd2",
+      "dom": "9c9a7e5522e759eb4ca1aa09c8536a80f0cbfcb37bb55c2fce6cd8e155c1abef",
+      "links": "d723ed966a6493c9cb33c704d798a7a82691ac7f82f9b1513f62f9e5943f3cc5",
+      "images": "3c478133e010c36cf357cf5cfd03275b9aaf615252d0864ac1586081dce3b790",
+      "structuredData": "2a9be3b4661699cb33bdb162b9239c964175fbe05fe9740648cc7b2c3784ff74"
     },
     "ka/services/ac-repair/index.html": {
       "metadata": "9f089bf64ebdd0b4b109fc963961b435aff395bb0dc0c10fb02ec7fca02093e2",
-      "text": "e72b801a1c301366c95febd046fef21bece120517ca5746146ef2e4148977f49",
-      "dom": "0cf4059a2c35295dae64c6f5d9eff75722bc09aa6a8076a1cf1a00fd6f7dc6dc",
-      "links": "2961100cb5c82c1d7c7b69284e071a7612ed9a9da7615d364d7da272d78c4c34",
-      "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "06ecc39b1d38f1c4a5055073d85829eb4cf31f3bf714b6723ef8395a8c660330"
+      "text": "b228d0ab10b5b94733139cc16366966a9a7dcf7838e5c87a40b3f2ce05d82d7b",
+      "dom": "e5b625b6433b655a9d84a6e6ae071100248d733c65d3852ef9f2a2b5d94a6a60",
+      "links": "88f2f9cff4573837f2788f759eedfb102b1d7dd024e707904823ee6f5b5b1b6b",
+      "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
+      "structuredData": "83e0eae937254588c411d79534ab9e0fe3d4f40d53152860504f72666feeece4"
     },
     "ka/services/dishwashers/index.html": {
-      "metadata": "32601784a80269bb64f140198504c0c32d8357db1a39dba2c719ced888f88d9c",
-      "text": "9e889ed3446efd5a887ca793a8f185e94f20940b21f360ba863074d2c3057905",
-      "dom": "d872a21ccff45871ab58d0d7bd0466ec0a0f675a655c0408066847390a32d6f7",
-      "links": "b844efb5e61ca06f71867e98dcc422eebe5ebfc00e23ae371bbe94312af9f1d2",
-      "images": "aadb2470c09830c0afcde0918c0f13efa14723bd648ffc54087d86fccaf801f8",
-      "structuredData": "506583eb5dd8c067434095d47090a9e1241f65c963c1fd183c223fc67077d4f0"
+      "metadata": "06ba0b6d8562d0a0aed6ad7dce6bf4849988b6c58f22342bb73d9f0ca57bafdc",
+      "text": "c4805cbc009a0dfa7164db2f401e0a6dc996761b69e465df9d649f9c01ddde7d",
+      "dom": "6107da1dc56445b6c451e5a72e68d90e23bbaa2e9d12846e4ed23972b353a3e7",
+      "links": "f048fc63f51b5f4d796d52b213106a2b386563398e3dff682d8945f9ddbf714d",
+      "images": "7ebdcc9e369210e3260e8bf2d82bf0f46b539c6519c59312d6c2012ace0c5d61",
+      "structuredData": "5698c53e8993c31fdea434a5c7a69d70cdf5ce816920a8b1d180d64f35d421cb"
     },
     "ka/services/dryers/index.html": {
       "metadata": "133316797efff17b10f02e83c2f2de949448ab5b5be84cd0291c8d472a86cc85",
-      "text": "7447d3c56df54dae8039ce5c730eb52068a83c909a2b70ed853a17ea8bf0a41a",
-      "dom": "be347cd2cfcd69689acce73f70a0189e902a88ab7b8372ff5717b278d07b0887",
-      "links": "478f90baa5447de66476063d174d394aac2a140f01e4005815500913ec626629",
-      "images": "ecf1cbf1d927700c849714583c36c89f40c2fa8695be516c1e2cf20d7a1d217d",
-      "structuredData": "3bdf0ba94bc53829146f49b7dbdf422a0986f77dc43027f9f819bb3d21b8dc25"
+      "text": "7552ddc210efe91ca6314547174ad0d7b21b2cfdb53577825fdbc4e475bee9a5",
+      "dom": "cc73ef37e2557f7a95cc1a3f0e250d7f59df56d16a4c28afae8044a415e39e21",
+      "links": "fef2e81a104a8ba3159596adb14384b9984d3e459e4b9b4b4a75505ac50f954c",
+      "images": "b7f56f6bf4764dee7e02e95239fa4750fa2bec8ef5413d1849aef7b8ac91bb53",
+      "structuredData": "77fb4a0ebe603eabc4e7fd582f27df38307e584c6bc9d97fae60918c915c3f3f"
     },
     "ka/services/gas-boilers/index.html": {
-      "metadata": "bffb7ae482f8792a8ee8939a73fcad72b2eb9633a8651c35d67295dc42c1e3a1",
-      "text": "f81ad4444d9db2866e243374b54ac0edf04f5c98e3a0cbe93b44004255021bb5",
-      "dom": "1bfc39907d94bc1111770c926391700ee9af2e932b31baf38b3891fb2df9a9ed",
-      "links": "98769b3ce2358bc54cf2d6ea59f77fc4270dd892f1810837f64c9ebfd5ccda02",
-      "images": "c31f471cdf27b15d258d90059db4cb0cf28944169ce071bd5b68998ee53beac8",
-      "structuredData": "802aea376cabfe8e50ea4a70f81f22a287b2afaf2c90ddb6ecf518e9d0a474de"
+      "metadata": "1c123184d7052c25966b4a5ea57de71dd97fb25abf330466e6388925767b0c11",
+      "text": "0fff69e6350316cba9a1d9bc4640e654f1d3f6004efbfa4f009aa3cb1153a05c",
+      "dom": "ad3328248f761095c0c22628de56e914bedd3465f240f4b565e6fefcf2df4f66",
+      "links": "ae415540780e54109af4e4efd382dce3877c9a5037d1105ea57f94f12737874b",
+      "images": "47cb3a43fc93d309c81920fdff479c0f43391b533eedef22c49da7814e38bf35",
+      "structuredData": "a784aabfec20293989868fa7eb3bfee81d79641839accc290eb2c9929a14e2fd"
     },
     "ka/services/gas-to-electric/index.html": {
       "metadata": "f4801635810f56c8e0ecf921169a1e5bbb7d95db4436a9ee25e6fab7d0dab23e",
-      "text": "10d67b079e0827359fe52e62807aa52cbf7a5d643a09ac3fed4a4231e52852c7",
-      "dom": "98b56961a4204612708d599caad976eb3bed7f3e5f67568d61efe6ff7819d66f",
-      "links": "bb414f6e685ab885902ca63fe38bbf14cd52dda5812bff331c2672551ff16508",
-      "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "d955b7e9fd143dfed19efe2df1233ac66604ff4b87c8a510cf46ebc38b0cf8e0"
+      "text": "fdc9929ee930ab4f13d3d7990bb7d1b2016618e9f67880047d374cbba15aac76",
+      "dom": "759e9650626d3eb0f36b345ca38393b1d94582c54219b7a05b57388ad2e1de58",
+      "links": "0ea488ef5bb5e0a858829a756779e5058d2caf8202e69d3aa9d711d86367e3f3",
+      "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
+      "structuredData": "4d7edc579334911c276010fc4fb9458ec357a0cb2001e3d5cc4a165b70cfc6b1"
     },
     "ka/services/hobs/index.html": {
       "metadata": "e6ce690bc1cac503b15e896d61d03ab8bedd048f6844868b18d18d2bd8e34426",
-      "text": "52e2011658752099993638f036651638454caae87487af3799d0778de47afb5a",
-      "dom": "7a949b3e054baadaa654c47d8444aed9a0a909e6d16bc9a09af17945fe748eff",
-      "links": "50b5f96f61ab232e7ef29e8f046dc1000bde9934508b7e16569e3249110b4f2d",
-      "images": "1a11d45fc38a5e8ac44538924058b34fda727fff0a688f02c99a7f4b1df7098a",
-      "structuredData": "fc67655ade0ac130d39e1509399ebdfe0567641348d5a089b3b47dd06b44c47b"
+      "text": "c4b1792dc79cd5770d632492ab9a585038be92f222be2cb68e94662eac5fbc6f",
+      "dom": "3cbee6806aa6249e1449c14fdfdc19c453a1ac84c8ec6d7f31142ea639229e87",
+      "links": "009bf0dd02a37bc370317f9704caf65f81203a126d07d10584d6be25369665a7",
+      "images": "fae14def5a359842cf382111ec52bdb5a0499bec059e1547f201286559c928b8",
+      "structuredData": "564f56024145de9da727df5fb6381856a3d77d746239293ff221576addb57926"
     },
     "ka/services/index.html": {
       "metadata": "5f984c3a44d7120c168a656430924a85b07555ca78df0e121a9dc32a80c4304a",
@@ -556,31 +556,31 @@
       "dom": "c30bc0a448de14bd24d4425b0705879b0651dd03c8d9ed98c795591bfd82d232",
       "links": "510c1275d956c9a45942d0fde63509890ab019166ea9ad752cf65489c4909a8f",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "71c31e8dd7347a91480a074a77710af59a8e094b104d007eaa455db3475727bb"
+      "structuredData": "569e6774bd03fb5bc22d3d90192ffc9fe66b33be81b6cdd4c1c96972b68b827c"
     },
     "ka/services/ovens/index.html": {
-      "metadata": "63452733512e5438d4eccd55d644a3a41c4a23f3e7410bb00bbbe8a2a061a926",
-      "text": "134f5f4448e87eaabfd99eb5e61c61b3d1658e06e4ca8262a19481f26093c975",
-      "dom": "0aa3158b2ebc91ef8b3633049689fc9bb5c87eb4841706a6ae2a4aaa9c52b15a",
-      "links": "4a4143f16f275848659653fbb4868833e4350950f5136ac1d46cd69d03d67d57",
-      "images": "5117f71bcfba9abadff8dc0995b16d8b84d4ebe0ac49548a92533e236691a7a7",
-      "structuredData": "534f5a03e9c298cd1390b4d41abb1231ac1d3c40e2a31dfa08914d7bfd2e7207"
+      "metadata": "7d6a6e72d576808bb254591f6921e13e00fde14274f1858c903f9617c391ceac",
+      "text": "81fd4d19351a5e37d258d6e3ad0a9dd96dc7f9c86e29149cca48a4b4f2647b32",
+      "dom": "1d40cc95c090627b9e70141bf46826209f6d94d1f264d89e5f3836c164192ad6",
+      "links": "3b7f6e26617a529f1faabf873e8fa0a8548ff5ad53020f1658e90d77210df9bc",
+      "images": "8f49654b6ea59da601938f3ccf70e85447746135d06fc408cf48d4ddea6897b8",
+      "structuredData": "6e499a9015d6de9694836397543929c96b3ca8f583dd67370c92284f851387b7"
     },
     "ka/services/refrigerators/index.html": {
       "metadata": "423a78f95c42a719092eb7af95851adbc7bcb5295b6d12fdc454009bcb0f716f",
-      "text": "38f325a82d0d8aaeafc5976b866ea522e085c9c0ae16e2b9bfe6b8d7db7cfc2e",
-      "dom": "6ecf8f4f4ec1d44861fd8424a78fb2c7cc34055d0567a7981186fa3a9b3982c0",
-      "links": "522550c67c7865d3eaee38f17f2a22ca2113a13f2ed59c44b912ff9bdf0e27be",
-      "images": "a3ca6d3854431b2ba7444dc40d86c74d8d298b33ec683238e4b7a2a31b9f871d",
-      "structuredData": "2e36e649df786e0b867fb798e03fb75b31f3a5a6d8840365fc60d3f621f0c55e"
+      "text": "c28f741aa994db7d0ddfc1e74a7d117d820309c31b8a26d5917e9c8dd6ee80c0",
+      "dom": "d7db3e323ccbcd0595ee8cb904ceeec93964c3af84e6ae27326bf6712bcf661e",
+      "links": "5d377d46e773f6ba681ca87fd96432f05170d7736afa9af85e4328ad09e6203b",
+      "images": "5bb98807e0f4e4fc86736045fa6f04ef03ab1bfc0510c785b280c7ea7530e1fc",
+      "structuredData": "60d657f030bf2aff3bba5246514612ef1efc132633d1527986fceae496bb0f95"
     },
     "ka/services/washing-machines/index.html": {
       "metadata": "c7af011d0b21b8b4a5df18013757f1b7f0508a5ae65dfd5743c81868bec29ff8",
-      "text": "8c4b838e21f85ac7a1c8ae8850e6bbac0e9a366e8c7e88ce6e861a8d1d82794b",
-      "dom": "7fa3f3d1dc334a9ead7b82e8d9dfc89f9d45f3d7d98651b8e59a54424a883d2b",
-      "links": "08e9b0f0af24b3ac642d315a4fba069b00894cdeb96e41337fa4af8dab4d43cc",
-      "images": "5eccf9ffd393d0ccf5df699d06cd05a1691b998e05bf1b5f4c02db186061a1fd",
-      "structuredData": "3dbb163912b04cc803e3cbb205c66847e19503bd1208346c2f2de4da29de21ea"
+      "text": "fc58332a93f551db23fd86105e14b910aed2c1f03062b9b4fefeec043e402ea1",
+      "dom": "6abb62c94e23dbbb1ddd3b50075ccef6d248885739cc2f56ea1a70ead94cb5bd",
+      "links": "f32810c7daac0a9e18830aee4f6f6e59ceb2cdd37099b54b2964b62a2071e18f",
+      "images": "294f3dff417d2955dc2cc2127ffcf304779c8da12671ed589873b8629906b3bc",
+      "structuredData": "9c67ee4ae6da5f5fdbeb1f131b0fae906bbedbe8695bfe7fdd12b188ab291551"
     },
     "prices/index.html": {
       "metadata": "c70897e833ef2bc95bd8588c1549e5ec86a18525d619a38c18b884b9e70c7ffc",
@@ -588,7 +588,7 @@
       "dom": "c506effc5c559f8788ff9c49a35c7026b7b4e5c5b1900bc67a73192441cd2c61",
       "links": "5f08a3c4cd1e21a697f74490583963df55804f5c7a2dc98222ad1d204564c82c",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "c31ce8dc22b1613cd98e4d19639615d8fb23446e99732235e495bc00aec9284b"
+      "structuredData": "8368a7957c44571712d0947396ed19ffa3c2d19cd6bc23e4d33d8e3c64023931"
     },
     "privacy/index.html": {
       "metadata": "ff41c4b400ba9432eec4411cd80b6d41905d351a20cb93bb398080722eec9b8e",
@@ -596,63 +596,63 @@
       "dom": "09fdf9050e4acbc42e2c0c87fe5c6d6e5e4e64846992af70759cda4d899eebda",
       "links": "28d6ee1e49a8d21dc1072d61447e91607cfed1ec7f6248edb290b40eb22a2783",
       "images": "0b93c3bb5043971d71b025b96e6ca654cc27e2118539ee9d93a38fe2d9286cc0",
-      "structuredData": "df7e5f1aafea671a104775e02129bc4c4eee3e6bbe2cb1b4d23cfdc8bd67e787"
+      "structuredData": "d6158bf4da95da6ec05a66b8be8f0814aa08ec130b49194be6efe1536173bc00"
     },
     "services/ac-cleaning/index.html": {
       "metadata": "bcfb2b0bc2077ce13f9178637a960f871ffd8141c7f427ed4af75aa4c724d027",
-      "text": "4f3876ca58db56e238d2de73ce7c44516d805b2ed8f5a67939288b403dfbccae",
-      "dom": "de2fe5ff24c853d3fc478e33594054355fcc8638fa80726afb1985479d87f758",
-      "links": "b6bc3e3557267db225e34c284cd56ae94a34ee59574de0c4f1428c6849b99404",
-      "images": "4bd6d8e505a1d288f20f743f02612a73d6a06ecf5a101ba114edb36060dad9f9",
-      "structuredData": "cac2103e6be3dd18a6c811cee8693cb826a14d702edf4256c8920ebf4a3bc8cf"
+      "text": "b89aef41b8a03b1131e8d583929c1680266bc74bbae4e3ccaf845d9a2b57a189",
+      "dom": "d242257065e1d3031bbc8a822690f338ff7b9c88ed273155bcbfe53a9fc9df04",
+      "links": "b8ce0bb268aadb9597ae712b44a6b24a40c385333f5b6fb2738754089ef817a4",
+      "images": "52a68078b292d2caf2782c91e82127a318cbfdd8dfc429ea755556059faecef6",
+      "structuredData": "0f2e677746e78f0f1ac61642f14e994c113f26083e433025470dffb946a4f1be"
     },
     "services/ac-repair/index.html": {
       "metadata": "befc7dc5fe03318814081e9e86d3066773fdcd68aabb5226c837a7a6e8f4a062",
-      "text": "3ab748ea2d6adced95055fd8bda14baa1f3a87afde88eed71f595b3c20efa5fc",
-      "dom": "5f76ce093c91b6258f1e2ff8c190cfe4a710e357e213d9f6d6071c2397d6d6c0",
-      "links": "00da4437062488555a810b1cc4721528f5937dc80107e809e3bc1183766af1e1",
-      "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "586a4696b0ff53826f33127048598bedddd4e6c27a79721e0d8a3f20c129d669"
+      "text": "f4c41eae47254d5c84bc994541e7c9f2dd49ee7c62ffb5f5dae41a53e8c0539c",
+      "dom": "2e84b053ac70a15e2f38103bc8c729c31ea800dc83fc2d1b7ba515b17d5fd564",
+      "links": "f1d8bf1afc18848589812e860713712ba6867bfd0aee19f8672ebb6566ccc2af",
+      "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
+      "structuredData": "5e719a8b3488e6602b5517b7e0a701163fbe265ad38fe584444709a5ab885d63"
     },
     "services/dishwashers/index.html": {
-      "metadata": "666909fc15f4d99d85981c1f14e7fa5879b64290e99c5e47fbc74aa015bde1f0",
-      "text": "0e0e6cbc4a11e965698d2f3be7c51c3078c716d99592eecf91d91ffc3f03f513",
-      "dom": "cc170a9cd097cb8ded19ac9577b3ac4b448804a43971cd6884e2b5d98fd989a5",
-      "links": "49ee2cc0430f20eb7ad2b7d5524e098d3e6de2b55720855d63fbbcbd3c957da2",
-      "images": "7d8d3f17d103d3fb57c1f3a52bfd98f86a4eb59664ea06c2f16cc180bf1d445e",
-      "structuredData": "d244dbc2863ac1abf25a6bc40d63a5caa6be9992153376c6a7357777f7789071"
+      "metadata": "e84aeb5084c8512c08bd65fdc5a2c5e7e25a22fc916cf4f63c9160c72f791235",
+      "text": "83a9856f53100134d5627d8b456ff09574626b7cc4e0847551822cac3bb3d1c0",
+      "dom": "33af0e4411934efb3c25010a394811cc365c8065ab92932a9dbd376fc97a48fc",
+      "links": "983b9ed0de4847353325533662bfd9ca2334f3f4687908cad0d59023e353c669",
+      "images": "db63ee78743a62f0adfd16fd33a2b43c5535a559cba89780cab47952f0021a1c",
+      "structuredData": "7f29ef5adf3085ea0e20f75557ced908466b971b0ba459b9906e0fe913b6950c"
     },
     "services/dryers/index.html": {
       "metadata": "d4ec98a572a76a904a127417b52e567edbd4cf1542cc1db0f0f6142c0dfb0d23",
-      "text": "9aea557538c1f0a2915fddd3a43475c8e71ced5903e3024df97de89909588288",
-      "dom": "c1d4a53bd09d0137abecf5dca736d08e8a7b2a6df3c4753b98150460247bccab",
-      "links": "efc11272399b3c9bc9c716fc591e9c9fe319149db9359eeaf29bce653bd7a22e",
-      "images": "e68b6c1df6c634ae9fb36fc7b34e2315f2a5a9d1c5f7650916355920f78f5544",
-      "structuredData": "56be3351ba30e46239535d31670bcba81e928091c06439c783da3cf6f8d84fee"
+      "text": "f5b107e9b07940dde43d14fe86927b46e08df9e66f2e583a4dfb777e5e0edb72",
+      "dom": "af13110e8ce70e339e5e1bc4724d4aa57557ced858ce6dcf212bf2a8990b495d",
+      "links": "7f8e0bf3eb05720296de550bebb9fabe5125011f9bcc3e204707eb51f44f7147",
+      "images": "fd2a4691a7c4998e5edb8cc5ce61e6726c8ea0865477d90d8cefdfa729e0421f",
+      "structuredData": "e4700c3c48e67a443e3aaef0ef90361f4c65e5d5fdf266319b70309cf874942b"
     },
     "services/gas-boilers/index.html": {
-      "metadata": "1b245decbfc670aade5d06cc06f5e4266a706571983669c64165e454be694826",
-      "text": "601f36de9de4210257b9ee16dc55d78652dffbdecc0b70fe0218a8ae85ffae0f",
-      "dom": "95e2935696cdb39d4d38bd84d04d72dedde764cc387f6008f18877db5c16bd10",
-      "links": "9eda541c3b59be677a0e1e12661cef43f633bc6dcf0e19e532883b9b24a9402e",
-      "images": "7a0c49a886f77c1bc95a17fa2ada25e6577355d2c6c6dcb69ef24c34fe1d2a23",
-      "structuredData": "d946ee93b183b658f56e5ac59909e6e9335acf82a6399472f09bb3d68d74df25"
+      "metadata": "40df590d2862446b179929b4a1ba169d8b5899f0f78d4fd2b99c0b9693729d6a",
+      "text": "5b48f097bbec59d0c5e71c781e3893228c74070596f6471b8f376dcfe0c6aa7e",
+      "dom": "a949d30b54b26b9cbcac49bfdeb9c9c36050b2560719c2aa4c67328390bf73b9",
+      "links": "4ad180bd65414514e55072a97c948cfcf97d8fb693de58a3748f64c5b4cd4c85",
+      "images": "40a114e041f61bcaf8ba90c4b998e984552fee5daac51a0a02b3cf303dc80714",
+      "structuredData": "6334512911a2197b2d7a9800553fe480e2c90f337bf2a8c9755568042f52bc79"
     },
     "services/gas-to-electric/index.html": {
-      "metadata": "0b07cc3279f1025d440ab58354924d5dcd3034d7f4b7b00f2be60411109a730d",
-      "text": "2fc7fdc6085a013559b3b34941f5d512907c4d1d2254a7a52f9091698cf7593e",
-      "dom": "7df3b8a7299f7cefadfb57a6bb154eb96370f7e52147ec59e068a35e50eb970a",
-      "links": "61d39826064c46bd2c740707f959ef34a2e4842a500ce7f93d5398c56513840e",
-      "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
-      "structuredData": "84faddaf82c44d3838968ccb4eb6c5a3fb56d72f7d74dd9af8e58458572aef83"
+      "metadata": "2099def60d33c74a9bcc79449eb9621b015ac417ede89033def73eb0276c9145",
+      "text": "243e58c95d34e5ea4de7338fe2f0662fcb47da2cd302b2fb15302b24efec6813",
+      "dom": "4826de1dcf126bc42467368fb87925f6cbb012aa636ac7faf3e19c085c725c31",
+      "links": "805d042fc3185241f9f183d73a6f3c12a24d6777c5358892ec9acdb78807d22b",
+      "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
+      "structuredData": "0ecfbe4036909ff25b4ca1404003fc9b50e07de14e4be7963ee0e71dbebbe766"
     },
     "services/hobs/index.html": {
       "metadata": "fdd13fd898edd6cc98eb25662f5113e881f1bff177dfcf392216bb5cb27ce2e0",
-      "text": "e56b063dbd535caac52dc01dcf98869ead800e259b34d65988b1bed99b0c9c45",
-      "dom": "ef83be5a2847f1fc84ef9d6d346124f2ed0c6754d36b36c38380a447765c83a3",
-      "links": "88568160272f92be01eb8389d322287668ba38f72bc1b25277336efa0ac37f2e",
-      "images": "7d5505d22a5435f59c6563b4cc2d258c941163e6b87137e11cdc7c6b2a6ebdc6",
-      "structuredData": "80c3ddc885249e2432527632615021501e29b6c848316bb26220d8f7126d362c"
+      "text": "29a11f7f8cad20166c0c4ef8ef1d1d42b99f1e34251bf152b42cb6e4e35c5cb6",
+      "dom": "d47b020ca4071f8b5dd90b1d087c6a96abe53479d0945721ee253002087f6cea",
+      "links": "90b6c391c8517fd4072944404db299f4d3c7e163a3eba2cc67684b423e7afa2e",
+      "images": "74b3ac009cea129af31c472a36930d2e87f519653e9c933c4bc563fc94139d19",
+      "structuredData": "6cc79b5a483a952e2535de40dcba82d429002a4fd306297b4bc70d2402501f1e"
     },
     "services/index.html": {
       "metadata": "326d34e4ecf166bb6e87d72779bbbbb089ae55f01690761ea9c3cfa493ce68f6",
@@ -660,31 +660,31 @@
       "dom": "fe4986dcb780f4ee606e75e8167301e8829eca2b51392a11b5966b6134be7eaf",
       "links": "4dc6b1fb8416f6546a617656a14ada8358ab75a59d52e87ec905730615cf8265",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "eb8208f438408c6b92de4422905242f2350f4c227190cea0f719be7aa15bd466"
+      "structuredData": "399980cb5dfcf4343337c8662429b0bb914c5cbe192639095683eff314807295"
     },
     "services/ovens/index.html": {
       "metadata": "94e9bd3b779edffa801fed1ff4f9807a600576d27f7379f75aa78524f316ddc6",
-      "text": "68725d0b6cd156766a60604f3384843b3b06907ba5ea66c4a2cd53d631c34e5c",
-      "dom": "9c942a3c386e702804b309c5ba9ec2296506cca3a4f5cf3908200a24452111ee",
-      "links": "97f00ee72eb2916a8d13a0184e06e6663794b90d3dd84d75d47d37b389958828",
-      "images": "6d52d0966c0ab7361537bd5cb4402e8fa66a0f21004462f0131e031138c191e9",
-      "structuredData": "3169bacff7fa92a4c7add97a93b86740e39a5e417f2235485c6f22ebef306b50"
+      "text": "8722f139a02818243154a4fc7ff35474cf54b917d23068df9e56ab6ea043f4cd",
+      "dom": "405b78243f672bdeaf4dafe8c3357d0f320bfea68aa80666696df4d54b260ff5",
+      "links": "0a2d87ad89bf5692d6805e7db297645a5489d62e3c8669f813c802d497c0ee44",
+      "images": "3c92f5a08d9cedffa9157be822e310684fd4673392825cd006fec277b81055f3",
+      "structuredData": "3aeae09474d023384f97761a52ae2bf3520ac6db4cfc3b31ff36576d9d15bcd7"
     },
     "services/refrigerators/index.html": {
       "metadata": "2168291244c530f62c651b9db4412c3de9e3cc981c96dbef82f512a9b05e3739",
-      "text": "0089eaaadba56640231b945673617a543f378b6516f16e92e6ae3ab2fef868cc",
-      "dom": "d7309af140bc72da02aed3c2919f698fa93f77b2a81aac3b23bc89a7dae70c9e",
-      "links": "9cd6b0a4a4379ffecadd506f2e5ef58315ae60455a0aae6558371ff8be1c8734",
-      "images": "9a399027c92c24b003449f6fc4abfd680d8c41fd9710a53e3999bb8031a474f8",
-      "structuredData": "da0d9d9fbb7e9e440d3930809b5b7486d20558ed929b903b6be584f02e92606d"
+      "text": "50e9ab083f8a11ebc1d64a74ce37fae58e6481c61926e2f245ad8a05782401af",
+      "dom": "e0d90a7138966c1dc5ba338054ffdf2c473b786b117eb95acde1701b9ba7ccf6",
+      "links": "71e51f5c8d8da9ac3b737eee09aacbeac5ecff215f03d1defd25b6a7100dd08f",
+      "images": "d7df73a63d1417d49dd225940ac99889fe5ac9f9c8908438f8beff55ff45f231",
+      "structuredData": "ef5b7ff4aa2b335a1a9a7471a9b6d0c7637197c1edac3d9e62dd9756a1038e8f"
     },
     "services/washing-machines/index.html": {
       "metadata": "076f1572a77a5c98f5a142c979ed803d566bf54d9fcfaafe3cc78500d149672c",
-      "text": "4f97e1cc923e262dc5ad21255a32865ddfd8fdfbb036592677351660c09b11d0",
-      "dom": "8573a05113edcf1ef7ca9b114dad45bc6a1f657bfd2cbeab0200309862050390",
-      "links": "d54d97a8ef72e99b923bda7d4cdca50306ae2b74f82b47ed280a681d1d0d8792",
-      "images": "a34fe76c156a7f0a8730d3dc1e1ae33186a1375d305b7b8f12a7e0f340d7828e",
-      "structuredData": "a1388aaa679bb60b964df5d001506afd012b201282b2cd48e1727f6cb130c47e"
+      "text": "7a9311d579443241dba7f174a1d55805dfe98e60f19aa2b11a17cc357f336b95",
+      "dom": "76458cad179a1a3644ad052d1bbbf09b49ec4ddb37ae833a7763f80ea3a8a9bd",
+      "links": "9995f523f3e76b05859914e5a75fe929857393543e142475a7713207ca8ad98b",
+      "images": "ba6c5074fa88e8d632080b76622daa0c6ebeffefd0cafe228e0f9ebb2372803f",
+      "structuredData": "14837168c08014019664d68080704449b8fcd5f8a28c2279f5e71c27f028902b"
     }
   }
 }
