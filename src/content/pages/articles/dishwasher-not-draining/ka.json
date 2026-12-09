@@ -134,10 +134,11 @@
       },
       {
         "label": "სანიაღვრე ტუმბოს შეცვლა",
-        "value": "100 GEL-დან",
+        "value": "150–200 GEL",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 100
+          "minPrice": 150,
+          "maxPrice": 200
         }
       }
     ],

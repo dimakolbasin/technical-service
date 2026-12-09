@@ -170,11 +170,6 @@
         "type": "phone"
       },
       {
-        "label": "მისამართი",
-        "value": "შერიფ ხიმშიაშვილის ქ. 57, ბათუმი 6000",
-        "type": "address"
-      },
-      {
         "label": "მესენჯერები",
         "value": "WhatsApp / Viber / Telegram",
         "type": "messengers"

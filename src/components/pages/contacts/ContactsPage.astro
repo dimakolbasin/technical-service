@@ -24,19 +24,8 @@ interface Props {
   site: SiteConfig;
 }
 
-const LIST_SEPARATOR = ", ";
-
 const { language, page, site } = Astro.props;
 const contactCards: ContactCard[] = page.cards;
-const addressLine = [
-  site.address.street,
-  site.address.locality,
-  site.address.region,
-  site.address.postalCode,
-  site.address.country,
-]
-  .filter(Boolean)
-  .join(LIST_SEPARATOR);
 const serviceArea = page.businessInfo.area;
 const workHours = page.businessInfo.hours;
 const envTrustFacts = [
@@ -119,16 +108,6 @@ const trustSignals: TrustSignal[] = [
             )
           }
           {
-            addressLine && (
-              <li class="list__item">
-                <>
-                  <strong>{page.businessInfo.addressLabel}:</strong>
-                  <span>{addressLine}</span>
-                </>
-              </li>
-            )
-          }
-          {
             serviceArea && (
               <li class="list__item">
                 <>
@@ -148,7 +127,7 @@ const trustSignals: TrustSignal[] = [
 
       <ContactsMap
         map={page.map}
-        embedUrl={site.googleMapsEmbed}
+        embedUrl=""
         googleMapsUrl={site.googleMaps}
         businessProfileUrl={site.googleBusinessProfile}
       />

@@ -5,6 +5,12 @@
   "description": "What to check when a gas boiler is not igniting or won't start: pressure, ignition, burner, sensors, draft, board and safety before calling a technician.",
   "sections": [
     {
+      "title": "If you smell gas",
+      "items": [
+        "If you smell gas, leave the premises. Do not turn electrical appliances on or off. From a safe location, call SOCAR Georgia Gas emergency service on 114 or 16 114. If lives are at risk, call 112."
+      ]
+    },
+    {
       "title": "Common causes",
       "items": [
         "Clogging, wear or dirt in working parts.",
@@ -16,7 +22,6 @@
     {
       "title": "What you can check safely",
       "items": [
-        "Stop using the appliance if there is leakage, burning smell, gas smell or a repeated error.",
         "Safe checks are limited to visible filters, hoses, settings and power.",
         "Internal testing should be done by a technician."
       ]
@@ -31,11 +36,7 @@
     },
     {
       "title": "When to stop using the appliance",
-      "items": [
-        "If you smell gas, shut it off and call emergency gas service.",
-        "Write down the error code.",
-        "Do not restart many times in a row."
-      ]
+      "items": ["Write down the error code.", "Do not restart many times in a row."]
     },
     {
       "title": "What to prepare before contacting us",
@@ -47,8 +48,7 @@
       "title": "Common user mistakes",
       "items": [
         "The first mistake is to restart the boiler repeatedly on the same error. The appliance keeps working under load while the cause remains.",
-        "The second mistake is to open gas components yourself. It can make the component harder to inspect and complicate diagnostics.",
-        "The third mistake is to ignore pressure drops or gas smell. Before any check, power, water/gas and workspace safety matter."
+        "The second mistake is to open gas components yourself. It can make the component harder to inspect and complicate diagnostics."
       ]
     },
     {
@@ -60,23 +60,15 @@
       ]
     },
     {
-      "title": "When to call a technician urgently",
-      "items": [
-        "Call a technician sooner if there is gas smell, popping sounds or draft error. In this situation it is better to stop the appliance and not wait for another cycle.",
-        "Urgent service is especially important in upper-floor apartments and kitchens with tight built-in furniture.",
-        "Batumi humidity also matters: after a leak or condensate, contacts oxidize faster."
-      ]
-    },
-    {
       "title": "DIY repair risks",
       "items": [
         "The main DIY risk is that there is risk of gas leak, carbon monoxide and board damage. After that, repair can cost more than the first diagnostic visit.",
-        "Built-in appliances add risk: cabinet fronts, hoses, cables or nearby kitchen modules can be damaged.",
-        "The safe minimum before a visit is to disconnect power, close water or gas if needed, and clear access to the appliance."
+        "Built-in appliances add risk: cabinet fronts, hoses, cables or nearby kitchen modules can be damaged."
       ]
     },
     {
       "title": "What to prepare before the technician arrives",
+      "lead": "Only clear access to the boiler or photograph the display if there is no gas smell and no suspected leak. In an emergency, follow the safety instructions above.",
       "items": [
         "Clear access to the boiler area: remove mats, baskets, dishes or food near the appliance so the technician can inspect the gas boiler without unnecessary furniture work.",
         "Write down the model and approximate age. If there is an error on the display, take a photo before switching the appliance off; it helps connect the symptom to a specific component.",
@@ -108,7 +100,6 @@
     "lead": "How to separate a safe check from a technician-level fault.",
     "items": [
       "The check starts with safety, pressure and error code, then ignition, sensors, pump and heat exchanger.",
-      "If you smell gas, shut it off and call emergency gas service.",
       "Write down the error code.",
       "Do not restart many times in a row."
     ]
@@ -150,7 +141,7 @@
   },
   "cta": {
     "title": "Contact a technician",
-    "text": "What to check when a gas boiler does not start: pressure, ignition, sensors, draft, burner, board and safety before calling a technician.",
+    "text": "Tech Fix provides scheduled diagnostics after the emergency has been resolved. What to check when a gas boiler does not start: pressure, ignition, sensors, draft, burner, board and safety before calling a technician.",
     "button": "Call"
   },
   "related": {
@@ -176,5 +167,5 @@
     "linkLabel": "Open"
   },
   "datePublished": "2026-05-12",
-  "dateModified": "2026-10-26"
+  "dateModified": "2026-12-09"
 }

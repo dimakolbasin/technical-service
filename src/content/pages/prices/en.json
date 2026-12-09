@@ -303,7 +303,7 @@
             },
             {
               "label": "Drain pump replacement",
-              "value": "from 150–200 ₾",
+              "value": "150–200 ₾",
               "schemaPrice": {
                 "currency": "GEL",
                 "minPrice": 150,

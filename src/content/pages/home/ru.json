@@ -170,11 +170,6 @@
         "type": "phone"
       },
       {
-        "label": "Адрес",
-        "value": "Шериф Химшиашвили 57, Батуми, 6000",
-        "type": "address"
-      },
-      {
         "label": "Мессенджеры",
         "type": "messengers"
       },

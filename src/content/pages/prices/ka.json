@@ -303,7 +303,7 @@
             },
             {
               "label": "სადრენაჟე ტუმბოს შეცვლა",
-              "value": "150–200 ₾-დან",
+              "value": "150–200 ₾",
               "schemaPrice": {
                 "currency": "GEL",
                 "minPrice": 150,

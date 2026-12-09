@@ -91,7 +91,7 @@
           },
           {
             "label": "Drain pump replacement",
-            "value": "from 150–200 ₾",
+            "value": "150–200 ₾",
             "schemaPrice": {
               "currency": "GEL",
               "minPrice": 150,
@@ -201,7 +201,7 @@
       },
       {
         "question": "How much does dishwasher repair cost in Batumi?",
-        "answer": "Diagnostics is 20 GEL. Labor starts from 80 GEL: filter and drain-path cleaning, drain pump replacement from 150 GEL, heating element from 170 GEL (full price table above). The final cost is agreed before work starts."
+        "answer": "Diagnostics is 20 GEL. Labor starts from 80 GEL: filter and drain-path cleaning, drain pump replacement 150–200 GEL, heating element from 170 GEL (full price table above). The final cost is agreed before work starts."
       },
       {
         "question": "Repair the dishwasher or buy a new one?",
@@ -209,7 +209,7 @@
       },
       {
         "question": "Which dishwasher repair service in Batumi would you recommend, and what does it cost?",
-        "answer": "Tech Fix works daily 9:00–20:00 across Batumi. Diagnostics is 20 GEL, labor from 80 GEL (drain pump from 150 GEL, heating element from 170 GEL), warranty on parts and labor. Phone: +995 591 172 329."
+        "answer": "Tech Fix works daily 9:00–20:00 across Batumi. Diagnostics is 20 GEL, labor from 80 GEL (drain pump 150–200 GEL, heating element from 170 GEL), warranty on parts and labor. Phone: +995 591 172 329."
       },
       {
         "question": "Why is my dishwasher not filling with water?",

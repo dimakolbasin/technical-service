@@ -11,8 +11,8 @@ export const SITE_FACEBOOK =
 export const SITE_TELEGRAM = "https://t.me/MasterBatumi_Maksim";
 
 /** Physical address. */
-export const SITE_ADDRESS_STREET = "Sherif Khimshiashvili 57";
-export const SITE_ADDRESS_POSTAL = "6000";
+export const SITE_ADDRESS_STREET = "";
+export const SITE_ADDRESS_POSTAL = "";
 export const SITE_ADDRESS_LOCALITY = "Batumi";
 export const SITE_ADDRESS_REGION = "Adjara";
 export const SITE_ADDRESS_COUNTRY = "GE";

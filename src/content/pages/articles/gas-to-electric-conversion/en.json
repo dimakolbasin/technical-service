@@ -5,12 +5,24 @@
   "description": "Can you replace a gas hob with electric in Batumi? Wiring check, gas branch isolation, induction hob installation. Full conversion in one visit.",
   "sections": [
     {
+      "title": "If you smell gas",
+      "items": [
+        "If you smell gas, leave the premises. Do not turn electrical appliances on or off. From a safe location, call SOCAR Georgia Gas emergency service on 114 or 16 114. If lives are at risk, call 112."
+      ]
+    },
+    {
       "title": "Why people switch from gas to electric",
       "items": [
         "Safety: no open flame and no gas leak risk on the kitchen counter.",
         "Induction is faster and more efficient — it heats only the cookware.",
         "New kitchens and modules are designed for built-in electric appliances.",
         "Easier cleaning: no grime, grates or burner knobs."
+      ]
+    },
+    {
+      "title": "Gas equipment requirements",
+      "items": [
+        "Check the requirements for gas equipment in the specific premises with the gas supplier."
       ]
     },
     {
@@ -28,16 +40,6 @@
         "Gas panel removal and tap sealing.",
         "Electric or induction hob installation.",
         "Connection, test run and a short briefing."
-      ]
-    },
-    {
-      "title": "The law: why gas stoves are banned in studio apartments",
-      "items": [
-        "In Georgian studio apartments, gas stoves are banned by law: the single room is both kitchen and living area, and using rooms with gas equipment for rest or sleep is strictly prohibited.",
-        "The legal basis: Government Decree No. 101 (22.01.2014) on basic gas system safety requirements, Minister of Economic Development Order No. 1-1/525 (14.04.2010) and GNERC Decree No. 12 (09.07.2009).",
-        "These prohibitions are listed outright by gas company SJGC in its safety requirements (detailed write-up: jnews.ge/153186), and the Kobuleti 2025 planning documents (section 4.1.7) calculate gas consumption for studio apartments without any gas stoves at all.",
-        "For a studio owner this means: a gas stove is not an inconvenience but a safety-rule violation — a matter of time before the gas utility demands it be disconnected.",
-        "The fix — switching to an electric or induction hob: one visit, removal and tap sealing, installation and connection. The official branch shutoff goes through the gas utility; we handle everything else."
       ]
     },
     {
@@ -87,16 +89,12 @@
       {
         "question": "How long does it take?",
         "answer": "Usually 1–2 hours. A new dedicated line is quoted separately."
-      },
-      {
-        "question": "Are gas stoves banned in apartments in Georgia?",
-        "answer": "Not in regular apartments. But in studio apartments (one room serving as both kitchen and living area) gas stoves are banned: rooms with gas equipment must not be used for sleep or rest (Decree No. 101 of 22.01.2014, Order No. 1-1/525, GNERC Decree No. 12). That is why new studio buildings come with electric or induction hobs."
       }
     ]
   },
   "cta": {
     "title": "Want to replace your gas hob with electric?",
-    "text": "Full conversion in Batumi: removal, gas isolation, induction or electric hob installation.",
+    "text": "Tech Fix provides scheduled diagnostics after the emergency has been resolved. Full conversion in Batumi: removal, gas isolation, induction or electric hob installation.",
     "button": "Call"
   },
   "related": {
@@ -125,5 +123,5 @@
     "linkLabel": "Open"
   },
   "datePublished": "2026-11-06",
-  "dateModified": "2026-11-06"
+  "dateModified": "2026-12-09"
 }

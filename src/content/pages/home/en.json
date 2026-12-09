@@ -170,11 +170,6 @@
         "type": "phone"
       },
       {
-        "label": "Address",
-        "value": "57 Sherif Khimshiashvili St., Batumi 6000",
-        "type": "address"
-      },
-      {
         "label": "Messengers",
         "value": "WhatsApp / Viber / Telegram",
         "type": "messengers"

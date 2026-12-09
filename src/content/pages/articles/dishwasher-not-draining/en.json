@@ -133,10 +133,11 @@
       },
       {
         "label": "Drain pump replacement",
-        "value": "from 100 GEL",
+        "value": "150–200 GEL",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 100
+          "minPrice": 150,
+          "maxPrice": 200
         }
       }
     ],

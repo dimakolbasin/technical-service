@@ -4,6 +4,12 @@
   "heading": "Cooktop not turning on in Batumi",
   "sections": [
     {
+      "title": "If you smell gas",
+      "items": [
+        "If you smell gas, leave the premises. Do not turn electrical appliances on or off. From a safe location, call SOCAR Georgia Gas emergency service on 114 or 16 114. If lives are at risk, call 112."
+      ]
+    },
+    {
       "title": "Common causes",
       "items": [
         "No power or breaker is off.",
@@ -19,7 +25,8 @@
         "Disable control lock (lock icon).",
         "Wipe the touch panel from moisture and dirt.",
         "Make sure the cooktop is not overheated."
-      ]
+      ],
+      "lead": "These checks and a technician visit apply when there is no smell of gas or suspected gas leak."
     },
     {
       "title": "When to call a technician",
@@ -32,7 +39,7 @@
     {
       "title": "When to stop using the appliance",
       "items": [
-        "If you smell gas, shut it off and ventilate.",
+        "If you smell gas, leave the premises and call SOCAR Georgia Gas emergency service on 114 or 16 114. If lives are at risk, call 112.",
         "Do not use a cracked glass hob.",
         "Tell us whether at least one burner works."
       ]
@@ -47,7 +54,7 @@
       "title": "Common user mistakes",
       "items": [
         "The first mistake is to dry the touch panel with a hot dryer too close. The appliance keeps working under load while the cause remains.",
-        "The second mistake is to keep clicking a gas burner when gas smell is present. It can make the component harder to inspect and complicate diagnostics.",
+        "If you smell gas, do not turn electrical appliances on or off. Leave the premises and call the emergency service from a safe location.",
         "The third mistake is to lift glass without support and experience. Before any check, power, water/gas and workspace safety matter."
       ]
     },
@@ -62,7 +69,7 @@
     {
       "title": "When to call a technician urgently",
       "items": [
-        "Call a technician sooner if there is gas smell, sparking or breaker trips. In this situation it is better to stop the appliance and not wait for another cycle.",
+        "For sparks or a tripping breaker, contact a technician. If you smell gas, follow the emergency instructions above.",
         "Urgent service is especially important in upper-floor apartments and kitchens with tight built-in furniture.",
         "Batumi humidity also matters: after a leak or condensate, contacts oxidize faster."
       ]
@@ -72,7 +79,7 @@
       "items": [
         "The main DIY risk is that there is risk of gas leak and control module damage. After that, repair can cost more than the first diagnostic visit.",
         "Built-in appliances add risk: cabinet fronts, hoses, cables or nearby kitchen modules can be damaged.",
-        "The safe minimum before a visit is to disconnect power, close water or gas if needed, and clear access to the appliance."
+        "If you smell gas, do not prepare for the repair visit: leave the premises and contact the emergency service."
       ]
     },
     {
@@ -82,7 +89,8 @@
         "Write down the model and approximate age. If there is an error on the display, take a photo before switching the appliance off; it helps connect the symptom to a specific component.",
         "Explain when the issue appeared: after moving, voltage drop, cleaning, leakage, long idle period or a normal cycle. These details often shorten diagnostics.",
         "For built-in appliances, check whether doors, kickboards or side panels can be opened. In Batumi seaside apartments, tight kitchen layouts often affect repair time."
-      ]
+      ],
+      "lead": "These checks and a technician visit apply when there is no smell of gas or suspected gas leak."
     },
     {
       "title": "How on-site diagnostics usually works",
@@ -91,7 +99,8 @@
         "For startup, the technician checks the power, ignition, touch panel and burners. The sequence goes from simple to complex to avoid replacing working parts.",
         "When the cause is found, the technician shows the failed part or test result, explains repair options and agrees the price before the main work starts.",
         "At the end, a short test is needed: program start, heating, draining, cooling or ignition. Without this test it is hard to confirm that the issue is fixed."
-      ]
+      ],
+      "lead": "These checks and a technician visit apply when there is no smell of gas or suspected gas leak."
     },
     {
       "title": "What affects the final cost",
@@ -148,7 +157,7 @@
   },
   "cta": {
     "title": "Need cooktop repair?",
-    "text": "Describe the issue — we will suggest the best option and timing.",
+    "text": "Tech Fix provides scheduled diagnostics after the emergency has been resolved. Describe the issue and we will discuss the next step.",
     "button": "Call now"
   },
   "related": {
@@ -176,14 +185,14 @@
   "description": "Common reasons, quick checks, and when to call a technician in Batumi. On-site service in Batumi. Diagnostics at your location.",
   "diagnosisSteps": {
     "title": "Diagnostic workflow",
-    "lead": "How to separate a safe check from a technician-level fault.",
+    "lead": "These checks and a technician visit apply when there is no smell of gas or suspected gas leak.",
     "items": [
       "Electric hobs require power and sensor checks; gas hobs require ignition, nozzle and safety checks.",
-      "If you smell gas, shut it off and ventilate.",
+      "If you smell gas, leave the premises and call SOCAR Georgia Gas emergency service on 114 or 16 114. If lives are at risk, call 112.",
       "Do not use a cracked glass hob.",
       "Tell us whether at least one burner works."
     ]
   },
   "datePublished": "2026-05-12",
-  "dateModified": "2026-05-13"
+  "dateModified": "2026-12-09"
 }
