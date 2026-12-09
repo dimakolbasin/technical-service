@@ -272,11 +272,11 @@
     },
     "en/prices/index.html": {
       "metadata": "fa869e53eb32750f06e4711bd4dd1dd4925d9b327513cce21c3a99340789d6d3",
-      "text": "47931765963fd3e7aec78769695d24278746cea2622878faddd852e5d24ed486",
+      "text": "1f8333a59305a065f97bd6dedec631b5b8cf5c7c0ea16504725a42c1fb10591b",
       "dom": "667678a0df08f8469171d22fbe311018e5b7c6ae733eefedd0a5ca2ca9f0ac1e",
       "links": "e9e531b3e9867982eb03c7fc0e58935b880365ebd1fa9900d79775a5ccb0c6e5",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "6212d710efd9de0c673b1edae8b193a92dc350cce917a308cf78a4640b51f98e"
+      "structuredData": "6866389257fc93722ac2160397e8277503c0f2bef5eccbc383ec55db4dd92f33"
     },
     "en/privacy/index.html": {
       "metadata": "eea99cfc9b83c7912404d8220c00c3b6cf5a210dcc0cdc6d95c0d6050b1ce646",
@@ -288,11 +288,11 @@
     },
     "en/services/ac-cleaning/index.html": {
       "metadata": "348a9d875b58b2175eec13f22eaebc1bc39e3a6445d8a31bce6cef288d8981c4",
-      "text": "c68a5a3db38aebbd9052cb073d218a4bf94338e7a2e1c85a9feb4b6841944ecb",
+      "text": "d4b0a8bea5fcf0f8022f13366b3a1be0cfa87072fb497ef895e662bf2b091bd7",
       "dom": "ed171652afe8cde609082466c406c554db81b59faf78f2b052f6142048055ddb",
       "links": "3e9f8ef3a0709c728bf4a0dd1e88d26c1f4e3923e1f6dccf43c9159f76fc9529",
       "images": "df3f1772974dd3a16391b1ed2243ed017b1177e36ce2ff65f7a467147b9a9c03",
-      "structuredData": "8b0f3212385621ebc1da00779473fe591c9720afba06f1ac630bb0bfb4c26020"
+      "structuredData": "5c40bfb1a465dc6a2d241ccd7ad829ff7fbe15642aa6e8dc97377bb82d541417"
     },
     "en/services/ac-repair/index.html": {
       "metadata": "1e78aae567ad84bc3eb48fbf023aa52c82b622148e986f1b1b0b62a322e09ea0",
@@ -480,11 +480,11 @@
     },
     "ka/prices/index.html": {
       "metadata": "dd19f8df25577dfd1242adc99eb7fbf6bb81a5af4494f92985878f20d13c892a",
-      "text": "37bda3f70b9f94957fb055d1de95aecfa2483e0c11a34399dd45d89155374502",
+      "text": "92e4d195e27eea33987d6328ee9c46f1fcaaaba18a6c31f2f694b4e92225cbc2",
       "dom": "bf3eb1c31725b426aa52b8c9b8d66dee2a7f83a1af9b5a8e5a085f68f6c6f67c",
       "links": "1c9d9da84f56dddeca343ab383cf3a0a206b0dca229503928fd753648e624721",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "e22e973529c9537bfbc96d2780a88558a68183cbb9210bf4715c154e2b14323d"
+      "structuredData": "39c24bc89e01040795aeb2f2cb3705b87e76e9a89cfd3aa3aed201897cf59590"
     },
     "ka/privacy/index.html": {
       "metadata": "f3728eadb81957976bf34896158319378417227b7b3689d75a87440479bd80a8",
@@ -496,11 +496,11 @@
     },
     "ka/services/ac-cleaning/index.html": {
       "metadata": "b77f78cbeb266a014c1c2dda0ceff098b2bbfee2993b68064da15dc8af6f0166",
-      "text": "4f4000d69295f33b72fd6806dc0188904cbde479246bc19f78c1c4a234495dd2",
+      "text": "0dae612454946846f4382b01543c21d4a5f5f9afb55e2bb784804e9d9eb65a49",
       "dom": "9c9a7e5522e759eb4ca1aa09c8536a80f0cbfcb37bb55c2fce6cd8e155c1abef",
       "links": "d723ed966a6493c9cb33c704d798a7a82691ac7f82f9b1513f62f9e5943f3cc5",
       "images": "3c478133e010c36cf357cf5cfd03275b9aaf615252d0864ac1586081dce3b790",
-      "structuredData": "2a9be3b4661699cb33bdb162b9239c964175fbe05fe9740648cc7b2c3784ff74"
+      "structuredData": "cda2f0c2211b4c45be153a635dbea3022c05beba458ae3e8843f9816c18d38e6"
     },
     "ka/services/ac-repair/index.html": {
       "metadata": "9f089bf64ebdd0b4b109fc963961b435aff395bb0dc0c10fb02ec7fca02093e2",
@@ -584,11 +584,11 @@
     },
     "prices/index.html": {
       "metadata": "c70897e833ef2bc95bd8588c1549e5ec86a18525d619a38c18b884b9e70c7ffc",
-      "text": "00dc880c11bd844a015d15ca3810212be077d51449b5915c07b51110bdf01091",
+      "text": "5dd305ea96087d4bb5657f3c56410c8735431d07f899b32c50d9d76b564d6522",
       "dom": "c506effc5c559f8788ff9c49a35c7026b7b4e5c5b1900bc67a73192441cd2c61",
       "links": "5f08a3c4cd1e21a697f74490583963df55804f5c7a2dc98222ad1d204564c82c",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
-      "structuredData": "8368a7957c44571712d0947396ed19ffa3c2d19cd6bc23e4d33d8e3c64023931"
+      "structuredData": "6f8a17ec1384e855076320e2de227dce929425073896c8f4361f863118fa88cd"
     },
     "privacy/index.html": {
       "metadata": "ff41c4b400ba9432eec4411cd80b6d41905d351a20cb93bb398080722eec9b8e",
@@ -600,11 +600,11 @@
     },
     "services/ac-cleaning/index.html": {
       "metadata": "bcfb2b0bc2077ce13f9178637a960f871ffd8141c7f427ed4af75aa4c724d027",
-      "text": "b89aef41b8a03b1131e8d583929c1680266bc74bbae4e3ccaf845d9a2b57a189",
+      "text": "aa6ee3daf23dbcfce2106d52f90e77c8793d954da4a1b32b8e4783ae5c8bec99",
       "dom": "d242257065e1d3031bbc8a822690f338ff7b9c88ed273155bcbfe53a9fc9df04",
       "links": "b8ce0bb268aadb9597ae712b44a6b24a40c385333f5b6fb2738754089ef817a4",
       "images": "52a68078b292d2caf2782c91e82127a318cbfdd8dfc429ea755556059faecef6",
-      "structuredData": "0f2e677746e78f0f1ac61642f14e994c113f26083e433025470dffb946a4f1be"
+      "structuredData": "8ffd7cd4cd6b3e23a496d17ee2ac3b41f611f755287d423f403686a4f8854a9b"
     },
     "services/ac-repair/index.html": {
       "metadata": "befc7dc5fe03318814081e9e86d3066773fdcd68aabb5226c837a7a6e8f4a062",

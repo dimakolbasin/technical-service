@@ -108,10 +108,10 @@
       },
       {
         "label": "მარტივი ნაწილობრივი წმენდა",
-        "value": "60 ₾",
+        "value": "70 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 60
+          "minPrice": 70
         }
       }
     ],
