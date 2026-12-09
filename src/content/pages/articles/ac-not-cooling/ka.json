@@ -107,19 +107,19 @@
     "title": "ფასების ორიენტირები",
     "items": [
       {
-        "label": "ბაზისური წმენდა",
-        "value": "70 GEL-დან",
+        "label": "კონდიციონერის მომსახურება",
+        "value": "70 ₾-დან",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 70
         }
       },
       {
-        "label": "კომპლექსური წმენდა",
-        "value": "100 GEL-დან",
+        "label": "სრული კომპლექსური წმენდა (შიდა ბლოკი + დრენაჟი + ფილტრები)",
+        "value": "130 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 100
+          "minPrice": 130
         }
       },
       {

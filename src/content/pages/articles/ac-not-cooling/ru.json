@@ -106,19 +106,19 @@
     "title": "Ориентиры по цене",
     "items": [
       {
-        "label": "Базовая чистка",
-        "value": "от 70 GEL",
+        "label": "Обслуживание кондиционера",
+        "value": "от 70 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 70
         }
       },
       {
-        "label": "Комплексная чистка",
-        "value": "от 100 GEL",
+        "label": "Комплексная полная чистка (внутренний блок + дренаж + фильтры)",
+        "value": "130 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 100
+          "minPrice": 130
         }
       },
       {

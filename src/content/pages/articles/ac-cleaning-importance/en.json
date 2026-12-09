@@ -106,24 +106,24 @@
     "title": "Price guide",
     "items": [
       {
-        "label": "Basic cleaning",
-        "value": "from 70 GEL",
+        "label": "Air conditioner service",
+        "value": "from 70 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 70
         }
       },
       {
-        "label": "Full cleaning",
-        "value": "from 100 GEL",
+        "label": "Full cleaning package (indoor unit + drain + filters)",
+        "value": "130 ₾",
         "schemaPrice": {
           "currency": "GEL",
-          "minPrice": 100
+          "minPrice": 130
         }
       },
       {
-        "label": "Antibacterial treatment",
-        "value": "from 120 GEL",
+        "label": "Antibacterial treatment (disinfection)",
+        "value": "120 ₾",
         "schemaPrice": {
           "currency": "GEL",
           "minPrice": 120
