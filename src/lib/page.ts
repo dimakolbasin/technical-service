@@ -29,7 +29,7 @@ const DAYS_OF_WEEK = [
 
 const BUSINESS_OPENING_HOURS = {
   opens: "09:00",
-  closes: "20:00",
+  closes: "22:00",
 } as const;
 
 export function pageType(pageKey: RouteKey | false): PageType {
