@@ -96,9 +96,9 @@
     },
     "articles/ac-not-cooling/index.html": {
       "metadata": "c5391f7a1b8f2fa5801d1d2c035614fa030353933fcbde93741e64d9bef62704",
-      "text": "5aba7fd84e610c8ea828cc783552b3d14cd7472fa2f7fe89a09a076ac83d15a1",
-      "dom": "521ca0bd7dad299b2c5df2cae59cc6ecc02ad11dcb35995aefab88e2b517c3b3",
-      "links": "b179d9a977716c1e0b3b0af00b52be080c0ca661b633a1014e21354cf9fd16b7",
+      "text": "aba327244fffaed514169542d1e7d2e3060fde219b72b7927accb7a4c5d040a7",
+      "dom": "e21b44cafb0515b7cccf830f2336ac5cdf55ea675cee1f145d015a959d425ff0",
+      "links": "9f6ebb6c8b738cb1cf5b78cde5893704edd21ea93519ba68ede279e1fac016bf",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "755e8f249ad97beab2885089b4f214714e86d621c7c54785d8e4285ae76f7262"
     },
@@ -392,9 +392,9 @@
     },
     "ka/articles/ac-not-cooling/index.html": {
       "metadata": "8f39d775e03a323f77854712e271870026008822d1663fa0921e60dca79eecea",
-      "text": "b43b9ab4acadb767b4ab6c3450e839ec5b1bf615bb0ea0c5ee75de816e70cd51",
-      "dom": "f9d37fd3ad53b70a57ca902332af935a21702ef08960632ab926a56a13e700c1",
-      "links": "4ea9fff1154186091507d1109cf72cbe34bb0a34e9d58c99debfcd22e9c4bdbe",
+      "text": "71ef6f10759532f1d4a1bbedd86e773f86d0c185f58c2d7108975dfa27dbd780",
+      "dom": "e76e849b51e58001b40063c19ff5abe6ce3a9f97ec5f8d31960c3e0e4ed61b3d",
+      "links": "98d150e7c0677ef907ed95c0ccbab3b9e7682f823571c2f3fc2929908ca50e55",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "a4803ccad535f251d235f218e3755c6aa4ba81ff106b5b54362deb9c1a2a3ce9"
     },
@@ -504,9 +504,9 @@
     },
     "ka/services/ac-repair/index.html": {
       "metadata": "9f089bf64ebdd0b4b109fc963961b435aff395bb0dc0c10fb02ec7fca02093e2",
-      "text": "5d896a29dbe3463b6f86421e57ac3f8936b89ba2593ce0f3d99f621b12039d9d",
-      "dom": "317082dc379d6ee8b449fdfb050e9748db5060a7fa480bd9a3f7ee7f16f156eb",
-      "links": "88f2f9cff4573837f2788f759eedfb102b1d7dd024e707904823ee6f5b5b1b6b",
+      "text": "7ab9f146c3ce079e0ebeb97c6d6cc5b6fba4202851c1e8a5abea8f60b53762f7",
+      "dom": "a619f3cb5e5558d8c73b46e5946f4da316d531bed202d043a0d007c876ec4800",
+      "links": "f1a93a610580dd50e6e64d0552c769329af5fb7a90496551aaf9be764ca36703",
       "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
       "structuredData": "dd2cc8127e26242cbd0d52a25469f0ff9ee7cf03d7cf3ffa20bb658919ad4ff9"
     },
@@ -608,9 +608,9 @@
     },
     "services/ac-repair/index.html": {
       "metadata": "befc7dc5fe03318814081e9e86d3066773fdcd68aabb5226c837a7a6e8f4a062",
-      "text": "578f63b17d9125dd26527639221eedeedf7f880fceb2ba160f1e069f91b1fc21",
-      "dom": "3b2b34cf4d6d57b654235bd5dcc18d31f4a62ed9b4b4666f7d11eb276cc2b5c0",
-      "links": "f1d8bf1afc18848589812e860713712ba6867bfd0aee19f8672ebb6566ccc2af",
+      "text": "84fe24b7633607ed6ec97dd8d43f245d38fb9f8101433b2309033d3f699596a3",
+      "dom": "7352bd33302b1c0615d8663b8ce7f809f2379eeb726cd01f481fd2baa0153d28",
+      "links": "4beae1133b5bf5a3e156c3901a599558a199b13dde8adc1a051a67dedbf1ce7a",
       "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
       "structuredData": "8234f18242272b4f39b24fb166c53b6b3deefed3060f1a9cb76c1de200afbc49"
     },
