@@ -65,9 +65,31 @@
       "If an on-site repair is not possible, we explain the next step."
     ]
   },
+  "price": {
+    "title": "Diagnostics and service prices",
+    "items": [
+      {
+        "label": "On-site diagnostics",
+        "value": "20 GEL if you decline the repair"
+      },
+      {
+        "label": "Drainage system flushing",
+        "value": "90 ₾",
+        "schemaPrice": {
+          "currency": "GEL",
+          "minPrice": 90
+        }
+      }
+    ],
+    "note": "Diagnostics are free if you go ahead with the repair. Drain flushing is appropriate when the diagnosis confirms a drainage problem. We agree the price of other work and parts with you before the repair."
+  },
   "faq": {
     "title": "Air conditioner repair questions",
     "items": [
+      {
+        "question": "What should I do if water is dripping from the indoor AC unit?",
+        "answer": "Turn the AC off and leave the unit assembled. A technician will check whether condensation drains freely and whether the unit is iced up. If the drain is blocked, flushing may resolve the leak."
+      },
       {
         "question": "Why does the air conditioner run but not cool?",
         "answer": "Possible causes include dirt, an incorrect mode, icing, a fan or sensor fault, an outdoor-unit problem or a refrigerant leak. Diagnostics identifies the actual cause."

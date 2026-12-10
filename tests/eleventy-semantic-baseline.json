@@ -296,11 +296,11 @@
     },
     "en/services/ac-repair/index.html": {
       "metadata": "1e78aae567ad84bc3eb48fbf023aa52c82b622148e986f1b1b0b62a322e09ea0",
-      "text": "49ed299a9ec6b879f829e91623e2cfc464aaeb9987a2eb60d895af2370db4e5b",
-      "dom": "d037b620708b4db3a73868fd857ed1109faf1bae432d987316071b2cc9d5e928",
+      "text": "3173e13202634153dc519938db5112b998b5b6b8fa50aed13c7161654f50fc5b",
+      "dom": "54b5bf742ea1cf3b9651091b36ff72026feab98e0cc04870a96646f15c877ce8",
       "links": "3bea0a2e0b2f52dde8859d48257f2527ec74973ba95e74495b1cc3b3862276b8",
       "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
-      "structuredData": "e3106ac58f07c996a6402f030c181c17ea5a224d9bcfc6833c485adb3b43acea"
+      "structuredData": "61a571c732b4272e08f92563d58ead12930e6e829f9f8d1a3884c0c1c70bfb0a"
     },
     "en/services/dishwashers/index.html": {
       "metadata": "abf54e26306c0f131115326a24a8e04a4ecb11117f8a6ac0d66702b5f9c353e5",
@@ -504,11 +504,11 @@
     },
     "ka/services/ac-repair/index.html": {
       "metadata": "9f089bf64ebdd0b4b109fc963961b435aff395bb0dc0c10fb02ec7fca02093e2",
-      "text": "b228d0ab10b5b94733139cc16366966a9a7dcf7838e5c87a40b3f2ce05d82d7b",
-      "dom": "e5b625b6433b655a9d84a6e6ae071100248d733c65d3852ef9f2a2b5d94a6a60",
+      "text": "5d896a29dbe3463b6f86421e57ac3f8936b89ba2593ce0f3d99f621b12039d9d",
+      "dom": "317082dc379d6ee8b449fdfb050e9748db5060a7fa480bd9a3f7ee7f16f156eb",
       "links": "88f2f9cff4573837f2788f759eedfb102b1d7dd024e707904823ee6f5b5b1b6b",
       "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
-      "structuredData": "83e0eae937254588c411d79534ab9e0fe3d4f40d53152860504f72666feeece4"
+      "structuredData": "dd2cc8127e26242cbd0d52a25469f0ff9ee7cf03d7cf3ffa20bb658919ad4ff9"
     },
     "ka/services/dishwashers/index.html": {
       "metadata": "06ba0b6d8562d0a0aed6ad7dce6bf4849988b6c58f22342bb73d9f0ca57bafdc",
@@ -608,11 +608,11 @@
     },
     "services/ac-repair/index.html": {
       "metadata": "befc7dc5fe03318814081e9e86d3066773fdcd68aabb5226c837a7a6e8f4a062",
-      "text": "f4c41eae47254d5c84bc994541e7c9f2dd49ee7c62ffb5f5dae41a53e8c0539c",
-      "dom": "2e84b053ac70a15e2f38103bc8c729c31ea800dc83fc2d1b7ba515b17d5fd564",
+      "text": "578f63b17d9125dd26527639221eedeedf7f880fceb2ba160f1e069f91b1fc21",
+      "dom": "3b2b34cf4d6d57b654235bd5dcc18d31f4a62ed9b4b4666f7d11eb276cc2b5c0",
       "links": "f1d8bf1afc18848589812e860713712ba6867bfd0aee19f8672ebb6566ccc2af",
       "images": "058283aee21d33c8ba46bd403ce46ae53c46c66953bc806d57a8561de59ae387",
-      "structuredData": "5e719a8b3488e6602b5517b7e0a701163fbe265ad38fe584444709a5ab885d63"
+      "structuredData": "8234f18242272b4f39b24fb166c53b6b3deefed3060f1a9cb76c1de200afbc49"
     },
     "services/dishwashers/index.html": {
       "metadata": "e84aeb5084c8512c08bd65fdc5a2c5e7e25a22fc916cf4f63c9160c72f791235",
