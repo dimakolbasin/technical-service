@@ -61,6 +61,12 @@
         "text": "სენსორები, ანთება, თბომცვლელი და მომსახურება.",
         "icon": "icon-tools.png",
         "linkKey": "gas-boilers"
+      },
+      {
+        "title": "გაზიდან ელექტროზე გადასვლა",
+        "text": "გაზქურის შეცვლა ელექტრო ან ინდუქციური ქურით.",
+        "linkKey": "gas-to-electric",
+        "icon": "icon-tools.png"
       }
     ],
     "ctaToPrices": "ფასების ნახვა"

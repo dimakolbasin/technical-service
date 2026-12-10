@@ -8,6 +8,9 @@ const routeKeySchema = z.enum(Object.keys(routes) as [RouteKey, ...RouteKey[]]);
 export const textSectionSchema = z.looseObject({
   title: z.string().min(1),
   lead: optionalText,
+  leadLink: z
+    .object({ key: routeKeySchema, label: z.string().min(1) })
+    .optional(),
   text: optionalText,
   items: textList.optional(),
 });

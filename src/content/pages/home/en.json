@@ -61,6 +61,12 @@
         "text": "Sensors, ignition, heat exchanger and maintenance.",
         "icon": "icon-tools.png",
         "linkKey": "gas-boilers"
+      },
+      {
+        "title": "Gas-to-electric conversion",
+        "text": "Replace a gas hob with an electric or induction hob.",
+        "linkKey": "gas-to-electric",
+        "icon": "icon-tools.png"
       }
     ],
     "ctaToPrices": "See prices"

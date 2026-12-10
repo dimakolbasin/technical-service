@@ -128,9 +128,9 @@
     },
     "articles/gas-to-electric-conversion/index.html": {
       "metadata": "4190305efe54825fffff7c7ef9e7fa187e8583397f2d5ab033474afb50cf0889",
-      "text": "cdc2807d256b998670d75e1d4a01d63c411ad9266f6223eafa3dc21da94ad01d",
-      "dom": "0cb71932938d26cb709928ff3f010d07c58204505cf9d9239714a151e7327f56",
-      "links": "a81d9cca9af2748032401e6204c8b91a74720e77ec814cdb327d370e664b536b",
+      "text": "0f66b4d57dc4f8da4ea80a75cacd39de58c82d72411258407ae0df4e2d6c085c",
+      "dom": "f06cb883e8c165867bd2c4c82498dc272dc09ec8f31b66febaa717b063d2038a",
+      "links": "5662dc5cfdd34ca41db100f9f0460e7e747f9cc065f914e0de68a92faeb62470",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "5720241cc9f6032d0672e425674e75abaff11043c25d4f11dc30b45b92be2d97"
     },
@@ -216,9 +216,9 @@
     },
     "en/articles/gas-to-electric-conversion/index.html": {
       "metadata": "d817e1692f5d50e87987ee009465cf3b86c10ff62a4c0fbbac425e53f323ce56",
-      "text": "955a5cd66e2264a05918165aa20744f994f3a4ad51c2a1dabf8ea48ab64cd37e",
-      "dom": "a53864a2feb7a8882cfe61debab9445ce455ee1fbdac1c570abca67dfcc51698",
-      "links": "e9d42c0501bab5341331555a69757593457b694177ea568159be9387b46656ba",
+      "text": "78a616176a429b2f5f16b8adb9da8ce53c2b546560dd4101905fddda4f830f51",
+      "dom": "90b9fec34e309031d0abe4d78463ec6969875458ed9ac0c32d243c8ece00318d",
+      "links": "35f262d10d688ca5912c6f91edc8ae9d361836bf05946a2530e22ecba06df763",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "95af187b56f0d293d63a69d5e8366e7f6fbeb4828ab4599bf3311071c8f7812f"
     },
@@ -264,10 +264,10 @@
     },
     "en/index.html": {
       "metadata": "e54f9156786a2dfc06fd8e6e88361a78e252438dbea6d8e39a031f372e5a894c",
-      "text": "43043366ccf583c2dc02e32e2acacc9bd4c74f117e36162fae752da264f0505b",
-      "dom": "556f163b25ada76e51077fb072d01262fd3865a62ec45f7a5e3bcc34a41731a0",
-      "links": "715ba8379bed6c2e0f76c38e221288b4bb18918b786124b30d2e3d26fe7f50a8",
-      "images": "4a63761a245e063990a26097f3fbac27bbb539900d09c13c382888637f7b17b3",
+      "text": "345e80b440c682576e755b1b462d9850037c0e042f5458fb5190cf67e8579fe8",
+      "dom": "fb8cbd2a327a59791e90f699a4d86fa80f75b9e29ee063a904b1363fbbf0205f",
+      "links": "d8681487433dc3db4683c7cfc50ebd5ef707e568d418a72181fbdb948dc7ee9a",
+      "images": "2a58619e74bcbab33be15186d48376a4dd86d36b701c433962afcfcd71dcec54",
       "structuredData": "e2b1aeb54dc3ff9e491bd04b710828090bd842f630dabb795f0783b260d2a00e"
     },
     "en/prices/index.html": {
@@ -376,10 +376,10 @@
     },
     "index.html": {
       "metadata": "801f496dd3fff7ce31ead32175449b02ff6dbfb345fc789d349ce972c55abd0d",
-      "text": "06555efd78571636876de33e7299d41a01a3a93f26d03849687c7ad18e19d87e",
-      "dom": "7267fe6f9e957d28e315da2285af1ba7cf2cd79842383c4ebdb8204f774a5da1",
-      "links": "112c2465a7c9784d1ee94acb6bb8666507b9bad22c687dfd208f4c69a8405ce9",
-      "images": "b6733d9fa03d888ee2096c57169afaaef6ad0ac605d55663eb3c5b032e5a5b93",
+      "text": "70c3f2b2c4436e07d1d3c226039c8cb7c85e336bfc3d8c4f4d70290738aa38b9",
+      "dom": "b122baefc2e8945d6b99e25f8f561d9d19711da54293c06f6cd57ed7e26d1250",
+      "links": "1a1ae85d257156dbe01de8abf8bf6afc9b0237125911ada6056f4488924bf484",
+      "images": "84a99a0afbc264ecbf31cc2d0d63a83fc93f469229387d47f0fb97927718215a",
       "structuredData": "1a8b82c7126722b928e6caf133783568d06f3c2af81314ce56b05bfdbf1617f5"
     },
     "ka/articles/ac-cleaning-importance/index.html": {
@@ -424,9 +424,9 @@
     },
     "ka/articles/gas-to-electric-conversion/index.html": {
       "metadata": "5c2e857fedbf23cbb6b0cbea30dd8bffe43ebe45a51abb6c352e3f35e386a076",
-      "text": "1cca3313c6513194590941862a0720468a6e7bd0038e90981aebca306035394c",
-      "dom": "6930ab844c537dc812b74a4a3d42fd84cf67e85c6311adbd2cdc97260b20a222",
-      "links": "b56204e63bfc46515aad5f031f994879032c081bd718a1c73c3db5f046e774d9",
+      "text": "1058d29a484fe2e8b953d772a039f96748a422f7cdc7ee33130ffc6a06ed3c11",
+      "dom": "20f2f645175c597444b29b4a102c851cafdc502435dc199336eb234c4b3c7352",
+      "links": "2bcfad9f7dd0e26d00ffc384648e8acd4c6648870429c73c17e8b272efb4557a",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "f0eb6ceecee06fdebbe766ad805e00445f913355228e5dbbeaeec7eea5e16777"
     },
@@ -472,10 +472,10 @@
     },
     "ka/index.html": {
       "metadata": "968bdf73faf59de91420d3641ededc141562c2c067f0c8b6738b1dd08a03d387",
-      "text": "b0398211ee386e41383d1fbff6a2a2acc282fd0bfe8131cd8326f3bbe4d29eef",
-      "dom": "b71c740eb9c348200895683d05c7e46859a8baa137cba99097ddacb4c8098651",
-      "links": "65ea939bf507b8ef8ee946ec2d088a19d7d201a70edb5c636ea6f9211606f784",
-      "images": "32bc48b24fbf13a3caadc602a073ed4174f06691ab9f49ea1844e285dbd7442a",
+      "text": "92bc0d221fd50e615c25af5573cbacf02faa86f0450b43e97bb4e5c0040f74e7",
+      "dom": "f995089850efbe8857010085891502e95daabf512f9996229c64230b25f4b624",
+      "links": "109564add952cdf15068e5e6c6f27afe487fcc9a22db7dacc1bf18feedaaa70d",
+      "images": "fd49f72d82d1c1904afea8e1c02f0f9e5a92f6520f6649b07307737e6f2e5f72",
       "structuredData": "d4dcb585d3d49b83b2116ea59e7094166bb00ae72b65ebe324fca8c2a8343159"
     },
     "ka/prices/index.html": {

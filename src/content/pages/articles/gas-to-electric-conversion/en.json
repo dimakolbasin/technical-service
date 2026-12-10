@@ -35,6 +35,8 @@
     },
     {
       "title": "How the conversion works",
+      "lead": "If you are planning a switch in Batumi, see our",
+      "leadLink": { "key": "gas-to-electric", "label": "gas-to-electric conversion service" },
       "items": [
         "Inspection: electrics, the line, space for the panel.",
         "Gas panel removal and tap sealing.",

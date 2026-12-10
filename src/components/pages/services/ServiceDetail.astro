@@ -104,7 +104,20 @@ const isService = routes[pageKey].pageType === PageType.Service;
           {page.sections.map((block) => (
             <div class="card">
               <h2 class="card__title">{block.title}</h2>
-              {block.lead && <p class="card__text">{block.lead}</p>}
+              {block.lead && (
+                <p class="card__text">
+                  {block.lead}
+                  {block.leadLink && (
+                    <>
+                      {" "}
+                      <a href={language.paths[block.leadLink.key]}>
+                        {block.leadLink.label}
+                      </a>
+                      .
+                    </>
+                  )}
+                </p>
+              )}
               {block.items && (
                 <ul class="list">
                   {block.items.map((item: string) => (
