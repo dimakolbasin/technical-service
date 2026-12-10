@@ -144,9 +144,9 @@
     },
     "articles/oven-not-heating/index.html": {
       "metadata": "472658a3fc4a7ee906ff82014cf7258bbfbb31b107bfae239a24eb2a5b2ba60a",
-      "text": "f9ff11ee4a0c142871aa732c538e74000b159e494641181bce06d436e8a649ce",
-      "dom": "4c51ad52f3b4e82dcf217a72fef38fdc2e75d73037126c05764510f4bb897a7c",
-      "links": "53dea788c3395e667aca985b293b4e69c60138d05dbf13bd811ab51eeec7e36e",
+      "text": "3bc3e1f76a570ab6d442df31af22f04c20a45491fef6ca1378d66d9be08e2459",
+      "dom": "ab0bf86ac086ee6e62e36f7293decaee7631cdb5e95f4b20be51a869a5a06bed",
+      "links": "dbad0df8f050c2eac0f9fe036740eaf50a8a6a919b7b3582684134541106ce88",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "ab6e79b0d80b680026f5ce75c17b4c494201098fce0fc4f74952f1d8fb89fddd"
     },
@@ -440,9 +440,9 @@
     },
     "ka/articles/oven-not-heating/index.html": {
       "metadata": "80255f7cad757996440c3aca5a8af8374129cf4d68fec67cd95027c5f75f7804",
-      "text": "f187faa9722fccb655167dda3e307750e472c17eee738fdc60005695aea8fd83",
-      "dom": "27aa8ab411a0f005a8e617324c424f8e7c5742f2b2bd454347c6a2f2ce48d560",
-      "links": "0b320d5c5b6b7509a8232f1e5dd156e3a1e46ccf651054457c6e7212575ec944",
+      "text": "b15daf9ed5308f3b2f8f5249d7867ac8af8f28b1c14df380d0490d59172b6121",
+      "dom": "0a6a2505020ee55fcc719fd22a7667763593f4e2bd1e5e242da0b38fe1d750d3",
+      "links": "2cf4dd5da0832083b53eea2f9d5f057ee3a844eea3855a5e9536ad3ae92548c5",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "8e8a5a45075de35fd09d35322122ce31e82b93394e80387a217bf4a635a5288f"
     },
@@ -560,9 +560,9 @@
     },
     "ka/services/ovens/index.html": {
       "metadata": "7d6a6e72d576808bb254591f6921e13e00fde14274f1858c903f9617c391ceac",
-      "text": "81fd4d19351a5e37d258d6e3ad0a9dd96dc7f9c86e29149cca48a4b4f2647b32",
-      "dom": "1d40cc95c090627b9e70141bf46826209f6d94d1f264d89e5f3836c164192ad6",
-      "links": "3b7f6e26617a529f1faabf873e8fa0a8548ff5ad53020f1658e90d77210df9bc",
+      "text": "879ab2f48178b1f02e4e836c80461ace1e8b7deeaa827b9017b2198ba43593eb",
+      "dom": "57eafd213ad757241fe9df55e0e7ff8b2d289bcc5330962c8071ae499afbe724",
+      "links": "f8dbcc6199328ace15a204a32a5bbc9f6dfeda31930d30bc77587e420796d63f",
       "images": "8f49654b6ea59da601938f3ccf70e85447746135d06fc408cf48d4ddea6897b8",
       "structuredData": "6e499a9015d6de9694836397543929c96b3ca8f583dd67370c92284f851387b7"
     },
@@ -664,9 +664,9 @@
     },
     "services/ovens/index.html": {
       "metadata": "94e9bd3b779edffa801fed1ff4f9807a600576d27f7379f75aa78524f316ddc6",
-      "text": "8722f139a02818243154a4fc7ff35474cf54b917d23068df9e56ab6ea043f4cd",
-      "dom": "405b78243f672bdeaf4dafe8c3357d0f320bfea68aa80666696df4d54b260ff5",
-      "links": "0a2d87ad89bf5692d6805e7db297645a5489d62e3c8669f813c802d497c0ee44",
+      "text": "d5063607dc6543cc209b36bdd36f9958e48918c98017b5d78247557d1f2aac78",
+      "dom": "0999a0c36e2db4aeed7220b0bcd1d7314a5a254b74502318ffa43670b180f5bf",
+      "links": "7a0594017848063d963b735f35c36fb95dceb9e06c911cc04f32e3eefa8950d0",
       "images": "3c92f5a08d9cedffa9157be822e310684fd4673392825cd006fec277b81055f3",
       "structuredData": "3aeae09474d023384f97761a52ae2bf3520ac6db4cfc3b31ff36576d9d15bcd7"
     },
