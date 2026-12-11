@@ -136,9 +136,9 @@
     },
     "articles/hob-not-turning-on/index.html": {
       "metadata": "7ad8765f6b4eb967c533d940896c7105065b394ec56c239ba3f3367f573ae9a1",
-      "text": "fb764df6ecc58e74a2fabd3db53f647942017e78f9f21e2b88f68ddd20b3c473",
-      "dom": "8ec85eddc5c8f2e4b0d64a943b49deb12f747d21d89b5e993de5f37a39cf82dd",
-      "links": "25aad1d3ff742566613965fa57719f55839b42d09d9fef9af483627ea83d7795",
+      "text": "ab24ecd673b37482ca2f117914cff597c7d34987e8c8d82db1d248886ea3ee2b",
+      "dom": "bf5e3ebf610699b7e743c4cbd4d29e22e58135d5feccb77f24f9a42051e6eaf4",
+      "links": "147660220f9a7ebb9bae8f6fe6ee5eed9a8af55feda6aa5302809e75ab443d0e",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "4148594bbe89e881310e4acd65ae6d5069b352beb586bb3e5e0e68823dd30eeb"
     },
@@ -432,9 +432,9 @@
     },
     "ka/articles/hob-not-turning-on/index.html": {
       "metadata": "9282c51bc0970fe573e859b567127554312da5b6579b2376b3ff41c103dd7e6f",
-      "text": "4f43b3eebfdfdabf18eaf2aa766f90a15fdf969243e5dbaaf26190d678f58f38",
-      "dom": "5076e907120597d286d2a2a321a4d89fed77a23eeb3c99c7ce329a398247ed36",
-      "links": "4c4ec4ded8809e52455c77e5f80fb18fcdbb895891b9f03a60a985a2ab28b19f",
+      "text": "a5cc7372fdf8d1c1570bd48ec99e86048d80941cf4aa8e3d0e9fd41af77653cc",
+      "dom": "29c5530a76a01466e378a044ee87267e23952be1854049522958aa0963a1b5f1",
+      "links": "e9d3b6bf95fa7d3cacfe4b50a42380b5048da351fd056dd749d4720695338dc6",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "33441875a6af99031d477ef68f068c86964f88bcccc9d80e758582d563abc5de"
     },
@@ -544,9 +544,9 @@
     },
     "ka/services/hobs/index.html": {
       "metadata": "e6ce690bc1cac503b15e896d61d03ab8bedd048f6844868b18d18d2bd8e34426",
-      "text": "c4b1792dc79cd5770d632492ab9a585038be92f222be2cb68e94662eac5fbc6f",
-      "dom": "3cbee6806aa6249e1449c14fdfdc19c453a1ac84c8ec6d7f31142ea639229e87",
-      "links": "009bf0dd02a37bc370317f9704caf65f81203a126d07d10584d6be25369665a7",
+      "text": "4762b89ae04c58f67103e2f3efdb5d59326bb6830e1e37673b1de19748173f42",
+      "dom": "5c719b51b807fbd5b365ef8c99ac34cc849f91e3af6f5c5b5e8deea683d2e078",
+      "links": "c40b6f2f66be5a0d8b5710ee2c2b7e26a2044ee08729fa749e651653a1227170",
       "images": "fae14def5a359842cf382111ec52bdb5a0499bec059e1547f201286559c928b8",
       "structuredData": "564f56024145de9da727df5fb6381856a3d77d746239293ff221576addb57926"
     },
@@ -648,9 +648,9 @@
     },
     "services/hobs/index.html": {
       "metadata": "fdd13fd898edd6cc98eb25662f5113e881f1bff177dfcf392216bb5cb27ce2e0",
-      "text": "29a11f7f8cad20166c0c4ef8ef1d1d42b99f1e34251bf152b42cb6e4e35c5cb6",
-      "dom": "d47b020ca4071f8b5dd90b1d087c6a96abe53479d0945721ee253002087f6cea",
-      "links": "90b6c391c8517fd4072944404db299f4d3c7e163a3eba2cc67684b423e7afa2e",
+      "text": "e461dc82fd079dd1907aadebe66b1cb6f57c43457c903e19372f030247de05ad",
+      "dom": "e3d4bd7c9c170fd1667f5e81773665d305d997ae4e996c0e5dd4bacf34328279",
+      "links": "3940db8fc931fdefab4dcd0b856722d8e6c449656623972d0b9084839902204b",
       "images": "74b3ac009cea129af31c472a36930d2e87f519653e9c933c4bc563fc94139d19",
       "structuredData": "6cc79b5a483a952e2535de40dcba82d429002a4fd306297b4bc70d2402501f1e"
     },
