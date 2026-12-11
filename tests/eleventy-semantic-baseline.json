@@ -120,9 +120,9 @@
     },
     "articles/gas-boiler-not-igniting/index.html": {
       "metadata": "abb31ccf8c9cc5ea46e870cbe87bb2b38f5e9cd5b36d191d3b3fdb508ad88c5e",
-      "text": "4435256d3a62e4f193c730306cc156c60296074e370118a0e5eaf42862d20f50",
-      "dom": "1406ab60307ff82a139369ff74bf3924f900960e16d4c3ef86fef0e74efa5fdd",
-      "links": "72a8c7a9092779ec1bea0584935ffdf090f185136d1ab16f50709ee88e8a5013",
+      "text": "bf3f241ac41ca1b82a1315467b6acc3b0a3fb6a6fafdac53e4c60c4156a656e4",
+      "dom": "34cf76142922303ce5e012740dc20c701383563bb96933fde27fdc4ff373f0f4",
+      "links": "722c033007625040e015603ab5ed11ec670fb027c014c1b549a6987f1e38c477",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "31e590de4ba21272b805a6b0bdb4f593eadcd0f095a8050ac90c16dfc417c680"
     },
@@ -416,9 +416,9 @@
     },
     "ka/articles/gas-boiler-not-igniting/index.html": {
       "metadata": "cb839926b1afbce42ea6c347026f118aaaac2f8d416915013aee81826e8a6aca",
-      "text": "8e3e3e6446102e61191bc80dc3936c1a7ee79bfb8506016dad0760e7b9446d51",
-      "dom": "9b51fef9fe27b1de2c9c013656493ec03eb6f5c5f26567a2aa2238a45e8ce8e6",
-      "links": "8b4d7930107e1b1e9bea91830c5500a0fec61db4e75792d537a174af8eca253e",
+      "text": "82e6f3a237af4ccf30f30b22b837fe82a93058f394e8f2596c1b5cc56b645df5",
+      "dom": "9e813f8fb19cf2d23d55f7ceabf14c6ecaf09b721a0c1f59720bd531914c4daf",
+      "links": "ac5d4829d85812e3c1a4d10b19682a823555adfa7303061364dfb0fbb1dc3f60",
       "images": "33f09706c06ba37210633cf32b8a0e64a719d4d6dee034a4fd8c5834ad13a010",
       "structuredData": "ab8fae8032082e543c85cbd7ebb66f06c101357c826895de853140a2699a76d7"
     },
@@ -528,9 +528,9 @@
     },
     "ka/services/gas-boilers/index.html": {
       "metadata": "1c123184d7052c25966b4a5ea57de71dd97fb25abf330466e6388925767b0c11",
-      "text": "0fff69e6350316cba9a1d9bc4640e654f1d3f6004efbfa4f009aa3cb1153a05c",
-      "dom": "ad3328248f761095c0c22628de56e914bedd3465f240f4b565e6fefcf2df4f66",
-      "links": "ae415540780e54109af4e4efd382dce3877c9a5037d1105ea57f94f12737874b",
+      "text": "568e599be18f79a5f69a3cac6077c71237418c3f1d71fb78e996513c48bb9b8a",
+      "dom": "e640a8924fd455c7063702715dd73f0462f37cec848a8a5c99afa8b955e9c9da",
+      "links": "67c48b9fd067bee4f47b59132806d1545373a90d709b01e55547b596604117b6",
       "images": "47cb3a43fc93d309c81920fdff479c0f43391b533eedef22c49da7814e38bf35",
       "structuredData": "a784aabfec20293989868fa7eb3bfee81d79641839accc290eb2c9929a14e2fd"
     },
@@ -632,9 +632,9 @@
     },
     "services/gas-boilers/index.html": {
       "metadata": "40df590d2862446b179929b4a1ba169d8b5899f0f78d4fd2b99c0b9693729d6a",
-      "text": "5b48f097bbec59d0c5e71c781e3893228c74070596f6471b8f376dcfe0c6aa7e",
-      "dom": "a949d30b54b26b9cbcac49bfdeb9c9c36050b2560719c2aa4c67328390bf73b9",
-      "links": "4ad180bd65414514e55072a97c948cfcf97d8fb693de58a3748f64c5b4cd4c85",
+      "text": "9e30282e177d10109c0f6c9ed023b2c7bb2941f849501e80c58268611532c7fa",
+      "dom": "7b9fe74f5fcbacf320678f4e56b6a26972f21aa11ff869d076fc781f8ac60f57",
+      "links": "ff0d761b0ff863986dee5111f4863c9c53295b7b023d102036b959974c11f1dc",
       "images": "40a114e041f61bcaf8ba90c4b998e984552fee5daac51a0a02b3cf303dc80714",
       "structuredData": "6334512911a2197b2d7a9800553fe480e2c90f337bf2a8c9755568042f52bc79"
     },
