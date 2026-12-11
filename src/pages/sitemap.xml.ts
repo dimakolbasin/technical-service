@@ -19,11 +19,10 @@ export const GET: APIRoute = () => {
       ),
     ),
   ];
-  const now = new Date().toISOString();
   const body = urls
     .map(
       (url) =>
-        `  <url>\n    <loc>${url}</loc>\n    <lastmod>${now}</lastmod>\n    <changefreq>${SITEMAP_CHANGE_FREQ}</changefreq>\n    <priority>${SITEMAP_PRIORITY}</priority>\n  </url>`,
+        `  <url>\n    <loc>${url}</loc>\n    <changefreq>${SITEMAP_CHANGE_FREQ}</changefreq>\n    <priority>${SITEMAP_PRIORITY}</priority>\n  </url>`,
     )
     .join("\n");
   return new Response(
