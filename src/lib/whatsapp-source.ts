@@ -19,6 +19,7 @@ export const WA_SOURCE_TEXT: Record<Language["code"], WaSourceText> = {
       yandex_ads: "реклама Яндекс",
       meta: "реклама в Instagram/Facebook",
       google_search: "поиск Google",
+      google_gbp: "профиль компании Google",
       google_maps: "Google Карты",
       yandex: "Яндекс",
       social: "Instagram/Facebook",
@@ -33,6 +34,7 @@ export const WA_SOURCE_TEXT: Record<Language["code"], WaSourceText> = {
       yandex_ads: "Yandex ad",
       meta: "Instagram/Facebook ad",
       google_search: "Google search",
+      google_gbp: "Google Business Profile",
       google_maps: "Google Maps",
       yandex: "Yandex",
       social: "Instagram/Facebook",
@@ -47,6 +49,7 @@ export const WA_SOURCE_TEXT: Record<Language["code"], WaSourceText> = {
       yandex_ads: "Yandex-ის რეკლამა",
       meta: "Instagram/Facebook-ის რეკლამა",
       google_search: "Google-ის ძიება",
+      google_gbp: "Google-ის ბიზნესპროფილი",
       google_maps: "Google რუკები",
       yandex: "Yandex",
       social: "Instagram/Facebook",
@@ -68,12 +71,18 @@ function hostOf(referrer: string): string {
 export function detectSource(pageUrl: URL, referrer: string): string {
   const utm = (pageUrl.searchParams.get("utm_source") || "").toLowerCase();
   if (
-    ["gclid", "gbraid", "wbraid"].some((key) =>
-      pageUrl.searchParams.has(key),
-    ) ||
-    /google|adwords|gaw/.test(utm)
+    ["gclid", "gbraid", "wbraid"].some((key) => pageUrl.searchParams.has(key))
   )
     return "google_ads";
+  if (
+    utm === "google" &&
+    pageUrl.searchParams.get("utm_medium") === "organic"
+  ) {
+    return pageUrl.searchParams.get("utm_campaign") === "gbp"
+      ? "google_gbp"
+      : "google_search";
+  }
+  if (/google|adwords|gaw/.test(utm)) return "google_ads";
   if (/yandex/.test(utm)) return "yandex_ads";
   if (/facebook|fb|instagram|insta|meta/.test(utm)) return "meta";
   if (utm) return `utm:${utm}`;
