@@ -10,6 +10,7 @@ interface Props {
   site: SiteConfig;
 }
 const { language, page, site } = Astro.props;
+const paidRepairs = page.paidRepairs;
 ---
 
 <section class="section section--surface">
@@ -21,6 +22,64 @@ const { language, page, site } = Astro.props;
     </div>
   </div>
 </section>
+
+{
+  paidRepairs && (
+    <section
+      class="section"
+      id="paid-repairs"
+      aria-labelledby="paid-repairs-title"
+    >
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="paid-repairs-title">
+            {paidRepairs.heading}
+          </h2>
+          <p class="section__lead">{paidRepairs.lead}</p>
+        </div>
+        <table class="paid-repairs-table" aria-labelledby="paid-repairs-title">
+          <thead>
+            <tr>
+              {paidRepairs.columns.map((column) => (
+                <th scope="col">{column}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {paidRepairs.rows.map(([work, count, median, range]) => (
+              <tr>
+                <th scope="row">{work}</th>
+                <td>{count}</td>
+                <td>{median}</td>
+                <td>{range}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        {paidRepairs.paragraphs.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+        <ul>
+          {paidRepairs.links.map(({ key, label }) => (
+            <li>
+              <a
+                class="card__link"
+                href={language.paths[key]}
+                {...ga.content(
+                  ContentType.ServiceFocusCard,
+                  TrackingLocation.PricesPaidRepairs,
+                  key,
+                )}
+              >
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )
+}
 
 {
   page.sections?.length ? (
@@ -160,3 +219,32 @@ const { language, page, site } = Astro.props;
     </section>
   )
 }
+
+<style>
+  #paid-repairs {
+    scroll-margin-top: 6rem;
+  }
+
+  .paid-repairs-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-block: 1rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .paid-repairs-table :is(th, td) {
+    padding: 0.5rem clamp(0.25rem, 1vw, 0.75rem);
+    border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+    text-align: start;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+
+  .paid-repairs-table td {
+    white-space: nowrap;
+  }
+
+  #paid-repairs li {
+    margin-block: 0.5rem;
+  }
+</style>

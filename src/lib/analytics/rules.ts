@@ -108,6 +108,7 @@ export const contentRules = {
   [ContentType.ServiceFocusCard]: {
     locations: [
       TrackingLocation.ServicesFocus,
+      TrackingLocation.PricesPaidRepairs,
       TrackingLocation.PricesServiceFocus,
     ],
     destination: "required",

@@ -199,6 +199,23 @@ export const servicesPageSchema = z.looseObject({
 
 export const pricesPageSchema = z.looseObject({
   ...basePageFields,
+  paidRepairs: z
+    .object({
+      heading: z.string().min(1),
+      lead: z.string().min(1),
+      columns: z.tuple([z.string(), z.string(), z.string(), z.string()]),
+      rows: z
+        .array(z.tuple([z.string(), z.number().int(), z.string(), z.string()]))
+        .min(1),
+      paragraphs: z.array(z.string().min(1)),
+      links: z.array(
+        z.object({
+          key: z.enum(["washing-machines", "dishwashers", "dryers"]),
+          label: z.string().min(1),
+        }),
+      ),
+    })
+    .optional(),
   sections: z.array(priceSectionSchema).optional(),
   importantNotes: textList.optional(),
   contactCard: contactCardSchema.optional(),

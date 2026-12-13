@@ -51,6 +51,7 @@ export const enum TrackingLocation {
   PageRelated = "page_related",
   PageSearchPhrases = "page_search_phrases",
   PricesContactCard = "prices_contact_card",
+  PricesPaidRepairs = "prices_paid_repairs",
   PricesServiceFocus = "prices_service_focus",
   ServicesFocus = "services_focus",
   ServicesGuides = "services_guides",
