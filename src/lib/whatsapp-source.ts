@@ -58,11 +58,11 @@ export const WA_SOURCE_TEXT: Record<Language["code"], WaSourceText> = {
   },
 };
 
-function hostOf(referrer: string): string {
+function referrerUrl(referrer: string): URL | null {
   try {
-    return new URL(referrer).hostname.toLowerCase();
+    return new URL(referrer);
   } catch {
-    return "";
+    return null;
   }
 }
 
@@ -87,11 +87,15 @@ export function detectSource(pageUrl: URL, referrer: string): string {
   if (/facebook|fb|instagram|insta|meta/.test(utm)) return "meta";
   if (utm) return `utm:${utm}`;
 
-  const host = hostOf(referrer);
-  if (/(^|\.)google(\.[a-z]+)*$/.test(host)) {
-    return host.startsWith("lpcal.") || referrer.includes("/maps")
+  const origin = referrerUrl(referrer);
+  const host = origin?.hostname || "";
+  if (origin && /(^|\.)google(\.[a-z]+)*$/.test(host)) {
+    const path = origin.pathname;
+    return host.startsWith("lpcal.") || path.startsWith("/maps")
       ? "google_maps"
-      : "google_search";
+      : path === "/search"
+        ? "google_search"
+        : "google";
   }
   if (/(^|\.)yandex\.[a-z]+$|(^|\.)ya\.ru$/.test(host)) return "yandex";
   if (/(^|\.)(instagram\.com|facebook\.com|fb\.com)$/.test(host))

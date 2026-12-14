@@ -6,27 +6,36 @@ import { detectSource } from "../lib/whatsapp-source";
 const STORAGE_KEY = "traffic_source";
 
 const text = JSON.parse(document.body.dataset.waSource || "{}");
-const labels: Record<string, string> = text.labels || {};
+const labels: Record<string, string> = text.labels;
 
 // Непрямой заход важнее сохранённого: на второй странице referrer уже наш сайт,
 // и источник первого захода берётся из сессии.
-const detected = detectSource(new URL(window.location.href), document.referrer);
-let stored: string | null = null;
+const page = new URL(window.location.href);
+let source = detectSource(page, document.referrer);
+let landing = page.pathname;
 try {
-  stored = window.sessionStorage.getItem(STORAGE_KEY);
-} catch {}
-const source = detected === "site" ? (stored ?? detected) : detected;
-try {
-  window.sessionStorage.setItem(STORAGE_KEY, source);
+  const storage = window.sessionStorage;
+  if (source === "site") {
+    source = storage.getItem(STORAGE_KEY) || source;
+    landing = storage.getItem("entry") || "";
+  } else {
+    storage.setItem(STORAGE_KEY, source);
+    storage.setItem("entry", landing);
+  }
 } catch {}
 
 function labelFor(key: string): string {
+  if (key === "google") return "Google";
   if (key.startsWith("utm:")) return key.slice(4);
   return labels[key] ?? labels.site;
 }
 
 const suffix = `${text.connector}${labelFor(source)}`;
 const opening = source === "site" ? `${text.intro}.` : `${text.intro}${suffix}`;
+const attribution =
+  landing && /^google(?!_ads)/.test(source)
+    ? `\nTech Fix: ${source} ${landing} ${page.pathname}`
+    : "";
 
 document
   .querySelectorAll<HTMLAnchorElement>('a[href*="wa.me/"]')
@@ -36,7 +45,7 @@ document
       const existing = url.searchParams.get("text");
       url.searchParams.set(
         "text",
-        existing ? `${existing}\n${suffix}` : opening,
+        (existing ? `${existing}\n${suffix}` : opening) + attribution,
       );
       link.href = url.href;
     } catch {}
