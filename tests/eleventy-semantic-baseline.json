@@ -559,12 +559,12 @@
       "structuredData": "cc3274324938b7b972819c651894e051c5bd64e6c4407eb21aa553474bac981d"
     },
     "ka/services/ovens/index.html": {
-      "metadata": "7d6a6e72d576808bb254591f6921e13e00fde14274f1858c903f9617c391ceac",
-      "text": "879ab2f48178b1f02e4e836c80461ace1e8b7deeaa827b9017b2198ba43593eb",
-      "dom": "a135ffe6c50839046e9a1875dcc6a4b669878984df96a886aba778ba6c633927",
+      "metadata": "9a2d5b75ede8d17df3ab8b9885219926cd6c702cfdd080065325b098b5f56813",
+      "text": "3e6c41145149b1793399bab54d7f68104fbc8c4ecfb3e95e4c999788d11ef520",
+      "dom": "f623773c8909d4b3a257afd97250b69650df52b83148b5b189cacf1886e6ddee",
       "links": "f8dbcc6199328ace15a204a32a5bbc9f6dfeda31930d30bc77587e420796d63f",
       "images": "8f49654b6ea59da601938f3ccf70e85447746135d06fc408cf48d4ddea6897b8",
-      "structuredData": "9d5d87ebb7c52f2660f3f184aa3992de2928a098bd73d93d0ae909243a1142bb"
+      "structuredData": "254d1bfe08ae84896be7d9f331589500292cd10ab9f16f575b455fe78680a86d"
     },
     "ka/services/refrigerators/index.html": {
       "metadata": "423a78f95c42a719092eb7af95851adbc7bcb5295b6d12fdc454009bcb0f716f",
@@ -663,12 +663,12 @@
       "structuredData": "528b369c6fbb3ada579bcf7f3bfc0ef5bbb7d187fdde58a9485742bb2ca0cf3a"
     },
     "services/ovens/index.html": {
-      "metadata": "94e9bd3b779edffa801fed1ff4f9807a600576d27f7379f75aa78524f316ddc6",
-      "text": "d5063607dc6543cc209b36bdd36f9958e48918c98017b5d78247557d1f2aac78",
-      "dom": "ff82b4af520d985e75d04fc6b55419890a8e299439e64ae81fff6ef45bb7774c",
+      "metadata": "c5933b10e67db581ed29985678be833afe923aba56463a0b48ce2bb9064497e2",
+      "text": "2a596a8457dff2d5bbd3ed7596ccc1c806acfc6271901102122817aaaf13009e",
+      "dom": "65e4214eecc97e77be99dbbfb47e3627b5d820488c34a0b38a1f7bd40b6983de",
       "links": "7a0594017848063d963b735f35c36fb95dceb9e06c911cc04f32e3eefa8950d0",
       "images": "3c92f5a08d9cedffa9157be822e310684fd4673392825cd006fec277b81055f3",
-      "structuredData": "8b25da740c45ea3c72903df00454906717406f40cd3f531c25ab5a29ada5117c"
+      "structuredData": "c033793c95aa166fc8f1d8044b62958869330d4945cd2c37efc471fcee03bab9"
     },
     "services/refrigerators/index.html": {
       "metadata": "2168291244c530f62c651b9db4412c3de9e3cc981c96dbef82f512a9b05e3739",
