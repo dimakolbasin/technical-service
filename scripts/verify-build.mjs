@@ -23,6 +23,7 @@ function outputPath(path) {
 
 const expectedHtml = [
   "404.html",
+  "ads-app/index.html",
   ...i18n.languages.flatMap((language) =>
     Object.values(language.paths).map(outputPath),
   ),

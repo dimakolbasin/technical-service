@@ -1,6 +1,7 @@
 {
   "files": [
     "404.html",
+    "ads-app/index.html",
     "articles/ac-cleaning-importance/index.html",
     "articles/ac-not-cooling/index.html",
     "articles/dishwasher-not-draining/index.html",
@@ -84,6 +85,14 @@
       "dom": "61e1300916a67ce3c15bd9ce382a3cc80f29c56c977a00bae071375bd76ded57",
       "links": "2f0cfedd16368a0055f24186e6a4d218fe5b727f4cf4c74aa2c57926265f7087",
       "images": "0b93c3bb5043971d71b025b96e6ca654cc27e2118539ee9d93a38fe2d9286cc0",
+      "structuredData": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "ads-app/index.html": {
+      "metadata": "05be3a9d623c2e41a724e855955f4296069e35a408a0598742b4818919c5b523",
+      "text": "275c574e9c6c7aab133e25ea7a04f109738e10c3cb64306f19e3a686bf8f5244",
+      "dom": "acd414cbdc45dd6291d30dd28df22fbb1eed3a5ad63038b73ea4d52c9130305e",
+      "links": "1431e00585d57a16f765bf9ef3e2a6c0cec70031b57cd358ed696346856b4905",
+      "images": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "structuredData": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
     "articles/ac-cleaning-importance/index.html": {
@@ -280,8 +289,8 @@
     },
     "en/privacy/index.html": {
       "metadata": "eea99cfc9b83c7912404d8220c00c3b6cf5a210dcc0cdc6d95c0d6050b1ce646",
-      "text": "d71f13c247b12691eae05981fe298a8f5c7c7213c204e669df38bea1cbe7795e",
-      "dom": "063d4f72f11efd067a2580c3dface9fc57c4f0b1eab24a7cd03c74cd00f736d9",
+      "text": "9226dea49d539193b31e81876605bc36280e002483aefe028210e63de87d20f2",
+      "dom": "d0d3c2d7b526793fd1c34f640f911e0b8d9f3831cc97bb9e9cf1ad17939b401b",
       "links": "7560758c6bb035dcf17d120e5107d7bd7557c872e2aa05ca82a4f00f04eb2e61",
       "images": "0b93c3bb5043971d71b025b96e6ca654cc27e2118539ee9d93a38fe2d9286cc0",
       "structuredData": "c4ed8214208dd40caa6dbb3d3b471fa6b88ba32fae22be5bcb58a98318e9128b"
@@ -488,8 +497,8 @@
     },
     "ka/privacy/index.html": {
       "metadata": "f3728eadb81957976bf34896158319378417227b7b3689d75a87440479bd80a8",
-      "text": "2a495ac4917b6c545627ecafcd88fa6a10145187edc267634d0629f956f52181",
-      "dom": "5f8862865164cc575ea7de437e9b1af9ce6b6f001876e4e2d85dfdc24919b4da",
+      "text": "16f4828de1756afd27e6cc87201e699e68ce6a49f282c605e1b5d44943c1cf5d",
+      "dom": "4b6cb6756b848b58436bb69cc533f20706966901c770edb87650b6dd6ef6b224",
       "links": "a68cc9aca9687325263276175747526ba9379db9715d4b21a6b9d9ff0bc2b860",
       "images": "0b93c3bb5043971d71b025b96e6ca654cc27e2118539ee9d93a38fe2d9286cc0",
       "structuredData": "3191b3f910564e58d6437f444855a69ab4848cb13bcbbc25a5f4f9a520862f63"
@@ -592,8 +601,8 @@
     },
     "privacy/index.html": {
       "metadata": "ff41c4b400ba9432eec4411cd80b6d41905d351a20cb93bb398080722eec9b8e",
-      "text": "d005ae7b6b912033ef396984e3ebc5522cf849f7fae95b9850c70493eb1b4873",
-      "dom": "e37e7866cb64190c7976f46286a15481b4969bec6404685a6a9e20f1a139449c",
+      "text": "da0dc56aa7b6efda5ac701d964c66d122ae2197ae881bce120bb0a684fd74fef",
+      "dom": "ee9d8dc1d681ccc145a9c30cbf3b03fc3ada9d99cd8eb5de74decec1f940d25d",
       "links": "28d6ee1e49a8d21dc1072d61447e91607cfed1ec7f6248edb290b40eb22a2783",
       "images": "0b93c3bb5043971d71b025b96e6ca654cc27e2118539ee9d93a38fe2d9286cc0",
       "structuredData": "b429e3547e499315d1360b7faabeb406b170980fc0db5865746cb25db6c71782"

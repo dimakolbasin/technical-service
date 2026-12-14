@@ -31,6 +31,16 @@
       ]
     },
     {
+      "title": "Google Ads data in the Tech Fix Ads application",
+      "text": "Tech Fix Ads is Tech Fix’s internal tool for advertising reports and keyword research. It requests data only from Tech Fix advertising accounts for which the account owner has authorized access.",
+      "items": [
+        "Access. We use the Google Ads API to retrieve impressions, clicks, costs, conversions, and keyword statistics such as estimated search volumes by location.",
+        "Use. We use this data for internal reporting and research into demand for our services. The application does not create or edit advertising campaigns or upload customer lists to Google Ads.",
+        "Storage and sharing. Aggregate metrics are kept in Tech Fix’s reporting database. Access is limited to staff who need the data for reporting and the hosting and storage providers that operate the service. We do not sell Google Ads data.",
+        "Access controls. The account owner can revoke authorization in their Google Account settings or remove access in Google Ads. For questions about data handling or deletion, contact info@tech-fix.ge."
+      ]
+    },
+    {
       "title": "Contact requests",
       "text": "If you submit a request, call, write by email, or send a messenger message, the data you provide is used to respond to the request, agree on service details, and communicate with you about your inquiry."
     },
