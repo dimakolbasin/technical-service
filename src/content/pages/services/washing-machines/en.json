@@ -429,25 +429,25 @@
   },
   "photos": {
     "title": "How the work looks: illustrations",
-    "lead": "Illustrations of typical steps, not photos from specific jobs.",
+    "lead": "AI-generated illustrations of typical repair steps.",
     "items": [
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-1.jpg",
-        "alt": "Illustration: washing machine repair",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-visit.webp",
+        "alt": "Washing machine at the service location",
+        "width": 960,
+        "height": 720
       },
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-2.jpg",
-        "alt": "Illustration: washing machine drain filter check",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-pump.webp",
+        "alt": "Inspecting the washing machine drain pump",
+        "width": 960,
+        "height": 720
       },
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-3.jpg",
-        "alt": "Illustration: washer drum and lower panel diagnostics",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-test.webp",
+        "alt": "Testing the washing machine after reassembly",
+        "width": 960,
+        "height": 720
       }
     ]
   }

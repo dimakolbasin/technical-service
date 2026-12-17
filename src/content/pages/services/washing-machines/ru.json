@@ -447,25 +447,25 @@
   },
   "photos": {
     "title": "Как проходит работа: иллюстрации",
-    "lead": "Иллюстрации типовых этапов работы мастера, а не фотографии с конкретных выездов.",
+    "lead": "Иллюстрации типовых этапов ремонта, созданные с помощью ИИ.",
     "items": [
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-1.jpg",
-        "alt": "Иллюстрация: ремонт стиральной машины",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-visit.webp",
+        "alt": "Стиральная машина на месте выезда",
+        "width": 960,
+        "height": 720
       },
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-2.jpg",
-        "alt": "Иллюстрация: проверка сливного фильтра стиральной машины",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-pump.webp",
+        "alt": "Осмотр сливного насоса стиральной машины",
+        "width": 960,
+        "height": 720
       },
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-3.jpg",
-        "alt": "Иллюстрация: диагностика барабана и нижней панели стиральной машины",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-test.webp",
+        "alt": "Контрольный запуск стиральной машины после сборки",
+        "width": 960,
+        "height": 720
       }
     ]
   }

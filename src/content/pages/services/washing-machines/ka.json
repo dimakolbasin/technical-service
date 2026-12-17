@@ -450,25 +450,25 @@
   },
   "photos": {
     "title": "როგორ მიმდინარეობს სამუშაო: ილუსტრაციები",
-    "lead": "ტიპური ეტაპების ილუსტრაციები და არა კონკრეტული გამოძახებების ფოტოები.",
+    "lead": "ხელოვნური ინტელექტით შექმნილი ილუსტრაციები რემონტის ტიპური ეტაპების შესახებ.",
     "items": [
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-1.jpg",
-        "alt": "ილუსტრაცია: სარეცხი მანქანის რემონტი",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-visit.webp",
+        "alt": "სარეცხი მანქანა ადგილზე",
+        "width": 960,
+        "height": 720
       },
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-2.jpg",
-        "alt": "ილუსტრაცია: სარეცხი მანქანის სანიაღვრე ფილტრის შემოწმება",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-pump.webp",
+        "alt": "სარეცხი მანქანის სადრენაჟე ტუმბოს შემოწმება",
+        "width": 960,
+        "height": 720
       },
       {
-        "src": "/assets/images/jobs/washing-machine-repair-batumi-3.jpg",
-        "alt": "ილუსტრაცია: სარეცხი მანქანის დოლურის და ქვედა პანელის დიაგნოსტიკა",
-        "width": 640,
-        "height": 480
+        "src": "/assets/images/jobs/washer-illustration-test.webp",
+        "alt": "სარეცხი მანქანის საცდელი გაშვება აწყობის შემდეგ",
+        "width": 960,
+        "height": 720
       }
     ]
   }
