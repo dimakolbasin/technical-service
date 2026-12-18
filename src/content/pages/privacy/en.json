@@ -31,6 +31,10 @@
       ]
     },
     {
+      "title": "TOP.GE statistics",
+      "text": "The site uses a visit counter to participate in the Georgian TOP.GE website ranking. When the counter loads, TOP.GE receives the current page address (including URL parameters), the referring page address, screen resolution and colour depth. These data are used for visit statistics and website rankings."
+    },
+    {
       "title": "Google Ads data in the Tech Fix Ads application",
       "text": "Tech Fix Ads is Tech Fix’s internal tool for advertising reports and keyword research. It requests data only from Tech Fix advertising accounts for which the account owner has authorized access.",
       "items": [
