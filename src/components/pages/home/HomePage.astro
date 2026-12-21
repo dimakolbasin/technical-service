@@ -117,6 +117,32 @@ const contactsLabel = language.nav.find(
           )
         }
       </div>
+      {
+        language.code === "ru" && (
+          <nav class="section__actions" aria-label="Популярные услуги">
+            {(
+              [
+                ["washing-machines", "Ремонт стиральных машин"],
+                ["dishwashers", "Ремонт посудомоечных машин"],
+                ["dryers", "Ремонт сушильных машин"],
+                ["ac-cleaning", "Чистка кондиционеров"],
+              ] as const
+            ).map(([key, label]) => (
+              <a
+                class="button button--ghost"
+                href={language.paths[key]}
+                {...ga.content(
+                  ContentType.ServiceCard,
+                  TrackingLocation.HomeServices,
+                  key,
+                )}
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+        )
+      }
       {home.heroNote && <p class="hero__note">{home.heroNote}</p>}
     </div>
     <figure class="hero__media">

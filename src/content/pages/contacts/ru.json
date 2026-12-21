@@ -108,6 +108,22 @@
       {
         "key": "prices",
         "label": "Цены"
+      },
+      {
+        "key": "washing-machines",
+        "label": "Ремонт стиральных машин"
+      },
+      {
+        "key": "dishwashers",
+        "label": "Ремонт посудомоечных машин"
+      },
+      {
+        "key": "dryers",
+        "label": "Ремонт сушильных машин"
+      },
+      {
+        "key": "ac-cleaning",
+        "label": "Чистка кондиционеров"
       }
     ]
   }

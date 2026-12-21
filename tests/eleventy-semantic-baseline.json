@@ -177,9 +177,9 @@
     },
     "contacts/index.html": {
       "metadata": "86ae09769f4553f0eba4bf432dfc45e31b62d88601490b2ccc2f6e4af003400d",
-      "text": "a5c28b09cda0b7bbf4fce22b1e41eafa8b4441c89f8b9a45790691aa93d03425",
-      "dom": "0657a1685d25ccb5f923963708e66c0f7e6630c65d53bc24b569e033d1b773ae",
-      "links": "df6f061ff1145d104ad9724ef3ed7d57aeaaf4823c236781ed133e16f531e943",
+      "text": "ed888d54bb0d38fed1d256e4e00a64674aa32b24b7df63fe6262adb703ce7d63",
+      "dom": "535fdab2d6cdad2bd6d3bbe1dbcf2f5af9b2281063cb4c98acfc0b00202d75f6",
+      "links": "feab2788dc8249d9519df83853a65613a720411ae04344fb0f2a2c259aebfef5",
       "images": "d3657e8c2a3c572f427843352526ee398076e389df1087c1e5b730bf31b3d9ee",
       "structuredData": "32b17d73fefbe5a046679aeea2f1f29106245a39755b777d00656f469cd01ec8"
     },
@@ -385,9 +385,9 @@
     },
     "index.html": {
       "metadata": "1dfcafc5b868fcdd0ae683d76a3a39d7cedd4d95cfe837785bf9ccd8cef494cb",
-      "text": "7101039a337b6d122d3ab32f56ae018b82fccf412804201d0193edbf5db93a72",
-      "dom": "e68b6e1858ebbbaac44fdd385f335b2752b7d316d357d077f4889a483b034df0",
-      "links": "1a1ae85d257156dbe01de8abf8bf6afc9b0237125911ada6056f4488924bf484",
+      "text": "138ddd43355cba7b8416c50a2436f98462a5898917f1133aef2504b196923ec0",
+      "dom": "2562c66110eec5d2e168b2d735d971b6ada6156f92691fa4d367a00af9b7c342",
+      "links": "e2009e2eed40ea11d2ed545c2843bcf26b068abc28a38a1be8577cee920784cd",
       "images": "84a99a0afbc264ecbf31cc2d0d63a83fc93f469229387d47f0fb97927718215a",
       "structuredData": "de46d0c2886daa7a2d2cc99cc217560577a0b92993dae12f46274020d3794536"
     },
@@ -473,9 +473,9 @@
     },
     "ka/contacts/index.html": {
       "metadata": "a4af14e151600aa61a869bcf3e78f5be217f45de5970df791edee28a26a01c93",
-      "text": "9b816c290ee0df41d4aad5022a480a2ebfd2aff744671ca631bd4c918e229524",
-      "dom": "7ef6a48a7d96e8b9ac62e0ebd1d5531dccdcacd9dc40516eb763bf112c8acc03",
-      "links": "67aff4deefdadc47253d09c85dac9239b0079001466c1906d5c66f059c105884",
+      "text": "ea33d3fde14922f2a50ce5c9ee9b80d694727d8348456d9a9891d2f3e0696c65",
+      "dom": "32beb93a64d17f8646ce8f1a7e6852e3bfb08ab8dbebb95c16b1e81ee8cff301",
+      "links": "187a1e652cb5e0cfa081e63632653720541b0cbc711eb7074c755e4ab406321d",
       "images": "d3657e8c2a3c572f427843352526ee398076e389df1087c1e5b730bf31b3d9ee",
       "structuredData": "dd68987c076f16893d6254e66639994341ec5e4187aa084296205801fa0f5ad2"
     },
@@ -585,8 +585,8 @@
     },
     "ka/services/washing-machines/index.html": {
       "metadata": "1e812bc9c6de159dff1a23e2eb1d6ae817f1c542f0e454495b9c95b047789704",
-      "text": "8cfade8edfd7e37a217fe73380feec4d8749d44f531b0fe81f486f4acbd16243",
-      "dom": "8f44e5ffd2274d8f038d04bb210996f0c001076ccdc696a80b1096c4f51d1191",
+      "text": "c60dd57cbf8c91d8f437971ca174e041baa10b00928fe68e2d2114476b886d0f",
+      "dom": "1e9b0024d7f01442233bedf5f3168dbe9a0499f46a7071a29339693036a4b03a",
       "links": "5be5dd63c960e75072153ef2631a9ba638208c20c0f14a3e509f90c2d9ab9a10",
       "images": "ad5af249fee5f205ed035553ba8013ffb473071aebb4df2a9264802b2cef0037",
       "structuredData": "f5e71864fd01c70c13622a40a7bcdb733cf33a4eb2ee13fc591cb4573d2a854f"
@@ -689,8 +689,8 @@
     },
     "services/washing-machines/index.html": {
       "metadata": "38c1ceecb56fda2fb7df5260d15a68850c0e9449e2dec882b982f098c0af8e88",
-      "text": "4e67e60d1b1ce4ff2a663aa50d2414c6634d8b954607dfcd561d3453c5ef2a44",
-      "dom": "9b4b2e4bb5377e6675ee49f16b070271054c4820a2f741dddb1f96e2d293bf59",
+      "text": "d65e7f4465d0285c5a2d1443a03b7b13770b1086f8ff631f8d5e3c7f827ab934",
+      "dom": "5b7f4fb0cf9d55ba6c5d4c27476ee71afb45b0bdb122b1bd590b0eab6e9d4f90",
       "links": "b65e97055020c6031d0cc96125604182b978e4f92234f55ff36c0933369932d7",
       "images": "ba1e1e85c89ac21d060ad28e39fe17fe0845fd2f0a9407493ddbe705cd8ba01b",
       "structuredData": "1ba4aa3d9d685f44ce92c31c22362422e300c2d7ea68414cbe3f107f5e6b43b6"
