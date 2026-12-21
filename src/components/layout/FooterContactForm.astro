@@ -68,10 +68,9 @@ const { title, lead, form, accessKey, callLabel } = Astro.props;
       <label class="form__label" for="phone-footer">{form.phoneLabel}</label>
       <div class="form__phone-group">
         <input
-          autocomplete="off"
+          autocomplete="tel"
           class="form__input form__input--phone"
-          type="number"
-          min="0"
+          type="tel"
           id="phone-footer"
           name="phone"
           placeholder={form.phonePlaceholder}

@@ -98,6 +98,7 @@ export const contentRules = {
     locations: [
       TrackingLocation.HomeServices,
       TrackingLocation.HomeServiceStandard,
+      TrackingLocation.PageHero,
     ],
     destination: "required",
   },

@@ -42,6 +42,64 @@ const archetypes = [
   ["privacy", "/privacy/"],
 ] as const;
 
+test("priority services link to prices and accept international phone numbers", async ({
+  page,
+}) => {
+  await page.route(/^https:\/\//, (route) => route.abort());
+  await page.addInitScript(() => {
+    const testWindow = window as unknown as {
+      __gaEvents: CapturedEvent[];
+      gtag: (
+        command: string,
+        event: string,
+        payload: Record<string, unknown>,
+      ) => void;
+    };
+    testWindow.__gaEvents = [];
+    testWindow.gtag = (command, event, payload) =>
+      testWindow.__gaEvents.push({ command, event, payload });
+  });
+
+  for (const language of ["ru", "ka"]) {
+    for (const service of [
+      "washing-machines",
+      "dishwashers",
+      "dryers",
+      "ac-cleaning",
+    ]) {
+      const prefix = language === "ka" ? "/ka" : "";
+      await page.goto(`${prefix}/services/${service}/`);
+      const priceLink = page.locator(
+        '[data-ga-location="page_hero"][href="#price"]',
+      );
+      await expect(priceLink).toBeInViewport();
+      await priceLink.click();
+      await expect(page).toHaveURL(/#price$/);
+      await expect(page.locator("#price h2")).toBeInViewport();
+      await expect
+        .poll(() => capturedPayload(page, AnalyticsEventName.SelectContent))
+        .toMatchObject({
+          content_type: ContentType.SectionCta,
+          cta_location: TrackingLocation.PageHero,
+          page_key: service,
+          page_language: language,
+          destination_key: service,
+        });
+
+      const phone = page.locator("#phone-footer");
+      await expect(phone).toHaveAttribute("type", "tel");
+      await expect(phone).toHaveAttribute("autocomplete", "tel");
+      await phone.fill("+995 555 000 000");
+      await expect(phone).toHaveValue("+995 555 000 000");
+      expect(
+        await phone.evaluate((element: HTMLInputElement) =>
+          element.checkValidity(),
+        ),
+      ).toBe(true);
+    }
+  }
+});
+
 for (const [name, path] of archetypes) {
   test(`${name} visual and accessibility parity`, async ({ page }) => {
     await page.route(/^https:\/\//, (route) => route.abort());

@@ -4,6 +4,7 @@ import ServiceCaseStudies from "./ServiceCaseStudies.astro";
 import ServiceRelatedLinks from "./ServiceRelatedLinks.astro";
 import {
   ContactMethod,
+  ContentType,
   FaqScope,
   ga,
   PageType,
@@ -38,6 +39,16 @@ const currentDateLabels =
 const caseStudies = page.caseStudies;
 const related = page.related;
 const isService = routes[pageKey].pageType === PageType.Service;
+const hasPrice = Boolean(
+  page.price?.items?.length || page.price?.groups?.length,
+);
+const priorityService = [
+  "washing-machines",
+  "dishwashers",
+  "dryers",
+  "ac-cleaning",
+].includes(pageKey);
+const priceLabel = language.nav.find((item) => item.key === "prices")?.label;
 ---
 
 <section class="section section--surface">
@@ -71,6 +82,22 @@ const isService = routes[pageKey].pageType === PageType.Service;
               />
               {language.ctaMessage}
             </a>
+            {priorityService &&
+              language.code !== LocaleCode.En &&
+              hasPrice &&
+              priceLabel && (
+                <a
+                  class="button button--ghost"
+                  href="#price"
+                  {...ga.content(
+                    ContentType.SectionCta,
+                    TrackingLocation.PageHero,
+                    pageKey,
+                  )}
+                >
+                  {priceLabel}
+                </a>
+              )}
           </div>
         )
       }
