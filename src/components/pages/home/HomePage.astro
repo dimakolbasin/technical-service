@@ -118,16 +118,19 @@ const contactsLabel = language.nav.find(
         }
       </div>
       {
-        language.code === "ru" && (
-          <nav class="section__actions" aria-label="Популярные услуги">
+        (language.code === "ru" || language.code === "ka") && (
+          <nav
+            class="section__actions"
+            aria-label={language.serviceFocus?.title}
+          >
             {(
               [
-                ["washing-machines", "Ремонт стиральных машин"],
-                ["dishwashers", "Ремонт посудомоечных машин"],
-                ["dryers", "Ремонт сушильных машин"],
-                ["ac-cleaning", "Чистка кондиционеров"],
+                "washing-machines",
+                "dishwashers",
+                "dryers",
+                "ac-cleaning",
               ] as const
-            ).map(([key, label]) => (
+            ).map((key) => (
               <a
                 class="button button--ghost"
                 href={language.paths[key]}
@@ -137,7 +140,10 @@ const contactsLabel = language.nav.find(
                   key,
                 )}
               >
-                {label}
+                {
+                  language.serviceFocus?.items.find((item) => item.key === key)
+                    ?.title
+                }
               </a>
             ))}
           </nav>

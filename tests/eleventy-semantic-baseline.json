@@ -385,10 +385,10 @@
     },
     "index.html": {
       "metadata": "1dfcafc5b868fcdd0ae683d76a3a39d7cedd4d95cfe837785bf9ccd8cef494cb",
-      "text": "138ddd43355cba7b8416c50a2436f98462a5898917f1133aef2504b196923ec0",
+      "text": "df56a2c9e981bcde1225af6ed8db254fd4f5060c8d8db5b8b7bd353ccf94818f",
       "dom": "2562c66110eec5d2e168b2d735d971b6ada6156f92691fa4d367a00af9b7c342",
-      "links": "e2009e2eed40ea11d2ed545c2843bcf26b068abc28a38a1be8577cee920784cd",
-      "images": "84a99a0afbc264ecbf31cc2d0d63a83fc93f469229387d47f0fb97927718215a",
+      "links": "b094fb6a1bc4d92ef91b02997a3182eab0aad018f89740b3340075af0c247af2",
+      "images": "d91b43f91034d01139243a3c3e1b2a561465cd1a3ea2ec1a9dc0d885b73c7ecc",
       "structuredData": "de46d0c2886daa7a2d2cc99cc217560577a0b92993dae12f46274020d3794536"
     },
     "ka/articles/ac-cleaning-importance/index.html": {
@@ -481,17 +481,17 @@
     },
     "ka/index.html": {
       "metadata": "cf785d54f859d45c4f63d1727ad3ad93f4ac4df1d2cce269a4ab3e5405c46032",
-      "text": "6746ca8694b734b967a9f224147f821e5943abc0baf78af8e386c944710dd8e6",
-      "dom": "5194391f65db69d868dcbb1ebc8532640f6aa3493fd930e084760aeed40c9627",
-      "links": "109564add952cdf15068e5e6c6f27afe487fcc9a22db7dacc1bf18feedaaa70d",
-      "images": "fd49f72d82d1c1904afea8e1c02f0f9e5a92f6520f6649b07307737e6f2e5f72",
+      "text": "e9d83024bf88d489fe7dfe7397e41dc0284d7bbd3b0bc9604a714b1a49d26ad2",
+      "dom": "f88798a1d3117d2c69de8368c14740fcfd9efdc95ae2333d05832b6f8727c751",
+      "links": "0e5c7234a0e90f7f88a97a0d5954c750056735cc2d94c39a8637cff13faa8340",
+      "images": "4c1be5448330b25f034abaf66f3c2a507c62ec7ba3904a47a40937981d92a416",
       "structuredData": "426be9e4a7723a1e41078ccda7fb58c82bfd650f202fd0f294481224189f9eb5"
     },
     "ka/prices/index.html": {
       "metadata": "7c81b430cf1bf80447cd19275d77ec6a6206c1fde96d009e1cba087602144b28",
-      "text": "ef6428daa9211908a6ed9a8f02728b34ed29b29c66a7b7115c5766be104e6627",
+      "text": "7176de648d7564c52787433ba926bbfd80a52dce9599577d5731daa9271ba0fc",
       "dom": "7003f9f26dffbbb67d2dc5b49694e6187704f78755d2bcfaa371116c0d3f0e60",
-      "links": "6d5825bcfb7ad1c19cd82b8a7d50cceda6c808bcc2b70d6831728bb74bc28675",
+      "links": "60dad627aa77f64af63a2871a9ab1d1460f031d37972f27ae95f9cbbda62c7c3",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
       "structuredData": "da4fdd1fd717042fe053252cd19e89ed4a7529f670774e5f187fc2a25eb1a2aa"
     },
@@ -561,9 +561,9 @@
     },
     "ka/services/index.html": {
       "metadata": "2bb93a057ac4f2743428e9378911a2441fcbdb76624dd088914732aae3cd24b5",
-      "text": "3be626c9804e9377f1d5b756f974e9332391edc00a1da084568e04c472582341",
+      "text": "0728f89487bcfb35918ad6da8e33f4bd136fc4fbbcb0ab551143a98067f8bf0c",
       "dom": "2d286e16993de36b8f3fb798e5a39f8375cb077a7911d86c5a597ed906638c33",
-      "links": "510c1275d956c9a45942d0fde63509890ab019166ea9ad752cf65489c4909a8f",
+      "links": "3489422d98175d98b2ec9baf0a3bf687155451803f0571eaf1930f378a5ba60c",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
       "structuredData": "cc3274324938b7b972819c651894e051c5bd64e6c4407eb21aa553474bac981d"
     },
@@ -593,9 +593,9 @@
     },
     "prices/index.html": {
       "metadata": "f82aea24ec58665d143ff8a65ed678fd0a2c4e870019e364c6ab6556b4897649",
-      "text": "f8a8b16e907fa628685a05172405cf6539162fafafadfefcfb4e57e2f9602996",
+      "text": "828f7a9868148ed7c677ab5db3c0efced2896690c2163a02db97414aa96d87b3",
       "dom": "db57c76c7986b6f90bcbd3d3feceaf6039fdd452c0fd0f5b321cc8b0c0d35ff3",
-      "links": "1a4ee503f389cf128490a9e83a14420134e40c1d0ef3303b577b20d55f99317d",
+      "links": "da3979cef94625aff968930ea63e4f109922a3671438ecf9b8964657418f3bba",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
       "structuredData": "b05bf895195d6304846fe4b0b73d8373315576a9891f50a12c430047318601de"
     },
@@ -665,9 +665,9 @@
     },
     "services/index.html": {
       "metadata": "895c60c4562e2afdc6dd3020c9583f9b5ef72ed80b829a1a76763ebf227f800c",
-      "text": "b399659ecdc1d26473676a6a988bb99112d0ceeae3eee16598f3b2ae10153ffd",
+      "text": "024d0ba3dfe3b89069305b7257493fafb6257b37a8c0f84ec470773b5e530834",
       "dom": "7d5bae01d8b7126fd963de70d7c1699396faba8df45d4e63a78f0ac458798407",
-      "links": "4dc6b1fb8416f6546a617656a14ada8358ab75a59d52e87ec905730615cf8265",
+      "links": "ebab41b651fbb432ee0e183f00008b35cc8e7fa0b51f9a3e486aecb9175827cf",
       "images": "6e8888141dc2cd1da15414679bbb5d2aed8653f1d2f9b28a061a08383ac5105f",
       "structuredData": "528b369c6fbb3ada579bcf7f3bfc0ef5bbb7d187fdde58a9485742bb2ca0cf3a"
     },

@@ -27,6 +27,18 @@
         "icon": "icon-tools.png"
       },
       {
+        "title": "საშრობი მანქანები",
+        "text": "არ აშრობს, ხმაურობს, კონდენსატს არ უშვებს.",
+        "icon": "icon-tools.png",
+        "linkKey": "dryers"
+      },
+      {
+        "title": "კონდიციონერები",
+        "text": "წმენდა, დრენაჟი, სუნი და სუსტი გაგრილება.",
+        "serviceIcon": "air.png",
+        "linkKey": "ac-cleaning"
+      },
+      {
         "title": "ღუმელები",
         "text": "არ აცხელებს, ტემპერატურას არ ინარჩუნებს, აჩვენებს შეცდომებს.",
         "serviceIcon": "stove.png",
@@ -37,18 +49,6 @@
         "text": "გაზის და ელექტრო ზედაპირები, კონფორები და სენსორები.",
         "linkKey": "hobs",
         "icon": "icon-tools.png"
-      },
-      {
-        "title": "კონდიციონერები",
-        "text": "წმენდა, დრენაჟი, სუნი და სუსტი გაგრილება.",
-        "serviceIcon": "air.png",
-        "linkKey": "ac-cleaning"
-      },
-      {
-        "title": "საშრობი მანქანები",
-        "text": "არ აშრობს, ხმაურობს, კონდენსატს არ უშვებს.",
-        "icon": "icon-tools.png",
-        "linkKey": "dryers"
       },
       {
         "title": "მაცივრები",
